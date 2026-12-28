@@ -1,0 +1,4 @@
+pycairo
+numpy
+pillow
+piper-tts

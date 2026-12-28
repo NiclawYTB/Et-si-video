@@ -1,0 +1,16 @@
+{
+ "chaine": null,
+ "chaine_choix": "à décider par Nicolas : histdumonde (histoiredumonde) ou et_si?",
+ "fuseau": "Europe/Paris",
+ "creneaux": ["18:10"],
+ "jours": ["lundi", "mercredi", "vendredi", "samedi"],
+ "videos_par_semaine": 4,
+ "publications_max_par_mois": 20,
+ "reglages_youtube": {
+  "visibilite": null,
+  "concu_pour_les_enfants": false,
+  "categorie": "Divertissement",
+  "contenu_modifie_ou_ia": "non pour ces dessins animés, qui ne peuvent pas passer pour réels ; oui sinon"
+ },
+ "reglages_choisis_par_nicolas_le": null
+}

@@ -1,0 +1,457 @@
+{
+ "titre": "Et si ton téléphone disait tout haut ce que tu penses ?",
+ "description": "Léo pense un peu trop fort… Tu tiendrais combien de temps, toi ?",
+ "hashtags": [
+  "#etsi",
+  "#animation",
+  "#crush",
+  "#humour",
+  "#shorts"
+ ],
+ "voix_narrateur": {
+  "nom": "jessica",
+  "hauteur": 0,
+  "vitesse": 1.05
+ },
+ "personnages": {
+  "leo": {
+   "peau": "#f4c49e",
+   "cheveux": "meche",
+   "couleur_cheveux": "#7a3b1d",
+   "haut": "#ff6b4a",
+   "motif": "capuche",
+   "bas": "#3b4a8c",
+   "voix": {
+    "nom": "pierre",
+    "hauteur": 4,
+    "vitesse": 0.96
+   }
+  },
+  "ines": {
+   "peau": "#c98a5e",
+   "cheveux": "queue",
+   "couleur_cheveux": "#2b1a2e",
+   "haut": "#7a5cff",
+   "motif": "bande",
+   "couleur_motif": "#ffd84d",
+   "bas": "#2f7f8f",
+   "taille": 0.96,
+   "voix": {
+    "nom": "siwis",
+    "hauteur": 2,
+    "vitesse": 1.02
+   }
+  },
+  "mere": {
+   "peau": "#f0b88f",
+   "cheveux": "chignon",
+   "couleur_cheveux": "#5a2f1c",
+   "haut": "#2fa5a0",
+   "motif": "tablier",
+   "couleur_motif": "#fff2d9",
+   "bas": "#6a4a7c",
+   "taille": 1.08,
+   "lunettes": "#e8504f",
+   "voix": {
+    "nom": "siwis",
+    "hauteur": -2,
+    "vitesse": 1.02
+   }
+  },
+  "tel": {
+   "type": "telephone",
+   "voix": {
+    "nom": "siwis",
+    "hauteur": 0,
+    "vitesse": 1.02,
+    "effet": "telephone"
+   }
+  },
+  "tel_ines": {
+   "type": "telephone",
+   "voix": {
+    "nom": "siwis",
+    "hauteur": 4,
+    "vitesse": 1.02,
+    "effet": "telephone"
+   }
+  },
+  "sam": {
+   "peau": "#8d5a3b",
+   "cheveux": "boucle",
+   "couleur_cheveux": "#1f1420",
+   "haut": "#ffc93c",
+   "motif": "bande",
+   "couleur_motif": "#e8504f",
+   "bas": "#4a4a6a",
+   "taille": 1.04,
+   "voix": {
+    "nom": "pierre",
+    "hauteur": -1,
+    "vitesse": 1.0
+   }
+  }
+ },
+ "scenes": [
+  {
+   "decor": "classe",
+   "acteurs": {
+    "leo": {
+     "x": 300,
+     "expression": "panique",
+     "regard": "droite",
+     "geste": "tient",
+     "tient": "tel"
+    },
+    "ines": {
+     "x": 790,
+     "expression": "surpris",
+     "regard": "gauche",
+     "tourne": false
+    }
+   },
+   "temps": [
+    {
+     "dit": "Et si ton téléphone disait tout haut ce que tu penses ?",
+     "bandeau": "TON TÉLÉPHONE DIT TES PENSÉES",
+     "son": "bip"
+    },
+    {
+     "qui": "tel",
+     "dit": "Elle est trop belle.",
+     "camera": "plan:leo",
+     "son": "bip",
+     "acteurs": {
+      "leo": {
+       "tremble": 4
+      }
+     }
+    },
+    {
+     "qui": "ines",
+     "dit": "Pardon ?",
+     "camera": "gros:ines",
+     "acteurs": {
+      "ines": {
+       "expression": "surpris"
+      }
+     }
+    },
+    {
+     "qui": "leo",
+     "dit": "C'est… c'est une pub !",
+     "camera": "gros:leo",
+     "acteurs": {
+      "leo": {
+       "expression": "gene"
+      }
+     }
+    },
+    {
+     "qui": "tel",
+     "dit": "C'était pas une pub.",
+     "camera": "moyen",
+     "son": "boum",
+     "secousse": 14,
+     "apres": 0.35,
+     "acteurs": {
+      "leo": {
+       "expression": "panique"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "decor": "couloir",
+   "acteurs": {
+    "leo": {
+     "x": 200,
+     "expression": "colere",
+     "regard": "bas",
+     "geste": "tient",
+     "tient": "tel"
+    },
+    "sam": {
+     "x": 1300,
+     "expression": "content",
+     "regard": "gauche"
+    }
+   },
+   "temps": [
+    {
+     "qui": "leo",
+     "dit": "Bon. Je l'éteins.",
+     "camera": "moyen",
+     "acteurs": {
+      "leo": {
+       "x": 540
+      }
+     }
+    },
+    {
+     "qui": "tel",
+     "dit": "Il ne sait pas comment m'éteindre.",
+     "camera": "plan:leo",
+     "son": "bip",
+     "acteurs": {
+      "leo": {
+       "expression": "blase"
+      }
+     }
+    },
+    {
+     "qui": "sam",
+     "dit": "Mon meilleur pote ! Ça va ?",
+     "camera": "moyen",
+     "acteurs": {
+      "leo": {
+       "x": 290,
+       "regard": "droite",
+       "expression": "content"
+      },
+      "sam": {
+       "x": 770,
+       "geste": "salut"
+      }
+     }
+    },
+    {
+     "qui": "tel",
+     "dit": "Meilleur pote… numéro trois.",
+     "camera": "plan:leo",
+     "son": "bip",
+     "acteurs": {
+      "leo": {
+       "expression": "panique"
+      },
+      "sam": {
+       "geste": "repos",
+       "expression": "surpris"
+      }
+     }
+    },
+    {
+     "qui": "sam",
+     "dit": "Trois ?!",
+     "camera": "gros:sam",
+     "son": "aie",
+     "apres": 0.25,
+     "acteurs": {
+      "sam": {
+       "expression": "triste"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "decor": "cuisine",
+   "objets": [
+    {
+     "emoji": "🐶",
+     "x": 950,
+     "y": 1560,
+     "taille": 210
+    }
+   ],
+   "acteurs": {
+    "leo": {
+     "x": 280,
+     "expression": "content",
+     "regard": "droite",
+     "geste": "tient",
+     "tient": "tel"
+    },
+    "mere": {
+     "x": 700,
+     "expression": "fier",
+     "regard": "gauche",
+     "geste": "hanches"
+    }
+   },
+   "temps": [
+    {
+     "qui": "mere",
+     "dit": "Alors, il était bon, mon gratin ?",
+     "camera": "plan:mere"
+    },
+    {
+     "qui": "leo",
+     "dit": "Délicieux, maman.",
+     "camera": "plan:leo"
+    },
+    {
+     "qui": "tel",
+     "dit": "Il l'a donné au chien.",
+     "camera": "moyen",
+     "son": "boum",
+     "secousse": 12,
+     "acteurs": {
+      "leo": {
+       "expression": "panique"
+      },
+      "mere": {
+       "expression": "surpris"
+      }
+     }
+    },
+    {
+     "qui": "mere",
+     "dit": "Encore ?!",
+     "camera": "gros:mere",
+     "son": "aie",
+     "apres": 0.25,
+     "acteurs": {
+      "mere": {
+       "expression": "colere"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "decor": "chambre",
+   "acteurs": {
+    "leo": {
+     "x": 470,
+     "expression": "blase",
+     "regard": "bas",
+     "geste": "tient",
+     "tient": "tel"
+    }
+   },
+   "temps": [
+    {
+     "qui": "leo",
+     "dit": "Allez, dodo. Demain, tu te tais.",
+     "camera": "moyen"
+    },
+    {
+     "qui": "tel",
+     "dit": "Il va regarder les photos d'Inès jusqu'à trois heures.",
+     "camera": "plan:leo",
+     "son": "bip",
+     "acteurs": {
+      "leo": {
+       "expression": "panique",
+       "tremble": 3
+      }
+     }
+    },
+    {
+     "qui": "leo",
+     "dit": "Mais chut !",
+     "camera": "gros:leo",
+     "apres": 0.25,
+     "acteurs": {
+      "leo": {
+       "expression": "gene",
+       "regard": "droite"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "decor": "rue",
+   "acteurs": {
+    "leo": {
+     "x": 310,
+     "expression": "gene",
+     "regard": "droite",
+     "geste": "tient",
+     "tient": "tel"
+    },
+    "ines": {
+     "x": 1250,
+     "expression": "content",
+     "regard": "gauche",
+     "geste": "tient",
+     "tient": "tel_ines"
+    }
+   },
+   "temps": [
+    {
+     "qui": "leo",
+     "dit": "Inès, attends ! Faut que je te dise un truc.",
+     "camera": "moyen",
+     "acteurs": {
+      "ines": {
+       "x": 780
+      }
+     }
+    },
+    {
+     "qui": "tel",
+     "dit": "Il répète cette phrase depuis mardi.",
+     "camera": "plan:leo",
+     "son": "bip",
+     "acteurs": {
+      "leo": {
+       "expression": "panique"
+      },
+      "ines": {
+       "expression": "rire"
+      }
+     }
+    },
+    {
+     "qui": "tel_ines",
+     "dit": "Moi, je le trouve mignon.",
+     "camera": "plan:ines",
+     "son": "gling",
+     "acteurs": {
+      "ines": {
+       "expression": "panique"
+      }
+     }
+    },
+    {
+     "qui": "leo",
+     "dit": "Pardon ?",
+     "camera": "gros:leo",
+     "acteurs": {
+      "leo": {
+       "expression": "amoureux"
+      }
+     }
+    },
+    {
+     "qui": "ines",
+     "dit": "C'est… c'est une pub !",
+     "camera": "gros:ines",
+     "acteurs": {
+      "ines": {
+       "expression": "gene"
+      }
+     }
+    },
+    {
+     "qui": "tel_ines",
+     "dit": "C'était pas une pub.",
+     "camera": "moyen",
+     "son": "gling",
+     "apres": 0.5,
+     "acteurs": {
+      "leo": {
+       "expression": "content"
+      },
+      "ines": {
+       "expression": "amoureux"
+      }
+     },
+     "objets": [
+      {
+       "emoji": "❤️",
+       "x": 545,
+       "y": 640,
+       "taille": 190,
+       "flotte": 14
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
