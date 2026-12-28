@@ -15,8 +15,12 @@ Copier `001-telephone.json` et changer l'histoire. Le moteur ne change pas d'une
 - `decor` : classe, couloir, cuisine, chambre, salon, rue.
 - `acteurs` : position `x` (0 à 1080, 540 = milieu ; hors de l'image pour entrer ensuite), `expression`, `regard`
   (gauche, droite, haut, bas), `geste`, `tient` (un téléphone ou un emoji), `tourne`.
-  Deux personnages côte à côte : x = 290 et 780.
-- `objets` : `{"emoji": "🐶", "x": 950, "y": 1560, "taille": 210}`.
+  Deux personnages côte à côte : x = 290 et 780. À trois, `taille` 0,75 et x = 190, 540, 890.
+  `tourne: true` retourne le dessin (pour montrer vers la gauche) ; `regard` reste celui qui est écrit.
+  `montre`, `leve` et `salut` prennent de la place : à éviter quand deux personnages sont côte à côte.
+- `objets` : `{"emoji": "🐶", "x": 950, "y": 1560, "taille": 210}`. Le sol est à y = 1640 : un objet posé a son centre à
+  1640 moins la moitié de sa taille. Entre y = 750 et 1150 il cacherait les visages. Dans un plan serré, seuls le personnage
+  visé et les objets du temps en cours sont dessinés.
 - expressions : neutre, content, fier, surpris, panique, gene, triste, colere, amoureux, rire, blase
 - gestes : repos, montre, leve, hanches, tient, tete, salut, reflechit
 
@@ -27,9 +31,9 @@ Copier `001-telephone.json` et changer l'histoire. Le moteur ne change pas d'une
 - `camera` : large, moyen, `plan:nom`, `gros:nom`.
 - `acteurs` : ce qui change (expression, geste, `x` pour marcher, `tremble`).
 - `son` : pop, whoosh, ding, boum, bip, gling, aie. `secousse` : 10 à 16.
-- `bandeau` : la règle, en majuscules, 6 mots max. Dans le premier temps de la première scène.
+- `bandeau` : la règle, en majuscules, 6 mots max (45 caractères). Dans le premier temps de la première scène.
 
 ## Ce qui marche
 - La règle est visible dès la première image et dite dans les 2 premières secondes.
 - Une réplique = 8 mots au plus. Chaque scène finit sur une chute. La dernière renverse la règle.
-- 35 à 50 secondes. Histoires, personnages et titres originaux.
+- 35 à 50 secondes (le contrôle accepte de 20 à 60). Histoires, personnages et titres originaux.

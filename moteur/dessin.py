@@ -135,7 +135,7 @@ def visage(g, p, expr, regard, ouvre, cligne, t):
     for s in (-1, 1):
         rond(g, s * 104, 62, 30, 19)
         g.set_source_rgba(1, .35, .4, .55 if expr in ("gene", "amoureux") else .22); g.fill()
-    dx = {"gauche": -15, "droite": 15}.get(regard, 0)
+    dx = {"gauche": -15, "droite": 15}.get(regard, 0) * (-1 if p.get("_miroir") else 1)
     dy = {"haut": -13, "bas": 13}.get(regard, 0)
     for s in (-1, 1):
         x, h = s * 62, 50 * oy * (0.06 if cligne else 1)
@@ -375,6 +375,8 @@ def emoji(car):
     f = subprocess.run(["fc-match", "-f", "%{file}", "Noto Color Emoji"], capture_output=True, text=True).stdout
     img = Image.new("RGBA", (160, 160))
     ImageDraw.Draw(img).text((12, 12), car, font=ImageFont.truetype(f, 109), embedded_color=True)
+    if not img.getbbox():
+        raise SystemExit(f"Emoji absent de la police : {car}")
     img = img.crop(img.getbbox())
     # agrandir couleurs et transparence déjà multipliées, sinon le contour se remplit de points clairs
     r, v, b, a = img.split()
@@ -386,6 +388,8 @@ def emoji(car):
 
 
 def objet(g, car, x, y, taille, angle=0):
+    if y + taille / 2 > SOL - 110:         # posé par terre : une ombre
+        rond(g, x, y + taille * .46, taille * .5, taille * .08); g.set_source_rgba(.15, .08, .3, .22); g.fill()
     s = emoji(car)
     k = taille / s.get_height()
     g.save(); g.translate(x, y); g.rotate(angle); g.scale(k, k)

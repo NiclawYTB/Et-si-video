@@ -1,5 +1,7 @@
 """Voix, minutage des mots, bruitages et mixage. Tout est en mono 44,1 kHz, en flottants."""
 import hashlib
+import os
+import shutil
 import subprocess
 import tarfile
 import urllib.request
@@ -49,11 +51,16 @@ def modele(nom):
         dossier = CACHE / "voix" / f"vits-piper-{fichier}"
         if not (dossier / f"{fichier}.onnx").exists():
             dossier.parent.mkdir(parents=True, exist_ok=True)
-            arch = dossier.parent / f"{fichier}.tar.bz2"
+            arch = dossier.parent / f"{fichier}-{os.getpid()}.tar.bz2"
             urllib.request.urlretrieve("https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/"
                                        f"vits-piper-{fichier}.tar.bz2", arch)
+            # extraire à côté puis renommer : un arrêt en plein milieu ne laisse pas un modèle abîmé
+            prov = dossier.parent / f"prov-{os.getpid()}"
             with tarfile.open(arch) as t:
-                t.extractall(dossier.parent, filter="data")
+                t.extractall(prov, filter="data")
+            shutil.rmtree(dossier, ignore_errors=True)
+            (prov / dossier.name).rename(dossier)
+            shutil.rmtree(prov, ignore_errors=True)
             arch.unlink()
         _modeles[fichier] = PiperVoice.load(dossier / f"{fichier}.onnx")
     return _modeles[fichier]
@@ -101,6 +108,8 @@ def bouche(son, ips=30):
 def mots(texte, duree):
     """[(mot, début, fin)] : durée répartie selon la longueur des mots, avec une pause après la ponctuation."""
     liste = []
+    # la police des sous-titres n'a pas les emojis
+    texte = "".join(c for c in texte if ord(c) < 0x2190 or c in "€…")
     for m in texte.replace("\u00a0", " ").split():
         if liste and not any(c.isalnum() for c in m):
             liste[-1] += "\u00a0" + m          # « ? » et « ! » restent collés au mot
@@ -122,6 +131,10 @@ def mots(texte, duree):
 def _env(n, attaque, chute):
     t = np.arange(n) / SR
     return np.minimum(t / attaque, 1) * np.exp(-t / chute)
+
+
+BRUITS = ("pop", "whoosh", "ding", "boum", "bip", "gling", "aie")
+CREDITS = {"siwis": "SIWIS (CC BY 4.0)", "jessica": "UPMC (CC BY-SA 4.0)", "pierre": "UPMC (CC BY-SA 4.0)"}
 
 
 def bruit(nom):

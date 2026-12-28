@@ -1,9 +1,19 @@
 {
- "chaine": null,
- "chaine_choix": "à décider par Nicolas : histdumonde (histoiredumonde) ou et_si?",
+ "chaine": {
+  "nom": "et_si?",
+  "pseudo": "@nico6148",
+  "choisie_par_nicolas_le": "2026-12-28"
+ },
  "fuseau": "Europe/Paris",
- "creneaux": ["18:10"],
- "jours": ["lundi", "mercredi", "vendredi", "samedi"],
+ "creneaux": [
+  "18:10"
+ ],
+ "jours": [
+  "lundi",
+  "mercredi",
+  "vendredi",
+  "samedi"
+ ],
  "videos_par_semaine": 4,
  "publications_max_par_mois": 20,
  "reglages_youtube": {
