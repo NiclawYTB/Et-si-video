@@ -1,3 +1,7 @@
 videos/
 apercu-*.jpg
 __pycache__/
+canape/*.glb
+canape/*.mp3
+canape/index.html
+canape/nm/

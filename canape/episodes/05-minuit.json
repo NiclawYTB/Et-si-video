@@ -1,0 +1,479 @@
+{
+ "titre": "Et si tu t’endors à 23 h 59, tu rates l’année ? 🎆 | Le Canapé #5",
+ "description": "31 décembre. Deux colocs, un canapé, et une question qui change tout.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#nouvelan",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "T’as déjà raté une année, toi ? 😴",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si je m’endors|à *23 h 59 ?",
+   "s": [
+    [
+     0,
+     "deux",
+     0.06
+    ],
+    [
+     "50%",
+     "Eg",
+     0.1
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "dit": "Et si je m'endors à vingt-trois heures cinquante-neuf ?",
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI TU T’ENDORS",
+      "À 23 H 59 ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "50%",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Tu rates *l’année.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.18
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "*TOUTE l’année ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.16
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "fx": [
+    [
+     0.05,
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Elle arrive à *minuit.|Si t’es pas là, elle *repart.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ],
+    [
+     "w4",
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Elle repart *où ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.7
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Chez quelqu’un|de *réveillé.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "L’an dernier,|je *dormais.",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Reflechit",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.4
+    }
+   },
+   "g": 0.3
+  },
+  {
+   "q": "S",
+   "x": "Ben voilà.|Ça explique ta *vie.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12,
+     [
+      "w5"
+     ]
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "fx": [
+    [
+     "w5",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Donc j’ai pas eu|*2026 ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "dit": "Donc j'ai pas eu deux mille vingt-six ?",
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "T’as quel *âge ?",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "*Vingt-trois.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "*Vingt-DEUX.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "dit": "Vingt-deux.",
+   "hud": [
+    [
+     0.1,
+     99,
+     "gros",
+     "22 ANS",
+     "une année remboursée",
+     "#58c46a"
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "boum"
+    ]
+   ],
+   "g": 0.7
+  },
+  {
+   "p": 1.2,
+   "s": [
+    [
+     0,
+     "large"
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.6
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Je me sens plus *jeune.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Parle",
+    "T"
+   ],
+   "S": [
+    "Facepalm",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.9
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Moi, je l’ai vue *passer.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "ANNÉE RATÉE",
+     "Bonne année quand même"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

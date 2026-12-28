@@ -1,0 +1,514 @@
+{
+ "titre": "Et si on travaille pas, c’est quand même lundi ? 😴 | Le Canapé #9",
+ "description": "Lundi matin. Enfin, ça dépend pour qui.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#lundi",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "T’es à combien de dimanches par semaine ? 😅",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si on travaille *pas,|c’est quand même *lundi ?",
+   "s": [
+    [
+     0,
+     "mid",
+     0.1
+    ],
+    [
+     "w5",
+     "Eg",
+     0.1
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI ON TRAVAILLE PAS",
+      "C’EST QUAND MÊME LUNDI ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "w8",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "*Non.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.08
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   },
+   "g": 0.2
+  },
+  {
+   "q": "E",
+   "x": "C’est *quoi, alors ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Un *dimanche.|De *secours.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06,
+     [
+      "w3"
+     ]
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "E",
+   "x": "Et *mardi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "*Pareil.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Donc on a|*sept dimanches.",
+   "s": [
+    [
+     0,
+     "E",
+     0.06,
+     [
+      "w3"
+     ]
+    ]
+   ],
+   "E": [
+    "Compte",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "hud": [
+    [
+     "w3",
+     99,
+     "gros",
+     "7",
+     "DIMANCHES"
+    ]
+   ],
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Par *semaine.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.5
+    }
+   },
+   "g": 0.3
+  },
+  {
+   "q": "E",
+   "x": "Le dimanche,|on se *repose, non ?",
+   "s": [
+    [
+     0,
+     "deux",
+     0.06
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "*Voilà.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "On se repose|de *quoi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.16
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.8
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "boum"
+    ]
+   ],
+   "g": 0.2
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "large"
+    ],
+    [
+     0.8,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Reflechit",
+    "H"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.6
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.5,
+     "pense",
+     "SOFIANE RÉFLÉCHIT",
+     6
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Du *dimanche.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "fx": [
+    [
+     "w1",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Je suis *crevé.",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Soupir",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "las": 0.4
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Prends ta *journée.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Et moi, je tourne|en *rond.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "BURN-OUT",
+     "après 7 jours de repos"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

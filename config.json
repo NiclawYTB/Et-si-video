@@ -22,5 +22,12 @@
   "categorie": "Divertissement",
   "contenu_modifie_ou_ia": "non pour ces dessins animés, qui ne peuvent pas passer pour réels ; oui sinon"
  },
- "reglages_choisis_par_nicolas_le": null
+ "reglages_choisis_par_nicolas_le": null,
+ "semaine_en_cours": {
+  "format": "Le Canapé (3D), dossier canape/",
+  "du": "2026-12-29",
+  "au": "2027-01-04",
+  "rythme": "1 par jour, 18:10",
+  "demande_par_nicolas_le": "2026-12-28 : 1 semaine, 1 ou 2 par jour"
+ }
 }

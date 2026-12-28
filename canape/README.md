@@ -1,0 +1,41 @@
+# Le Canapé (3D)
+
+Sofiane, Enzo et le poisson. Un épisode = un fichier JSON, la vidéo sort en 1080×1920 avec voix, bouches, sous-titres et bruitages.
+
+## Préparer (nouvelle session)
+1. Les personnages 3D sont privés, ce dépôt est public : **ne jamais les pousser ici**. Les prendre dans l'artifact privé
+   « Le Canapé » (slug `0eb24602-5177-4ddb-905a-e27f560bd6b7`) avec `read_file` et `paths`, un appel par fichier
+   (`sofiane.glb`, `enzo.glb`), puis les copier dans `canape/`.
+2. `cd canape && mkdir -p nm && cd nm && npm init -y && npm i three@0.180.0`
+3. `pip install -r ../requirements.txt sherpa-onnx playwright opencv-python-headless --break-system-packages`
+4. Voix Supertonic 3, dans `~/.cache/et-si/voix/` :
+   `https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2`
+5. La relecture utilise le modèle de transcription du skill : lancer une fois `radar.py voir` sur une vidéo le télécharge.
+
+## Fabriquer
+```
+python3 ecrire.py                                              # écrit episodes/*.json depuis les scripts
+python3 faire.py episodes/03-vingt-balles.json --son           # voix + relecture, signale les répliques mal comprises
+python3 faire.py episodes/03-vingt-balles.json --images        # planche /tmp/planche-….jpg, à regarder
+python3 faire.py episodes/03-vingt-balles.json -o ../videos/03-vingt-balles.mp4   # 4 à 6 min
+```
+Deux rendus en parallèle au maximum. Au-delà de 10 min, lancer en arrière-plan.
+
+## Écrire un épisode (`ecrire.py`)
+- `D(qui, texte, plans, [geste, regard] de celui qui parle, [geste, regard] de l'autre)` ; `P(durée, …)` = silence.
+- Texte : `|` coupe le sous-titre, `*mot` = mot fort. `dit=` si le texte lu est différent de l'écrit (chiffres).
+- Plans : large, deux, S, E, Sg, Eg (gros plans), Eb, profil, mid, pizza, pov (vue du poisson), poisson.
+- Gestes : Repos, Parle, Explique, Reflechit, Hausse, Pointe, Penche, Un, Compte, Soupir, Facepalm.
+- Regards : S, E, T (télé), F (poisson), H (haut), B (bas).
+- Instants : secondes, `w3` (4e mot), `50%`.
+- Cartes : titre, compteur, duo, gros, pense, tele, perdu. Bruitages : pop, whoosh, ding, boum, bip, gling, aie, tic, tampon, gong, faux.
+
+## Ce qui marche
+- La question est écrite dès la première image et dite par Enzo tout de suite. 20 à 26 s, un plan toutes les 1 à 1,5 s.
+- Sofiane a toujours tort avec assurance, Enzo prend tout au pied de la lettre, **le poisson a le dernier mot**.
+- Repère du 28/12/2026 : Le Canapé #2 = 3 900 vues, médiane de la chaîne = 1 300.
+
+## Voix
+Supertonic 3 : Enzo 5, Sofiane 9, poisson 8 (plus aigu, effet « sous l'eau »). Licence OpenRAIL-M : usage commercial possible,
+à condition de dire que la voix est synthétique. Le crédit « Voix : » est mis dans la description, le garder.
+Les épisodes 1 et 2 utilisaient ElevenLabs gratuit, qui exclut l'usage commercial.

@@ -1,0 +1,693 @@
+{
+ "titre": "Et si je te remboursais avec ton argent ? 💸 | Le Canapé #3",
+ "description": "Enzo prête vingt balles. Sofiane rembourse. Enfin… en théorie.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "On a tous un Sofiane dans sa vie. Tague-le 👀",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Tu me dois|*vingt *balles.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    },
+    "S": {
+     "las": 0.2
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI JE TE REMBOURSAIS",
+      "AVEC TON ARGENT ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Et si je te remboursais|*maintenant ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Ah bah *ouais !",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1,
+     "sourire": 0.6
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Prête-moi *vingt *balles.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06,
+     [
+      "w1"
+     ]
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     0
+    ]
+   ],
+   "fx": [
+    [
+     "w1",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "E",
+   "x": "Tiens.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.05
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "40 €",
+     "#ff5a45",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0.05,
+     "bip"
+    ]
+   ],
+   "g": 0.25
+  },
+  {
+   "q": "S",
+   "x": "Tiens.|Tes *vingt *balles.",
+   "s": [
+    [
+     0,
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "hud": [
+    [
+     0,
+     "w1",
+     "compteur",
+     "SOFIANE DOIT",
+     "40 €",
+     "#ff5a45",
+     0
+    ],
+    [
+     "w1",
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     "w1",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "*Nickel.|C’est *réglé.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.8
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "p": 2.0,
+   "s": [
+    [
+     0,
+     "large"
+    ],
+    [
+     0.8,
+     "Eg",
+     0.2
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Reflechit",
+    "H"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.8
+    }
+   },
+   "hud": [
+    [
+     0.25,
+     1.75,
+     "pense",
+     "ENZO RÉFLÉCHIT",
+     3
+    ]
+   ],
+   "fx": [
+    [
+     0.25,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Attends…|c’était *MON billet.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14,
+     [
+      "w2"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "bas": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     0
+    ]
+   ],
+   "fx": [
+    [
+     "w2",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Et je te l’ai *rendu.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.18
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     0
+    ]
+   ],
+   "essai": 1
+  },
+  {
+   "q": "E",
+   "x": "Ah ouais.|T’es *honnête, toi.",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.6,
+     "haut": 0.5
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Toujours.|T’as pas *cinquante ?",
+   "s": [
+    [
+     0,
+     "S",
+     0.06,
+     [
+      "w3"
+     ]
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     0
+    ]
+   ],
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Pour quoi *faire ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Pour te *rembourser.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.16
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "20 €",
+     null,
+     0
+    ]
+   ],
+   "g": 0.3
+  },
+  {
+   "q": "E",
+   "x": "Ah bah *vas-y !",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.9
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SOFIANE DOIT",
+     "70 €",
+     "#ff5a45",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0.05,
+     "aie"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "C’était *MON billet.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "ARNAQUE RÉUSSIE",
+     "Sofiane doit 70 €"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

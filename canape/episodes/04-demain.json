@@ -1,0 +1,510 @@
+{
+ "titre": "Et si tu dors pas, demain c’est quand ? 🛏️ | Le Canapé #4",
+ "description": "Enzo n’a pas dormi depuis mardi. Donc on est encore mardi. Logique.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Et toi, t’es quel jour là ? 👇",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si je dors *pas…|c’est quand, *demain ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.1,
+     [
+      "w7"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI TU DORS PAS",
+      "C’EST QUAND, DEMAIN ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "w7",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Demain, ça commence|quand tu te *réveilles.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.08
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.15
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Donc si je dors pas…",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Reflechit",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.5
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "T’es encore *hier.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06,
+     [
+      "w2"
+     ]
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "hud": [
+    [
+     "w2",
+     99,
+     "gros",
+     "HIER",
+     "pour toujours"
+    ]
+   ],
+   "fx": [
+    [
+     "w2",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "E",
+   "x": "J’ai pas dormi|depuis *mardi.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.06
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "las": 0.35
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Alors t’es *mardi.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et toi,|t’as *dormi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Toute la *journée.",
+   "s": [
+    [
+     0,
+     "S",
+     0.05
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.5
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Donc t’es *jeudi ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08,
+     [
+      "w2"
+     ]
+    ]
+   ],
+   "E": [
+    "Pointe",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "pop"
+    ]
+   ],
+   "g": 0.4
+  },
+  {
+   "q": "S",
+   "x": "On vit pas|le *même *jour, frérot.",
+   "s": [
+    [
+     0,
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "hud": [
+    [
+     0.1,
+     99,
+     "duo",
+     "CALENDRIER DU CANAPÉ",
+     [
+      "Enzo",
+      "MARDI",
+      "#ff5a45"
+     ],
+     [
+      "Sofiane",
+      "JEUDI",
+      "#58c46a"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "whoosh"
+    ]
+   ],
+   "g": 0.7
+  },
+  {
+   "p": 1.1,
+   "s": [
+    [
+     0,
+     "large"
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Reflechit",
+    "H"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Du coup, le *loyer,|c’est quand ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.5
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Pour toi ? *Jamais.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14,
+     [
+      "w2"
+     ]
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.3
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "boum"
+    ]
+   ],
+   "g": 0.3
+  },
+  {
+   "q": "E",
+   "x": "Je dors plus *jamais.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Explique",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.9
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Moi, j’ai pas de *paupières.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "LOYER : JAMAIS",
+     "Enzo 1 – 0 Propriétaire"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

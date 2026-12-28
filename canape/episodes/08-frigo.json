@@ -1,0 +1,475 @@
+{
+ "titre": "Et si la lumière du frigo s’éteignait jamais ? 💡 | Le Canapé #8",
+ "description": "Enzo a un doute sur le frigo. Sofiane a une méthode scientifique.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Vous avez déjà vérifié, vous ? 🧊",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si la lumière du *frigo|s’éteignait *jamais ?",
+   "s": [
+    [
+     0,
+     "profil",
+     0.08
+    ],
+    [
+     "w7",
+     "Eg",
+     0.1
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI LA LUMIÈRE DU FRIGO",
+      "S’ÉTEIGNAIT JAMAIS ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "w7",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Elle s’éteint|quand tu *fermes.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.08
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.18
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "T’es allé *voir ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   },
+   "g": 0.7
+  },
+  {
+   "q": "S",
+   "x": "*Non.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.8
+    }
+   },
+   "fx": [
+    [
+     0,
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Donc tu fais *confiance|à un *frigo.",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Pointe",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.5
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "C’est un *bon frigo.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et si je me mettais|*dedans ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Un",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "fx": [
+    [
+     "w5",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Et tu me le dis|*comment ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Je *crie.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Si tu cries, *j’ouvre.|Si j’ouvre, ça *s’allume.",
+   "s": [
+    [
+     0,
+     "S",
+     0.05
+    ],
+    [
+     "w4",
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Compte",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "hud": [
+    [
+     0.1,
+     99,
+     "duo",
+     "EXPÉRIENCE DU FRIGO",
+     [
+      "Enzo crie",
+      "J’OUVRE"
+     ],
+     [
+      "J’ouvre",
+      "ÇA S’ALLUME",
+      "#ff5a45"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "whoosh"
+    ]
+   ],
+   "g": 0.4
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "large"
+    ],
+    [
+     0.6,
+     "Eg",
+     0.16
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Reflechit",
+    "H"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.7
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.5,
+     "pense",
+     "ENZO RÉFLÉCHIT",
+     4
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "On saura *jamais.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.06
+    ]
+   ],
+   "E": [
+    "Soupir",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "C’est ça,|la *science.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Éteignez déjà le *salon.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "MYSTÈRE NON RÉSOLU",
+     "Frigo 1 – 0 Science"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

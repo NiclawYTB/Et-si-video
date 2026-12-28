@@ -1,0 +1,502 @@
+{
+ "titre": "Et si ça faisait un an qu’on est sur ce canapé ? 🛋️ | Le Canapé #6",
+ "description": "1er janvier, premier débat de l’année. Et la pizza est toujours là.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#bonneannee",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "T’as pas mangé depuis combien de temps ? Depuis l’année dernière ? 🍕",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si ça faisait|un *AN qu’on est là ?",
+   "s": [
+    [
+     0,
+     "large",
+     0.08
+    ],
+    [
+     "w5",
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "dit": "Et si ça faisait un an qu'on est là ?",
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI ÇA FAISAIT UN AN",
+      "QU’ON EST SUR CE CANAPÉ ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "w5",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "On s’est assis *hier.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.18
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Hier, c’était|l’année *dernière.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14,
+     [
+      "w3"
+     ]
+    ]
+   ],
+   "E": [
+    "Un",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ],
+   "g": 0.5
+  },
+  {
+   "q": "S",
+   "x": "Ah *ouais…",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.8
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "duo",
+     "TEMPS SUR LE CANAPÉ",
+     [
+      "En vrai",
+      "1 JOUR",
+      "#58c46a"
+     ],
+     [
+      "Selon Enzo",
+      "1 AN",
+      "#ff5a45"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ]
+   ],
+   "g": 0.6
+  },
+  {
+   "q": "E",
+   "x": "T’as mangé *quand ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "L’année *dernière.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Reflechit",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.6
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Frérot,|ça fait un *AN !",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.16
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "dit": "Frérot, ça fait un an !",
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "C’est pour ça|que j’ai *faim.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "p": 1.0,
+   "s": [
+    [
+     0,
+     "large"
+    ]
+   ],
+   "S": [
+    "Repos",
+    "B"
+   ],
+   "E": [
+    "Repos",
+    "B"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et la *pizza,|elle date de quand ?",
+   "s": [
+    [
+     0,
+     "pizza",
+     0.12
+    ],
+    [
+     "55%",
+     "Eg",
+     0.08
+    ]
+   ],
+   "E": [
+    "Parle",
+    "B"
+   ],
+   "S": [
+    "Repos",
+    "B"
+   ],
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "L’année *dernière.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "E",
+   "x": "C’est une pizza|de *collection.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Facepalm",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.8
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "On la *goûte ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "T’es fou ?|Elle prend de la *valeur.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14,
+     [
+      "w6"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   },
+   "fx": [
+    [
+     "w6",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Moi, on m’a pas nourri|depuis l’année *dernière.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "POISSON OUBLIÉ",
+     "365 jours, zéro granulé"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

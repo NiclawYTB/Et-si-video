@@ -1,0 +1,527 @@
+{
+ "titre": "Et si c’était la télé qui nous regarde ? 📺 | Le Canapé #7",
+ "description": "La télé est éteinte. Enfin, c’est ce qu’ils croient.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Vous nous regardez depuis où ? 👀",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si c’était la *télé|qui nous *regarde ?",
+   "s": [
+    [
+     0,
+     "Eb",
+     0.08
+    ],
+    [
+     "w5",
+     "large",
+     0.06
+    ]
+   ],
+   "E": [
+    "Parle",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     "w5",
+     "titre",
+     [
+      "ET SI C’ÉTAIT LA TÉLÉ",
+      "QUI NOUS REGARDE ?"
+     ]
+    ],
+    [
+     "w5",
+     99,
+     "tele",
+     "EN DIRECT",
+     "Le Canapé, saison 1"
+    ]
+   ],
+   "fx": [
+    [
+     "w5",
+     "bip"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Elle est *éteinte.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Nous *aussi.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "fx": [
+    [
+     "w1",
+     "boum"
+    ]
+   ],
+   "g": 0.5
+  },
+  {
+   "q": "S",
+   "x": "On fait *quoi, là ?",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.6
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "*Rien.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ]
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Depuis *quand ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.08
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.7
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "*Mardi.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "S",
+   "x": "C’est une série *nulle.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.06
+    ]
+   ],
+   "S": [
+    "Soupir",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "E"
+   ],
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Y a *deux personnages.",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Compte",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Et un *poisson.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ],
+    [
+     "50%",
+     "poisson",
+     0.05
+    ]
+   ],
+   "S": [
+    "Pointe",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "C’est lui,|le *héros ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.1
+    ]
+   ],
+   "E": [
+    "Parle",
+    "F"
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "J’espère *pas.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Tu crois|qu’on va être *annulés ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "fx": [
+    [
+     "w5",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Vite.|Fais un *truc.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 1
+    }
+   },
+   "g": 0.1
+  },
+  {
+   "p": 2.1,
+   "s": [
+    [
+     0,
+     "large",
+     0.02
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Hausse",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "sourire": 1
+    },
+    "S": {
+     "sourire": 0.6
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "tele",
+     "EN DIRECT",
+     "1 spectateur"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Quel *épisode !",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Explique",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.9
+    }
+   },
+   "fx": [
+    [
+     "w1",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "J’ai *zappé.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "SÉRIE ANNULÉE",
+     "0 spectateur"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}
