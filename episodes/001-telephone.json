@@ -233,7 +233,7 @@
     },
     {
      "qui": "sam",
-     "dit": "Trois ?!",
+     "dit": "Numéro trois ?!",
      "camera": "gros:sam",
      "son": "aie",
      "apres": 0.25,
@@ -341,7 +341,7 @@
     },
     {
      "qui": "leo",
-     "dit": "Mais chut !",
+     "dit": "Mais tais-toi !",
      "camera": "gros:leo",
      "apres": 0.25,
      "acteurs": {
@@ -374,7 +374,7 @@
    "temps": [
     {
      "qui": "leo",
-     "dit": "Inès, attends ! Faut que je te dise un truc.",
+     "dit": "Inès, attends ! Je dois te parler.",
      "camera": "moyen",
      "acteurs": {
       "ines": {
