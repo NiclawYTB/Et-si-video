@@ -50,12 +50,13 @@ def prepare(ep):
             t,x=replique(l); a=.02 if n==0 else .03; g=l.get('g',.17); d=round(a+len(x)/SR+g,3); l['son']=x
             p=SR//IPS; e=np.array([np.sqrt(np.mean(x[k:k+p]**2)) for k in range(0,len(x),p)]); e=np.clip(e/np.percentile(e,88)*85,0,99).astype(int).tolist()+[0]
             # instants des mots affichés, d'après la relecture
-            txt,m=oreille.ecoute(x,SR); A=mots(l['x']); w=[None]*len(A)
-            if 'dit' not in l:
+            txt,m=oreille.ecoute(x,SR); A=mots(l['x']); w=[None]*len(A); lg=[len(z)+1 for z in A]
+            if 'dit' in l: w=oreille.instants(A,m); lg=[len(' '.join(oreille.lettres(z)))+1 for z in A]
+            else:
                 sa=[''.join(oreille.net(z)) for z in A]; sb=[''.join(oreille.net(z[0])) for z in m]
                 for i,j,k in difflib.SequenceMatcher(None,sa,sb).get_matching_blocks():
                     for q in range(k): w[i+q]=max(0,m[j+q][1])
-            w[0]=0. if w[0] is None else min(w[0],.1); L=np.cumsum([0]+[len(z)+1 for z in A]); con=[i for i in range(len(A)) if w[i] is not None]
+            w[0]=0. if w[0] is None else min(w[0],.1); L=np.cumsum([0]+lg); con=[i for i in range(len(A)) if w[i] is not None]
             w=np.interp(L[:-1],[L[i] for i in con]+[L[-1]],[w[i] for i in con]+[len(x)/SR]); w=np.maximum.accumulate(w).round(3).tolist()
             VX.append(dict(d=d,a=a,n=round(len(x)/SR,3),e=e,w=w)); l['_w']=w; l['_a']=a; l['_d']=d
             rap.append((l['q'],t,txt,round(difflib.SequenceMatcher(None,''.join(oreille.net(t)),''.join(oreille.net(txt))).ratio(),2)))
