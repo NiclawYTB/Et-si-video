@@ -130,8 +130,8 @@
 - **ENZO :** Frérot ?
 - **SOFIANE :** Presque.
 - *(les deux regardent le poisson)*
-- **POISSON :** Je m’appelle Michel.
-- *Carton : ENCHANTÉ, MICHEL / après deux ans de coloc*
+- **POISSON :** Je m’appelle Gérard.
+- *Carton : ENCHANTÉ, GÉRARD / après cinq ans de coloc*
 
 ## 6. Et si tu savais garder un secret ? 🤫 | Le Canapé #24
 

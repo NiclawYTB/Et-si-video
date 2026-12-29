@@ -41,7 +41,7 @@ ep(21,'prenom','Et si t’avais oublié mon prénom ? 😬 | Le Canapé #21','De
  P(1.7,[[0,'Eg',.14]],R('E'),['Repos','T'],h={'E':{'haut':1.2}},fx=TIC+[[1.2,'tic']]),
  D('E','*Frérot ?',[[0,'deux',.08]],['Hausse','S'],R('E'),h={'E':{'haut':1.1,'sourire':.4}},fx=[['w0','faux']],g=.45),
  D('S','*Presque.',[[0,'Sg',.10]],['Hausse','E'],R('S'),h={'S':{'las':.2}}),
- *chute('Je m’appelle *Michel.'), fin('ENCHANTÉ, MICHEL','après deux ans de coloc')],
+ *chute('Je m’appelle *Gérard.'), fin('ENCHANTÉ, GÉRARD','après cinq ans de coloc')],
  ouv=('F','w4','large','w5'))
 
 ep(22,'vu','Et si t’avais répondu, mais dans ta tête ? 💬 | Le Canapé #22','Sofiane a répondu. Dans sa tête. Et ça s’est très mal passé.',T,'Combien de gens attendent une réponse que t’as donnée dans ta tête ? 💬',[
