@@ -270,9 +270,9 @@
      "50%",
      99,
      "compteur",
-     "JANVIER",
-     "SPORT",
-     null,
+     "LE SPORT",
+     "STOP",
+     "#ff5a45",
      1
     ]
    ],
@@ -389,15 +389,15 @@
      0.1,
      99,
      "duo",
-     "PROGRAMME 2027",
+     "CE QU’ENZO ARRÊTE",
      [
       "Janvier",
-      "SPORT",
-      "#58c46a"
+      "LE SPORT"
      ],
      [
       "Février",
-      "SE LEVER"
+      "SE LEVER",
+      "#ff5a45"
      ]
     ]
    ],

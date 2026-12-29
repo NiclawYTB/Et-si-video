@@ -26,7 +26,7 @@
     ]
    ],
    "E": [
-    "Compte",
+    "Explique",
     "S"
    ],
    "S": [
@@ -92,8 +92,8 @@
      "w4",
      99,
      "compteur",
-     "RÉDUCTION",
-     "–100 %",
+     "REMISE DE",
+     "100 %",
      null,
      1
     ]
@@ -133,8 +133,8 @@
      0,
      99,
      "compteur",
-     "RÉDUCTION",
-     "–100 %",
+     "REMISE DE",
+     "100 %",
      null,
      0
     ]
@@ -168,8 +168,8 @@
      0,
      99,
      "compteur",
-     "RÉDUCTION",
-     "–150 %",
+     "REMISE DE",
+     "150 %",
      null,
      1
     ]
@@ -209,8 +209,8 @@
      0,
      99,
      "compteur",
-     "RÉDUCTION",
-     "–150 %",
+     "REMISE DE",
+     "150 %",
      null,
      0
     ]
@@ -247,8 +247,8 @@
      0,
      99,
      "compteur",
-     "RÉDUCTION",
-     "–500 %",
+     "REMISE DE",
+     "500 %",
      "#ff5a45",
      1
     ]
