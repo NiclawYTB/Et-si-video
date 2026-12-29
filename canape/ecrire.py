@@ -152,7 +152,7 @@ ep(10,'cinq-minutes','Et si « cinq minutes », ça durait cinq minutes ? ⏱️
  P(1.7,[[0,'large'],[.7,'Eg',.16]],R('T'),['Reflechit','H'],h={'E':{'bas':.8}},hud=[[.2,1.5,'pense','ENZO CALCULE',2]]),
  D('E','Donc|*deux *semaines ?',[[0,'E',.06]],['Compte','S'],R('E'),h={'E':{'haut':.8}}),
  D('S','Large. J’ai le *temps.',[[0,'deux',.08]],['Soupir','T'],R('S'),h={'S':{'sourire':.6}},fx=[['w3','gling']]),
- *poisson('Et changer mon *eau ?'), fin('« J’ARRIVE »','Arrivée prévue : en mars')])
+ *poisson('Et mon *eau,|on la change *quand ?'), fin('« J’ARRIVE »','Arrivée prévue : en mars')])
 
 ep(11,'cerveau','Et si on avait un seul cerveau pour deux ? 🧠 | Le Canapé #5','Un cerveau, deux colocs. Reste à savoir qui l’a en ce moment.',T,'Entre toi et ton pote, c’est qui qui a le cerveau ? 🧠',[
  D('E','Et si on avait|un *cerveau pour deux ?',[[0,'deux',.04]],['Un','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI ON AVAIT','UN CERVEAU POUR DEUX ?']]],fx=[['w4','boum']]),
