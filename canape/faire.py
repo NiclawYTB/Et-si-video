@@ -3,6 +3,7 @@
   python3 faire.py episodes/03-vingt-balles.json --son        voix seulement, relues par reconnaissance vocale
   python3 faire.py episodes/03-vingt-balles.json --images     planche de contrôle
   python3 faire.py episodes/03-vingt-balles.json -o ../videos/03.mp4
+  python3 faire.py episodes/03-vingt-balles.json --bande -o ../videos/03.mp4   remplace le son d'une vidéo déjà faite, image intacte
 """
 import argparse,base64,difflib,functools,hashlib,http.server,json,re,subprocess,sys,threading
 from pathlib import Path
@@ -10,12 +11,13 @@ from pathlib import Path
 import numpy as np
 ICI=Path(__file__).resolve().parent; sys.path[:0]=[str(ICI),str(ICI.parent)]
 from moteur import son as S
-import voix,oreille
+import voix,oreille,mixage
 SR=44100; IPS=30
 # voix Supertonic : numéro, vitesse, demi-tons, effet
 QUI={'E':(5,1.02,0,None),'S':(9,1.0,0,None),'F':(8,.95,5,'eau')}
 CACHE=Path.home()/'.cache/et-si/canape'
 CREDIT='Voix : synthèse vocale Supertonic 3'
+MUSIQUE=True      # petite musique synthétisée, 24 dB sous les voix : ne change pas le taux de mots compris (17 épisodes) ; "musique": true ou false dans le JSON, ou --musique / --sans-musique
 def nettoie(x): return re.sub(r' +',' ',x.replace('|',' ').replace('*',''))
 def mots(x):
     m=[]
@@ -48,15 +50,16 @@ def prepare(ep):
             t,x=replique(l); a=.02 if n==0 else .03; g=l.get('g',.17); d=round(a+len(x)/SR+g,3); l['son']=x
             p=SR//IPS; e=np.array([np.sqrt(np.mean(x[k:k+p]**2)) for k in range(0,len(x),p)]); e=np.clip(e/np.percentile(e,88)*85,0,99).astype(int).tolist()+[0]
             # instants des mots affichés, d'après la relecture
-            txt,m=oreille.ecoute(x,SR); A=mots(l['x']); w=[None]*len(A)
-            if 'dit' not in l:
+            txt,m=oreille.ecoute(x,SR); A=mots(l['x']); w=[None]*len(A); lg=[len(z)+1 for z in A]
+            if 'dit' in l: w=oreille.instants(A,m); lg=[len(' '.join(oreille.lettres(z)))+1 for z in A]
+            else:
                 sa=[''.join(oreille.net(z)) for z in A]; sb=[''.join(oreille.net(z[0])) for z in m]
                 for i,j,k in difflib.SequenceMatcher(None,sa,sb).get_matching_blocks():
                     for q in range(k): w[i+q]=max(0,m[j+q][1])
-            w[0]=0. if w[0] is None else min(w[0],.1); L=np.cumsum([0]+[len(z)+1 for z in A]); con=[i for i in range(len(A)) if w[i] is not None]
+            w[0]=0. if w[0] is None else min(w[0],.1); L=np.cumsum([0]+lg); con=[i for i in range(len(A)) if w[i] is not None]
             w=np.interp(L[:-1],[L[i] for i in con]+[L[-1]],[w[i] for i in con]+[len(x)/SR]); w=np.maximum.accumulate(w).round(3).tolist()
             VX.append(dict(d=d,a=a,n=round(len(x)/SR,3),e=e,w=w)); l['_w']=w; l['_a']=a; l['_d']=d
-            rap.append((l['q'],t,txt,round(difflib.SequenceMatcher(None,''.join(oreille.net(t)),''.join(oreille.net(txt))).ratio(),2)))
+            rap.append((l['q'],t,txt,round(difflib.SequenceMatcher(None,''.join(oreille.lettres(t)),''.join(oreille.lettres(txt))).ratio(),2)))
         else: l['_d']=l['p']
         def T(v):
             if isinstance(v,str):
@@ -71,24 +74,26 @@ def prepare(ep):
         for z in H: z[0]=T(z[0]); z[1]=T(z[1])
         t0+=l['_d']
     ep['VX']=VX; ep['duree']=t0; return rap
-def extra(nom):
-    al=np.random.default_rng(3); n=lambda s:int(s*SR); tt=lambda s:np.arange(n(s))/SR
-    if nom=='tic': return al.normal(0,1,n(.02))*np.exp(-tt(.02)/.004)*.10
-    if nom=='tampon': return S.bruit('boum')[:n(.3)]*.8+np.pad(al.normal(0,1,n(.05))*np.exp(-tt(.05)/.012)*.3,(0,n(.3)-n(.05)))
-    if nom=='gong': t=tt(1.6); return sum(a*np.sin(2*np.pi*f*t) for f,a in((98,.5),(147,.3),(233,.18),(311,.1)))*np.exp(-t/.5)*.5
-    if nom=='faux': t=tt(.5); return np.sign(np.sin(2*np.pi*np.where(t<.22,196,147)*t))*np.minimum(1,(.5-t)*12)*.07
-    if nom=='plouf': t=tt(.55); b=al.normal(0,1,len(t)); b=np.convolve(b,np.ones(7)/7,'same')*np.exp(-t/.07)*.55; ph=2*np.pi*np.cumsum(260+520*np.minimum(1,t/.16))/SR; return b+np.sin(ph)*np.exp(-t/.09)*.30
-    return S.bruit(nom)
-def bande(ep,sortie):
-    N=int(ep['duree']*SR)+1; s=np.zeros(N)
-    def pose(x,t,v=1.):
-        d=max(0,int(t*SR)); x=x[:max(0,N-d)]; s[d:d+len(x)]+=x*v
-    al=np.random.default_rng(1); br=np.convolve(al.normal(0,1,N),np.ones(90)/90,'same'); s+=br*.010
-    for k in range(int(ep['duree'])+1): pose(extra('tic'),k,.55 if k%2 else .75)
-    for l in ep['EP']:
-        if 'son' in l: pose(l['son'],l['t0']+l['_a'])
-        for t,n in l.get('fx',[]): pose(extra(n),l['t0']+t,.32 if n=='boum' else .5)
-    S.finaliser(s,sortie)
+def bande(ep,sortie,musique=None): S.ecrire(sortie,mixage.mixer(ep,ep.get('musique',MUSIQUE) if musique is None else musique))
+def sonde(f,flux,quoi): return subprocess.run(['ffprobe','-v','error','-select_streams',flux,'-show_entries','stream='+quoi,'-of','csv=p=0',str(f)],capture_output=True,text=True).stdout.strip()
+def empreinte(f): return subprocess.run(['ffmpeg','-v','error','-i',str(f),'-map','0:v:0','-c','copy','-f','md5','-'],capture_output=True,text=True,check=True).stdout.strip()
+def remplace(ep,o,musique=None):
+    """nouvelle bande son dans une vidéo existante : image copiée octet par octet, refus si la vidéo ne correspond pas à l'épisode"""
+    dv=float(sonde(o,'v:0','duration')); prevu=int(ep['duree']*IPS)/IPS
+    if abs(dv-prevu)>.05: sys.exit(f'{o} dure {dv:.3f} s, cet épisode en fait {prevu:.3f} : vidéo à refaire, rien n’a été changé')
+    if sonde(o,'a:0','codec_name'):     # les voix de la vidéo doivent tomber aux mêmes instants que celles de l'épisode
+        v=np.zeros(int(ep['duree']*SR)+SR)
+        for l in ep['EP']:
+            if 'son' in l: d=int((l['t0']+l['_a'])*SR); v[d:d+len(l['son'])]=l['son']
+        z=S.lire(o); n=min(len(z),len(v))//441; e=[(lambda q:q-q.mean())(np.sqrt((y[:n*441].reshape(n,441)**2).mean(1))) for y in (v,z)]
+        c=[float((e[0][max(0,-k):n-max(0,k)]*e[1][max(0,k):n-max(0,-k)]).sum()/np.sqrt((e[0]**2).sum()*(e[1]**2).sum())) for k in range(-50,51)]; k=int(np.argmax(c))-50
+        if abs(k)>2 or max(c)<.6: sys.exit(f'{o} : les voix ne correspondent pas à cet épisode (ressemblance {max(c):.2f}, décalage {k*10} ms), rien n’a été changé')
+    w=o.with_name('tmp-'+o.stem+'.wav'); tmp=o.with_name('tmp-'+o.name); av=empreinte(o)
+    try:
+        bande(ep,w,musique); subprocess.run(['ffmpeg','-v','error','-y','-i',str(o),'-i',str(w),'-map','0:v:0','-map','1:a:0','-c:v','copy','-af',f'atrim=end={dv}','-c:a','aac','-b:a','160k','-movflags','+faststart',str(tmp)],check=True)
+        assert empreinte(tmp)==av,'image modifiée'; d2,da=float(sonde(tmp,'v:0','duration')),float(sonde(tmp,'a:0','duration')); assert abs(d2-dv)<.001 and abs(da-dv)<.05,('durée',dv,d2,da); tmp.replace(o)
+    finally: w.unlink(missing_ok=True); tmp.unlink(missing_ok=True)
+    print(f'{o} : son remplacé, image identique, {dv:.3f} s (son {da:.3f} s)')
 def serveur():
     class H(http.server.SimpleHTTPRequestHandler):
         def log_message(self,*a): pass
@@ -131,11 +136,13 @@ def rendu(ep,h,n,ecrit):
         for im in pret.pop(d): ecrit(base64.b64decode(im))
     for t in T: t.join()
 def main():
-    a=argparse.ArgumentParser(); a.add_argument('ep',type=Path); a.add_argument('-o',type=Path); a.add_argument('--son',action='store_true'); a.add_argument('--images',action='store_true'); a.add_argument('--debut',action='store_true',help='ne refait que la première réplique et la recolle devant la vidéo existante'); x=a.parse_args()
+    a=argparse.ArgumentParser(); a.add_argument('ep',type=Path); a.add_argument('-o',type=Path); a.add_argument('--son',action='store_true'); a.add_argument('--images',action='store_true'); a.add_argument('--debut',action='store_true',help='ne refait que la première réplique et la recolle devant la vidéo existante')
+    a.add_argument('--bande',action='store_true',help='remplace seulement le son de la vidéo -o, en quelques secondes'); a.add_argument('--musique',action='store_true',default=None); a.add_argument('--sans-musique',dest='musique',action='store_false'); x=a.parse_args()
     ep=json.loads(x.ep.read_text(encoding='utf-8')); rap=prepare(ep); print(f"{x.ep.stem} : {ep['duree']:.1f} s")
     for q,t,u,r in rap:
         if r<.93: print(f'  ⚠ {q} {r} « {t} » entendu « {u} »')
     if x.son: return
+    if x.bande: return remplace(ep,x.o,x.musique)
     from playwright.sync_api import sync_playwright
     h=serveur(); n=int(ep['duree']*IPS)
     with sync_playwright() as p:
@@ -155,7 +162,7 @@ def main():
         if x.debut:
             n=int(round(ep['EP'][1]['t0']*IPS)); du=float(subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=duration','-of','csv=p=0',str(o)],capture_output=True,text=True).stdout)
             assert abs(du-int(ep['duree']*IPS)/IPS)<.05,('durée différente, refaire la vidéo entière',du,ep['duree'])
-        o.parent.mkdir(parents=True,exist_ok=True); w=o.with_suffix('.wav'); bande(ep,w); tmp=o.with_name('tmp-'+o.name)
+        o.parent.mkdir(parents=True,exist_ok=True); w=o.with_suffix('.wav'); bande(ep,w,x.musique); tmp=o.with_name('tmp-'+o.name)
         f=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',str(IPS),'-i','-','-i',str(w),'-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','20','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',str(tmp)],stdin=subprocess.PIPE)
         if x.debut:
             f.stdin.close(); f.wait(); cmd=['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',str(IPS),'-i','-','-i',str(o),'-filter_complex',f'[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,settb=1/{IPS},setpts=N[a];[1:v]trim=start_frame={n},setsar=1,settb=1/{IPS},setpts=N[b];[a][b]concat=n=2:v=1[v]','-i',str(w),'-map','[v]','-map','2:a','-c:v','libx264','-preset','veryfast','-crf','18','-r',str(IPS),'-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',str(tmp)]; f=subprocess.Popen(cmd,stdin=subprocess.PIPE)
