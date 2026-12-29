@@ -22,10 +22,7 @@
     [
      "w4",
      "large",
-     0.05,
-     [
-      "w6"
-     ]
+     0.05
     ]
    ],
    "E": [
@@ -77,25 +74,25 @@
   },
   {
    "q": "S",
-   "x": "*Nous ? Pas du tout.",
+   "x": "*Nous ?|Pas du tout.",
    "s": [
     [
      0,
-     "Sg",
+     "profil",
      0.1
     ]
    ],
    "S": [
-    "Hausse",
+    "Penche",
     "E"
    ],
    "E": [
-    "Repos",
+    "Penche",
     "S"
    ],
    "h": {
     "S": {
-     "las": 0.2
+     "haut": 0.6
     }
    }
   },
@@ -217,7 +214,7 @@
   },
   {
    "q": "S",
-   "x": "*Phrases. Et alors ?",
+   "x": "*Phrases.|Et alors ?",
    "s": [
     [
      0,
@@ -365,8 +362,8 @@
    "s": [
     [
      0,
-     "Eg",
-     0.12
+     "E",
+     0.08
     ]
    ],
    "E": [
@@ -462,7 +459,7 @@
   },
   {
    "q": "F",
-   "x": "Moi, je retourne|chez ma *mère.",
+   "x": "Je retourne|chez ma *mère.",
    "s": [
     [
      0,

@@ -22,10 +22,7 @@
     [
      "w4",
      "deux",
-     0.05,
-     [
-      "w6"
-     ]
+     0.05
     ]
    ],
    "E": [
@@ -78,21 +75,21 @@
    "s": [
     [
      0,
-     "Sg",
+     "profil",
      0.1
     ]
    ],
    "S": [
-    "Hausse",
+    "Explique",
     "E"
    ],
    "E": [
-    "Repos",
+    "Penche",
     "S"
    ],
    "h": {
     "S": {
-     "las": 0.18
+     "haut": 0.4
     }
    }
   },
@@ -502,7 +499,7 @@
   },
   {
    "q": "F",
-   "x": "Moi, je vous parle|depuis un *an.",
+   "x": "Un *an|que je vous *parle.",
    "s": [
     [
      0,
