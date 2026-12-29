@@ -1,0 +1,580 @@
+{
+ "titre": "Et si « comme tu veux », ça voulait dire non ? 🍝 | Le Canapé #20",
+ "description": "Enzo demande ce qu’on mange. Sofiane dit « comme tu veux ». C’était un piège.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "C’est qui, le « comme tu veux » qui dit non à tout ? Tague 👀",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si *comme *tu *veux,|ça voulait dire *non ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w5",
+     "deux",
+     0.05,
+     [
+      "w8"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI « COMME TU VEUX »",
+      "ÇA VOULAIT DIRE NON ?"
+     ]
+    ]
+   ],
+   "ouv": "poisson",
+   "fx": [
+    [
+     0,
+     "plouf"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w5",
+     "whoosh"
+    ],
+    [
+     "w8",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "N’importe *quoi.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "On mange *quoi, ce soir ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.6
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Comme tu *veux.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.5
+    }
+   },
+   "g": 0.22
+  },
+  {
+   "q": "E",
+   "x": "Des *pâtes ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.1
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.9,
+     "sourire": 0.6
+    }
+   },
+   "g": 0.12
+  },
+  {
+   "q": "S",
+   "x": "Ah *non.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14,
+     [
+      "w1"
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.7
+    }
+   },
+   "fx": [
+    [
+     "w1",
+     "boum"
+    ]
+   ],
+   "g": 0.4
+  },
+  {
+   "q": "E",
+   "x": "Donc c’est pas|comme je *veux.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.06
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.5
+    }
+   },
+   "hud": [
+    [
+     0.1,
+     99,
+     "duo",
+     "DICTIONNAIRE DU CANAPÉ",
+     [
+      "Comme tu veux",
+      "NON",
+      "#ff5a45"
+     ],
+     [
+      "Ah non",
+      "NON AUSSI",
+      "#ff5a45"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "whoosh"
+    ]
+   ],
+   "g": 0.45
+  },
+  {
+   "q": "S",
+   "x": "Si.|Mais t’as mal *voulu.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.15
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Faut vouloir *quoi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "La même chose|que *moi.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.3
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Et tu veux *quoi, toi ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Comme tu *veux.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14,
+     [
+      "w2"
+     ]
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.5
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "boum"
+    ]
+   ],
+   "g": 0.25
+  },
+  {
+   "p": 1.4,
+   "s": [
+    [
+     0,
+     "large"
+    ],
+    [
+     0.55,
+     "Eg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Reflechit",
+    "H"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.8
+    }
+   },
+   "hud": [
+    [
+     0.1,
+     1.25,
+     "pense",
+     "MENU EN COURS",
+     2
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Du *poisson ?",
+   "s": [
+    [
+     0,
+     "deux",
+     0.06
+    ]
+   ],
+   "E": [
+    "Pointe",
+    "F"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   },
+   "g": 0.25
+  },
+  {
+   "q": "S",
+   "x": "Ah bah *voilà !",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 1,
+     "haut": 0.8
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "p": 0.95,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "sourire": 1,
+     "haut": 0.4
+    },
+    "E": {
+     "sourire": 1,
+     "haut": 0.6
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "C’est très bien,|les *pâtes.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "CE SOIR : PÂTES",
+     "Le poisson a tranché"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

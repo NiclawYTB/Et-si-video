@@ -1,0 +1,593 @@
+{
+ "titre": "Et si t’avais regardé la suite sans moi ? 😱 | Le Canapé #23",
+ "description": "On avait dit qu’on la regardait ensemble. ENSEMBLE.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Tague la personne qui a déjà regardé un épisode sans toi 😤",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si t’avais regardé|la suite sans *moi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w4",
+     "large",
+     0.05,
+     [
+      "w7"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI T’AVAIS REGARDÉ",
+      "LA SUITE SANS MOI ?"
+     ]
+    ]
+   ],
+   "ouv": "face",
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ],
+    [
+     "w7",
+     "boum"
+    ]
+   ],
+   "choc": [
+    0.13
+   ]
+  },
+  {
+   "q": "S",
+   "x": "*Jamais de la vie.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.6
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Hier, t’as rigolé|*avant la blague.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.7
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Je suis *rapide.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "T’as dit *adieu|à Kévin.",
+   "s": [
+    [
+     0,
+     "E",
+     0.1
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.5
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Par *politesse.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.15
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Il va très *bien,|Kévin !",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "KÉVIN",
+     "EN VIE",
+     "#58c46a",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "pop"
+    ]
+   ],
+   "g": 0.4
+  },
+  {
+   "q": "S",
+   "x": "*Profite.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.16,
+     [
+      "w0"
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.25
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "KÉVIN",
+     "?",
+     "#ff5a45",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     "w0",
+     "boum"
+    ]
+   ],
+   "g": 0.3
+  },
+  {
+   "p": 1.3,
+   "s": [
+    [
+     0,
+     "Eg",
+     0.16
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.3
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "KÉVIN",
+     "?",
+     "#ff5a45",
+     0
+    ]
+   ],
+   "fx": [
+    [
+     0.3,
+     "tic"
+    ],
+    [
+     0.6,
+     "tic"
+    ],
+    [
+     0.9,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Il va *mourir ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "J’ai rien *dit.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.6
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "C’était *notre série !",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Pointe",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.9
+    }
+   },
+   "fx": [
+    [
+     "w1",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "J’ai vu *qu’un épisode.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.3
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "*Lequel ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.8
+    }
+   },
+   "g": 0.35
+  },
+  {
+   "q": "S",
+   "x": "Le *dernier.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14,
+     [
+      "w1"
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.7
+    }
+   },
+   "fx": [
+    [
+     "w1",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 1.1
+    },
+    "E": {
+     "bas": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Il m’a dit que c’était|*notre série.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "DOUBLE TRAHISON",
+     "Repose en paix, Kévin"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,505 @@
+{
+ "titre": "Et si t’avais oublié mon prénom ? 😬 | Le Canapé #21",
+ "description": "Deux ans de coloc. Il est un peu tard pour demander.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "T’appelles qui « frérot » parce que t’as oublié son prénom ? 👇",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si t’avais oublié|mon *prénom ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w4",
+     "mid",
+     0.05,
+     [
+      "w5"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI T’AVAIS OUBLIÉ",
+      "MON PRÉNOM ?"
+     ]
+    ]
+   ],
+   "ouv": "face",
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ],
+    [
+     "w5",
+     "boum"
+    ]
+   ],
+   "choc": [
+    0.13
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Impossible, *frérot.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.18
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Bah *vas-y.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   },
+   "g": 0.3
+  },
+  {
+   "q": "S",
+   "x": "Tu me *testes,|mon grand ?",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.6
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Ça commence par *quoi ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Un",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.4
+    }
+   },
+   "g": 0.35
+  },
+  {
+   "q": "S",
+   "x": "Par une *majuscule.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "E",
+   "x": "On vit *ensemble,|frérot !",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Justement.|C’est trop *tard pour demander.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ],
+    [
+     "w1",
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.15
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "C’est *Enzo.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Soupir",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "las": 0.3
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "J’allais le *dire.|Et *moi, c’est quoi ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.5
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "boum"
+    ]
+   ],
+   "g": 0.1
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "fx": [
+    [
+     0.3,
+     "tic"
+    ],
+    [
+     0.6,
+     "tic"
+    ],
+    [
+     0.9,
+     "tic"
+    ],
+    [
+     1.2,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "*Frérot ?",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1,
+     "sourire": 0.4
+    }
+   },
+   "fx": [
+    [
+     "w0",
+     "faux"
+    ]
+   ],
+   "g": 0.45
+  },
+  {
+   "q": "S",
+   "x": "*Presque.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Et moi, c’est *Michel.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "ENCHANTÉ",
+     "après deux ans de coloc"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

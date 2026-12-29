@@ -1,0 +1,498 @@
+{
+ "titre": "Et si on avait la même brosse à dents ? 🪥 | Le Canapé #26",
+ "description": "La bleue est à Enzo. La bleue est à Sofiane. Voilà.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "T’es sûr à 100 % de la tienne ? Tague ton coloc 🪥",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si on avait|la même *brosse à *dents ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w4",
+     "mid",
+     0.05,
+     [
+      "w6"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI ON AVAIT LA MÊME",
+      "BROSSE À DENTS ?"
+     ]
+    ]
+   ],
+   "ouv": "poisson",
+   "fx": [
+    [
+     0,
+     "plouf"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ],
+    [
+     "w6",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "T’es *dégueulasse.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.8
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "C’est laquelle,|la *tienne ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.6
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "La *bleue.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "g": 0.1
+  },
+  {
+   "p": 1.3,
+   "s": [
+    [
+     0,
+     "Eg",
+     0.18
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.3
+    }
+   },
+   "fx": [
+    [
+     0.3,
+     "tic"
+    ],
+    [
+     0.6,
+     "tic"
+    ],
+    [
+     0.9,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "La bleue,|c’est la *mienne.",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Un",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   },
+   "hud": [
+    [
+     "w2",
+     99,
+     "gros",
+     "1 BROSSE",
+     "pour deux bouches",
+     "#7cc8ff"
+    ]
+   ],
+   "fx": [
+    [
+     "w2",
+     "boum"
+    ]
+   ],
+   "g": 0.5
+  },
+  {
+   "q": "S",
+   "x": "C’est pour ça|qu’elle est *mouillée !",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 1.1
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Je croyais|que c’était la *rosée.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.7
+    }
+   },
+   "g": 0.35
+  },
+  {
+   "q": "S",
+   "x": "Bon.|Prends la *verte.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Pointe",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Elle est à *qui,|la verte ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "À *personne.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.3
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "T’es *sûr ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Sûr. Je la prends|le *dimanche.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.6
+    },
+    "E": {
+     "haut": 1
+    }
+   },
+   "fx": [
+    [
+     "w5",
+     "gling"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 1.3
+    },
+    "E": {
+     "haut": 1.3
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "La verte, c’est|pour mon *bocal.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "HALEINE : POISSON",
+     "surtout le dimanche"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,528 @@
+{
+ "titre": "Et si on partait vraiment en vacances ? ✈️ | Le Canapé #27",
+ "description": "Douze personnes sont chaudes. Zéro ont réservé.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Tague le groupe qui part « cet été » depuis cinq ans ✈️",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si on partait *vraiment|en vacances ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w4",
+     "large",
+     0.05
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1,
+     "sourire": 0.5
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI ON PARTAIT VRAIMENT",
+      "EN VACANCES ?"
+     ]
+    ]
+   ],
+   "ouv": "face",
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ],
+    [
+     "w4",
+     "boum"
+    ]
+   ],
+   "choc": [
+    0.13
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Tout le groupe|est *chaud.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.5
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Et qui a *réservé ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   },
+   "g": 0.3
+  },
+  {
+   "q": "S",
+   "x": "*Personne.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   },
+   "hud": [
+    [
+     0.05,
+     99,
+     "duo",
+     "VACANCES ENTRE POTES",
+     [
+      "Chauds",
+      "12",
+      "#58c46a"
+     ],
+     [
+      "Ont réservé",
+      "0",
+      "#ff5a45"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     0.05,
+     "whoosh"
+    ],
+    [
+     "w0",
+     "boum"
+    ]
+   ],
+   "g": 0.75
+  },
+  {
+   "q": "E",
+   "x": "Bon.|Je *réserve, moi.",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Un",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.7
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "*Arrête !",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.16,
+     [
+      "w0"
+     ]
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 1.1
+    }
+   },
+   "fx": [
+    [
+     "w0",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Bah *quoi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Après,|faudra y *aller.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ],
+    [
+     "w1",
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.6
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "p": 1.5,
+   "s": [
+    [
+     0,
+     "large",
+     0.05
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Reflechit",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    },
+    "S": {
+     "haut": 0.4
+    }
+   },
+   "fx": [
+    [
+     0.5,
+     "tic"
+    ],
+    [
+     1.0,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Avec les *gens ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "*Tous les gens.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.7
+    }
+   },
+   "g": 0.3
+  },
+  {
+   "q": "E",
+   "x": "Et je mets *quoi|sur le groupe ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Compte",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.4
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Trop *chaud, les gars !",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.7
+    }
+   },
+   "fx": [
+    [
+     "w1",
+     "gling"
+    ]
+   ],
+   "g": 0.3
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Attendez…|y a un *groupe ?",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "GROUPE : 12 MEMBRES",
+     "Poisson : jamais ajouté"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}
