@@ -17,7 +17,7 @@ SR=44100; IPS=30
 QUI={'E':(5,1.02,0,None),'S':(9,1.0,0,None),'F':(8,.95,5,'eau')}
 CACHE=Path.home()/'.cache/et-si/canape'
 CREDIT='Voix : synthèse vocale Supertonic 3'
-MUSIQUE=False     # petite musique synthétisée ; "musique": true ou false dans le JSON, ou --musique / --sans-musique
+MUSIQUE=True      # petite musique synthétisée, 24 dB sous les voix : ne change pas le taux de mots compris (17 épisodes) ; "musique": true ou false dans le JSON, ou --musique / --sans-musique
 def nettoie(x): return re.sub(r' +',' ',x.replace('|',' ').replace('*',''))
 def mots(x):
     m=[]

@@ -20,7 +20,7 @@ python3 faire.py episodes/03-vingt-balles.json --images        # planche /tmp/pl
 python3 faire.py episodes/03-vingt-balles.json -o ../videos/03-vingt-balles.mp4   # 2 à 3 min
 ```
 `--bande -o ../videos/X.mp4` remplace seulement le son d'une vidéo déjà faite, en 15 s environ : image copiée telle quelle (empreinte vérifiée),
-refus si la durée ou les voix ne correspondent pas à l'épisode. `--musique` / `--sans-musique` : pour une fois ; `"musique": true` dans le JSON : pour l'épisode.
+refus si la durée ou les voix ne correspondent pas à l'épisode. `--musique` / `--sans-musique` : pour une fois ; `"musique": false` dans le JSON : pour l’épisode.
 `--debut -o ../videos/X.mp4` refait seulement la première phrase (30 s) et recolle le reste, son compris. La durée de la phrase ne doit pas changer.
 Une vidéo occupe les 2 processeurs (deux Chrome se partagent les images, `CHROMES` dans `faire.py`) : une seule à la fois, en lancer deux ensemble ne va pas plus vite.
 
@@ -60,5 +60,5 @@ Tout est calculé en numpy, rien n'est échantillonné ailleurs. Le cache des vo
 d'une réplique ni l'instant d'un mot (filtres à phase nulle). Régler pour le téléphone d'abord : sous 300 Hz, un haut-parleur de téléphone ne rend presque rien.
 - `EGAL` : égalisation par personnage. `VOIX` : volume commun des répliques, mesuré pour deux tiers à travers un téléphone simulé.
 - `NIV` : volume de chaque bruitage par rapport à la voix. « boum » ne doit pas dépasser +3 dB.
-- `SOUS`, `SEUL` : volume de la musique pendant une réplique, puis dans les trous.
+- `SOUS`, `SEUL` : volume de la musique pendant une réplique, puis dans les trous. Allumée par défaut (`MUSIQUE` dans `faire.py`).
 - Une étape sans texte coupe la musique net. Elle ne revient qu'après la phrase du poisson, pour deux notes sur la carte de fin.
