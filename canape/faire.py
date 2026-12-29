@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 ICI=Path(__file__).resolve().parent; sys.path[:0]=[str(ICI),str(ICI.parent)]
 from moteur import son as S
-import voix,oreille
+import voix,oreille,mixage
 SR=44100; IPS=30
 # voix Supertonic : numéro, vitesse, demi-tons, effet
 QUI={'E':(5,1.02,0,None),'S':(9,1.0,0,None),'F':(8,.95,5,'eau')}
@@ -86,9 +86,9 @@ def bande(ep,sortie):
     al=np.random.default_rng(1); br=np.convolve(al.normal(0,1,N),np.ones(90)/90,'same'); s+=br*.010
     for k in range(int(ep['duree'])+1): pose(extra('tic'),k,.55 if k%2 else .75)
     for l in ep['EP']:
-        if 'son' in l: pose(l['son'],l['t0']+l['_a'])
+        if 'son' in l: pose(mixage.voix(l['son'],l['q']),l['t0']+l['_a'])
         for t,n in l.get('fx',[]): pose(extra(n),l['t0']+t,.32 if n=='boum' else .5)
-    S.finaliser(s,sortie)
+    S.ecrire(sortie,mixage.final(s))
 def serveur():
     class H(http.server.SimpleHTTPRequestHandler):
         def log_message(self,*a): pass
