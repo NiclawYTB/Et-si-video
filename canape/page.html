@@ -126,7 +126,7 @@ const neige=[...Array(34)].map(()=>{const m=add(pl(.011,.011),new T.MeshBasicMat
 add(pl(.30,.15),M({map:tex(256,128,(g,w,h)=>{g.fillStyle='#e9ddc2';g.fillRect(0,0,w,h);g.fillStyle='#a3231c';g.font='700 34px Arial';g.textAlign='center';g.fillText('JOYEUX NOËL',w/2,50);g.fillStyle='#333';g.font='700 30px Arial';g.fillText('2024 2025 2026',w/2,96);g.strokeStyle='#a3231c';g.lineWidth=5;for(const x of[50,127]){g.beginPath();g.moveTo(x-34,92);g.lineTo(x+34,80);g.stroke()}grain(g,w,h,300,.1)})}),.74,1.52,-1.0,{r:[0,0,.05],p:noel,c:false});
 noel.visible=bonnet.visible=false;
 // ---------- lumières
-S.add(new T.HemisphereLight(0xe9e2d6,0x80604a,1.18));
+S.add(new T.HemisphereLight(0xe9e2d6,0x9c7559,1.18));
 const key=new T.SpotLight(0xffdfb4,34,8,.85,.55,1.6);key.position.set(-.9,2.6,2.7);key.target.position.set(.05,.7,.1);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.0006;key.shadow.normalBias=.015;key.shadow.focus=.65;S.add(key,key.target);
 const lamp=new T.PointLight(0xff9c46,3.6,4.5,1.7);lamp.position.set(lx,1.6,-.42);S.add(lamp);const tv=new T.PointLight(0x7fa8ff,1.6,5,1.4);tv.position.set(.3,.8,2.7);S.add(tv);const con=new T.DirectionalLight(0xa9c2f2,1.5);con.position.set(2.2,2.2,-.4);S.add(con);
 // ---------- persos
@@ -163,7 +163,16 @@ class Perso{constructor(n,g,x){this.n=n;this.w={};this.w1={};this.g=g.scene;this
 const nuit=S.background,RT=[[360,640],[180,320]].map(a=>new T.WebGLRenderTarget(...a,{type:T.HalfFloatType})),prof=new T.MeshBasicMaterial({colorWrite:false}),fs=new T.Scene(),fc=new T.OrthographicCamera(-1,1,1,-1,0,1);
 fs.add(new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({uniforms:{t:{value:RT[0].texture}},depthTest:false,depthWrite:false,toneMapped:false,vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'uniform sampler2D t;varying vec2 v;void main(){vec3 c=vec3(0.);for(int i=0;i<20;i++){float a=float(i)*2.39996,q=sqrt((float(i)+.5)/20.);c+=texture2D(t,v+vec2(cos(a),sin(a)*.5625)*q*.0135).rgb;}gl_FragColor=vec4(c/20.,1.);}'})));
 D.traverse(o=>o.layers.set(1));for(const o of canape)o.layers.enable(3);{const f=key.shadow.updateMatrices.bind(key.shadow);key.shadow.updateMatrices=(...a)=>{f(...a);C.layers.enable(2)}}
-function rendu(){const L=C.layers;if(mode!=='episode'||plan!=='Sg'&&plan!=='Eg'){L.enableAll();R.render(S,C);return}
+// lissage des bords : là où la lumière saute d'un pixel à l'autre, on moyenne le long du bord (le MSAA coûtait 45 % de temps en plus, ceci presque rien)
+const fl=new T.Scene(),flm=new T.ShaderMaterial({uniforms:{t:{value:null},p:{value:new T.Vector2()}},depthTest:false,depthWrite:false,toneMapped:false,vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`uniform sampler2D t;uniform vec2 p;varying vec2 v;
+float l(float x,float y){return dot(texture2D(t,v+vec2(x,y)*p).rgb,vec3(.3,.59,.11));}
+void main(){vec4 c=texture2D(t,v);float n=l(0.,1.),s=l(0.,-1.),e=l(1.,0.),o=l(-1.,0.),m=dot(c.rgb,vec3(.3,.59,.11)),h=max(m,max(max(n,s),max(e,o))),b=min(m,min(min(n,s),min(e,o)));
+if(h-b>max(.05,h*.16)){float a=l(1.,1.),d=l(-1.,1.),f=l(1.,-1.),g=l(-1.,-1.);vec2 q=vec2(2.*(n-s)+a+d-f-g,-(2.*(e-o)+a+f-d-g));q/=max(length(q),.001);q*=p;
+vec3 k=texture2D(t,v+q*.75).rgb+texture2D(t,v-q*.75).rgb;vec3 w=texture2D(t,v+q*2.).rgb+texture2D(t,v-q*2.).rgb;c.rgb=(c.rgb+k*1.2+w*.8)/5.;}
+gl_FragColor=vec4(c.rgb,1.);}`});let copie=null;fl.add(new T.Mesh(new T.PlaneGeometry(2,2),flm));
+function lisse(){const q=R.getDrawingBufferSize(new T.Vector2());if(!copie||copie.image.width!==q.x||copie.image.height!==q.y){copie?.dispose();copie=new T.FramebufferTexture(q.x,q.y);copie.minFilter=copie.magFilter=T.LinearFilter;flm.uniforms.t.value=copie;flm.uniforms.p.value.set(1/q.x,1/q.y)}R.copyFramebufferToTexture(copie);R.autoClear=false;R.shadowMap.autoUpdate=false;R.render(fl,fc);R.autoClear=R.shadowMap.autoUpdate=true}
+function rendu(){dessine();if(mode==='episode')lisse()}
+function dessine(){const L=C.layers;if(mode!=='episode'||plan!=='Sg'&&plan!=='Eg'){L.enableAll();R.render(S,C);return}
  L.set(0);L.enable(1);R.setRenderTarget(RT[0]);R.render(S,C);R.shadowMap.autoUpdate=false;R.setRenderTarget(RT[1]);R.render(fs,fc);R.setRenderTarget(null);
  L.set(3);S.background=RT[1].texture;S.overrideMaterial=prof;R.render(S,C);S.overrideMaterial=S.background=null;R.autoClear=false;L.set(0);L.enable(2);R.render(S,C);R.autoClear=R.shadowMap.autoUpdate=true;S.background=nuit;L.enableAll()}
 // ---------- épisode
@@ -266,7 +275,7 @@ function envol(t){const D=.78;vol.visible=t>=0&&t<D;pois.visible=!vol.visible;if
  const q=volP.children;gout.forEach((m,j)=>{const[a,b,c]=m.u,v=t+.12;m.position.set(-W*(.25+1.1*a)*(.5+v*1.4)+W*.1,H*(-.10+.5*b)-H*1.5*v*v*(.4+c),(c-.5)*.05);m.scale.setScalar(W*(.022+.05*b*c+.012*a))})}
 // comme au théâtre : celui qui regarde son voisin se tourne en partie vers la caméra, on voit ses deux yeux et sa bouche.
 // À chaque coupe le décalage est appliqué d'un coup, donc on ne voit jamais la tête se recaler.
-const TRI={Sg:.52,Eg:.52,S:.42,E:.42,Eb:.4,deux:.2,mid:.2,profil:0};
+const TRI={Sg:.55,Eg:.62,S:.42,E:.42,Eb:.4,deux:.2,mid:.2,profil:0};
 function triche(p,c,n){const w0=c==='S'||c==='E'?1:0,te=tete(p.n),b=p.vise.clone(),f=(n,q)=>{const w=w0*(TRI[n]||0)*q;if(!w)return b.clone();const[a,v]=PL[n],s=SU[n]?te:V(a.x,a.y,.1),cam=v.clone().sub(SU[n]?a:s).normalize().multiplyScalar(SU[n]?2:3).add(s).sub(te).normalize();return b.clone().sub(te).normalize().multiplyScalar(1-w).addScaledVector(cam,w).normalize().multiplyScalar(1.4).add(te)};
  const v=f(n,1);if(p.pl&&p.pl!==n){const o=f(p.pl,1);for(const x of[p.vis,p.vi1])x.add(v).sub(o)}p.pl=n;p.vise.copy(v);p.oeil=f(n,.55)}
 function ligne(k){i=k;lt=0;const l=EP[k];if(k===0)choc=0;if(!l){fin(true);return}$('st').textContent=l.x||'';plan=l.c;for(const n of['S','E']){const p=P[n];if(!p)continue;p.joue(l[n][0]);p.cib=l[n][1];p.humeur=l.h?.[n]||{};{const m=l.v?.w&&l.m?l.m.flat().filter(m=>m.f).map(m=>l.v.a+l.v.w[m.k]):[];p.ta=0;p.ro=l.q===n?1:l.x&&l.q!==n?-1:0;p.acc=p.ro<0?m.map(a=>a+.20):m;p.quoi=p.ro<0&&/\?\s*$/.test(l.x)?.18:0;p.cote=k%2?1:-1;if(p.ro>0||p.acc.length&&k%2)p.clin=Math.min(p.clin,p.ro>0?.30:p.acc[0]+.12);if(k===0)p.clin=1.15}
