@@ -1,0 +1,494 @@
+{
+ "titre": "Un invité, c’est un coloc à partir de quand ? ☕ | Le Canapé #35",
+ "description": "Sofiane est venu boire un café. En 2021.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "C’est qui, le pote passé en coup de vent et qui est encore là ? ☕",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Un invité, c’est un coloc|à partir de *quand ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w4",
+     "deux",
+     0.05,
+     [
+      "w8"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "UN INVITÉ, C’EST UN COLOC",
+      "À PARTIR DE QUAND ?"
+     ]
+    ]
+   ],
+   "ouv": "face",
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ],
+    [
+     "w8",
+     "boum"
+    ]
+   ],
+   "choc": [
+    0.13
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Quand il a un *tiroir.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "T’en as *un, toi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "J’ai la *commode.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "T’es arrivé *quand, déjà ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Reflechit",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Un mardi.|En *2021.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Parle",
+    "H"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "dit": "Un mardi. En deux mille vingt et un.",
+   "hud": [
+    [
+     "50%",
+     99,
+     "gros",
+     "2021",
+     "UN MARDI"
+    ]
+   ],
+   "fx": [
+    [
+     "50%",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Tu venais faire *quoi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Boire un *café.",
+   "s": [
+    [
+     0,
+     "mid",
+     0.1
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et t’es *resté ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Je l’ai pas *fini.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Explique",
+    "B"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.15
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "p": 1.1,
+   "s": [
+    [
+     0,
+     "large",
+     0.04
+    ]
+   ],
+   "S": [
+    "Repos",
+    "B"
+   ],
+   "E": [
+    "Repos",
+    "B"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   },
+   "fx": [
+    [
+     0.3,
+     "tic"
+    ],
+    [
+     0.7,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Donc t’es mon *invité.",
+   "s": [
+    [
+     0,
+     "E",
+     0.1
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Et j’attends toujours|le *sucre.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.7
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Et moi,|le *loyer.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "LE PROPRIÉTAIRE",
+     "Il attend depuis 2021"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

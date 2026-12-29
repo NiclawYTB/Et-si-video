@@ -1,0 +1,537 @@
+{
+ "titre": "Et si j’abandonnais mes résolutions ? 🏃 | Le Canapé #29",
+ "description": "Abandonner, c’est sérieux. Il faut un programme.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#resolutions",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "C’est laquelle, la résolution que t’as déjà abandonnée ? 👇",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si j’abandonnais|mes *résolutions ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w3",
+     "mid",
+     0.05,
+     [
+      "w4"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI J’ABANDONNAIS",
+      "MES RÉSOLUTIONS ?"
+     ]
+    ]
+   ],
+   "ouv": "face",
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w3",
+     "whoosh"
+    ],
+    [
+     "w4",
+     "boum"
+    ]
+   ],
+   "choc": [
+    0.13
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Toutes d’un *coup ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Bah *ouais.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "T’es fou ?|Tu vas te *blesser.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.6
+    }
+   },
+   "fx": [
+    [
+     "w5",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "On fait *comment ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Une par *mois.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "J’en ai *douze.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Compte",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.4
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Ça tombe *bien.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "En janvier,|j’arrête le *sport.",
+   "s": [
+    [
+     0,
+     "mid",
+     0.1
+    ]
+   ],
+   "E": [
+    "Compte",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.7
+    }
+   },
+   "hud": [
+    [
+     "50%",
+     99,
+     "compteur",
+     "JANVIER",
+     "SPORT",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     "50%",
+     "tampon"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "T’avais *commencé ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.6
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "*Non.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.1
+    ]
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "g": 0.3
+  },
+  {
+   "q": "S",
+   "x": "T’es déjà en *avance !",
+   "s": [
+    [
+     0,
+     "deux",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.9
+    },
+    "E": {
+     "haut": 0.8,
+     "sourire": 0.6
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "En février,|j’arrête de me *lever.",
+   "s": [
+    [
+     0,
+     "E",
+     0.1
+    ]
+   ],
+   "E": [
+    "Compte",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.7
+    }
+   },
+   "hud": [
+    [
+     0.1,
+     99,
+     "duo",
+     "PROGRAMME 2027",
+     [
+      "Janvier",
+      "SPORT",
+      "#58c46a"
+     ],
+     [
+      "Février",
+      "SE LEVER"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "whoosh"
+    ],
+    [
+     "w5",
+     "tampon"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Quelle *discipline.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.6,
+     "haut": 0.6
+    }
+   },
+   "g": 0.35
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "J’avais promis|de plus leur *parler.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "RÉSOLUTION RATÉE",
+     "Le poisson a craqué"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,541 @@
+{
+ "titre": "Deux pulls à moins 50, c’est gratuit ? 🛍️ | Le Canapé #30",
+ "description": "Les soldes, c’est des maths. Enfin, celles de Sofiane.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#soldes",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Ton pire achat « parce que c’était en solde », c’est quoi ? 🛍️",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Deux pulls à moins *50,|c’est *gratuit ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "50%",
+     "deux",
+     0.05,
+     [
+      "w6"
+     ]
+    ]
+   ],
+   "E": [
+    "Compte",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "dit": "Deux pulls à moins cinquante, c'est gratuit ?",
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "DEUX PULLS À – 50 %",
+      "C’EST GRATUIT ?"
+     ]
+    ]
+   ],
+   "ouv": "poisson",
+   "fx": [
+    [
+     0,
+     "plouf"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "50%",
+     "whoosh"
+    ],
+    [
+     "w6",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Cinquante et cinquante,|ça fait *cent.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   },
+   "hud": [
+    [
+     "w4",
+     99,
+     "compteur",
+     "RÉDUCTION",
+     "– 100 %",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     "w4",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et si j’en prends *trois ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "RÉDUCTION",
+     "– 100 %",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Là, ils te *payent.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "RÉDUCTION",
+     "– 150 %",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "gling"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et *dix ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "RÉDUCTION",
+     "– 150 %",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Le magasin est à *toi.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14,
+     [
+      "w4"
+     ]
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.6
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "RÉDUCTION",
+     "– 500 %",
+     "#ff5a45",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "pop"
+    ],
+    [
+     "w4",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "p": 1.0,
+   "s": [
+    [
+     0,
+     "Eg",
+     0.16
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Reflechit",
+    "H"
+   ],
+   "h": {
+    "E": {
+     "haut": 1,
+     "sourire": 0.8
+    }
+   },
+   "fx": [
+    [
+     0.3,
+     "tic"
+    ],
+    [
+     0.6,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "J’ai un *magasin !",
+   "s": [
+    [
+     0,
+     "large",
+     0.08
+    ]
+   ],
+   "E": [
+    "Explique",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 1
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "gling"
+    ]
+   ],
+   "g": 0.3
+  },
+  {
+   "q": "S",
+   "x": "Bonjour.|C’est pour dix *pulls.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.6
+    }
+   },
+   "g": 0.55
+  },
+  {
+   "q": "E",
+   "x": "Bon.|Voilà les *clés.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "las": 0.3
+    },
+    "S": {
+     "sourire": 0.7
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "*Merci.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.8
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "C’est dur,|le *commerce.",
+   "s": [
+    [
+     0,
+     "E",
+     0.1
+    ]
+   ],
+   "E": [
+    "Soupir",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "las": 0.4
+    }
+   },
+   "g": 0.3
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Deux colocs,|c’est *gratuit ?",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "COLOCS SOLDÉS",
+     "Ni repris, ni échangés"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

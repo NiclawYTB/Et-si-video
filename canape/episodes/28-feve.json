@@ -1,0 +1,522 @@
+{
+ "titre": "Et si personne avait la fève ? 👑 | Le Canapé #28",
+ "description": "Pas de fève, pas de roi. Pas de roi, pas de vaisselle.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#galette",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "T’as déjà caché la fève pour pas racheter la galette ? 👑",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si personne avait|la *fève ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w3",
+     "deux",
+     0.05,
+     [
+      "w5"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI PERSONNE AVAIT",
+      "LA FÈVE ?"
+     ]
+    ]
+   ],
+   "ouv": "poisson",
+   "fx": [
+    [
+     0,
+     "plouf"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w3",
+     "whoosh"
+    ],
+    [
+     "w5",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Bah y a pas de *roi.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "C’est qui qui *commande ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "*Personne.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.15
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Et qui sort la *poubelle ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.5
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "T’as vu un *roi ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.7
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "*Non.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ]
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Alors *personne.",
+   "s": [
+    [
+     0,
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et le *loyer ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "T’as vu un *roi ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.16
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.6
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ],
+   "essai": 1
+  },
+  {
+   "p": 0.9,
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1,
+     "sourire": 0.5
+    }
+   },
+   "fx": [
+    [
+     0.3,
+     "tic"
+    ],
+    [
+     0.6,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Frérot…|on est *libres !",
+   "s": [
+    [
+     0,
+     "deux",
+     0.1
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 1
+    },
+    "S": {
+     "sourire": 0.6
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Ni roi,|ni *vaisselle !",
+   "s": [
+    [
+     0,
+     "large",
+     0.08
+    ]
+   ],
+   "S": [
+    "Un",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.8
+    },
+    "E": {
+     "sourire": 1
+    }
+   },
+   "hud": [
+    [
+     0.05,
+     99,
+     "gros",
+     "NI ROI",
+     "NI VAISSELLE"
+    ]
+   ],
+   "fx": [
+    [
+     0.05,
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Ni *chaussettes !",
+   "s": [
+    [
+     0,
+     "E",
+     0.1
+    ]
+   ],
+   "E": [
+    "Explique",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 1,
+     "haut": 0.6
+    }
+   },
+   "g": 0.3
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "À *genoux.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "VIVE LE ROI",
+     "La fève était dans le bocal"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}
