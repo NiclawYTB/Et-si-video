@@ -17,10 +17,10 @@ Sofiane, Enzo et le poisson. Un épisode = un fichier JSON, la vidéo sort en 10
 python3 ecrire.py                                              # écrit episodes/*.json depuis les scripts
 python3 faire.py episodes/03-vingt-balles.json --son           # voix + relecture, signale les répliques mal comprises
 python3 faire.py episodes/03-vingt-balles.json --images        # planche /tmp/planche-….jpg, à regarder
-python3 faire.py episodes/03-vingt-balles.json -o ../videos/03-vingt-balles.mp4   # 4 à 6 min
+python3 faire.py episodes/03-vingt-balles.json -o ../videos/03-vingt-balles.mp4   # 2 à 3 min
 ```
 `--debut -o ../videos/X.mp4` refait seulement la première phrase (30 s) et recolle le reste, son compris. La durée de la phrase ne doit pas changer.
-Deux rendus en parallèle au maximum. Au-delà de 10 min, lancer en arrière-plan.
+Une vidéo occupe les 2 processeurs (deux Chrome se partagent les images, `CHROMES` dans `faire.py`) : une seule à la fois, en lancer deux ensemble ne va pas plus vite.
 
 ## Écrire un épisode (`ecrire.py`)
 - `D(qui, texte, plans, [geste, regard] de celui qui parle, [geste, regard] de l'autre)` ; `P(durée, …)` = silence.
