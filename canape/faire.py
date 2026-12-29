@@ -71,24 +71,7 @@ def prepare(ep):
         for z in H: z[0]=T(z[0]); z[1]=T(z[1])
         t0+=l['_d']
     ep['VX']=VX; ep['duree']=t0; return rap
-def extra(nom):
-    al=np.random.default_rng(3); n=lambda s:int(s*SR); tt=lambda s:np.arange(n(s))/SR
-    if nom=='tic': return al.normal(0,1,n(.02))*np.exp(-tt(.02)/.004)*.10
-    if nom=='tampon': return S.bruit('boum')[:n(.3)]*.8+np.pad(al.normal(0,1,n(.05))*np.exp(-tt(.05)/.012)*.3,(0,n(.3)-n(.05)))
-    if nom=='gong': t=tt(1.6); return sum(a*np.sin(2*np.pi*f*t) for f,a in((98,.5),(147,.3),(233,.18),(311,.1)))*np.exp(-t/.5)*.5
-    if nom=='faux': t=tt(.5); return np.sign(np.sin(2*np.pi*np.where(t<.22,196,147)*t))*np.minimum(1,(.5-t)*12)*.07
-    if nom=='plouf': t=tt(.55); b=al.normal(0,1,len(t)); b=np.convolve(b,np.ones(7)/7,'same')*np.exp(-t/.07)*.55; ph=2*np.pi*np.cumsum(260+520*np.minimum(1,t/.16))/SR; return b+np.sin(ph)*np.exp(-t/.09)*.30
-    return S.bruit(nom)
-def bande(ep,sortie):
-    N=int(ep['duree']*SR)+1; s=np.zeros(N)
-    def pose(x,t,v=1.):
-        d=max(0,int(t*SR)); x=x[:max(0,N-d)]; s[d:d+len(x)]+=x*v
-    al=np.random.default_rng(1); br=np.convolve(al.normal(0,1,N),np.ones(90)/90,'same'); s+=br*.010
-    for k in range(int(ep['duree'])+1): pose(extra('tic'),k,.55 if k%2 else .75)
-    for l in ep['EP']:
-        if 'son' in l: pose(mixage.voix(l['son'],l['q']),l['t0']+l['_a'])
-        for t,n in l.get('fx',[]): pose(extra(n),l['t0']+t,.32 if n=='boum' else .5)
-    S.ecrire(sortie,mixage.final(s))
+def bande(ep,sortie): S.ecrire(sortie,mixage.mixer(ep))
 def serveur():
     class H(http.server.SimpleHTTPRequestHandler):
         def log_message(self,*a): pass
