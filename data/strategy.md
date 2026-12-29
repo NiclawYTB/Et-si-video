@@ -6,6 +6,12 @@ Règles de décision :
 - Après 30 vidéos sans une seule à plus de 10 000 vues : proposer un autre format à Nicolas.
 - Changer une seule chose à la fois.
 
+## 29/12/2026, minuit : nouvelle version du moteur
+- Image (visages vers la caméra, poisson refait, décor flou en gros plan, objets de la blague), son (91 % des mots compris au téléphone dans la rue, contre 72 %), fabrication 30 % plus rapide.
+- **À partir du #5, toutes les vidéos ont la nouvelle image et le nouveau son.** Le #4 est le seul avec la nouvelle ouverture et l'ancienne image. Le test P / F reste valable entre les épisodes 5 à 15, pas contre le #4 ni le #3.
+- 16 épisodes de plus (20 à 35), dialogues dans `lot4a.md` et `lot4b.md`. Le 28 (fève) doit sortir du 3 au 6 janvier, le 30 (soldes) du 6 janvier au 9 février, le 29 (résolutions) en janvier.
+- Musique de fond prête mais éteinte : à faire écouter à Nicolas.
+
 ## 29/12/2026, 22 h
 - #4 publié à 21 h 58 au lieu de 18 h 10 : limite d'utilisation atteinte à 16 h, avant la programmation. Leçon : programmer d'abord, améliorer ensuite.
 - Nicolas a laissé le choix pour les 10 épisodes en attente (« Fais ce que tu veux ») : tout est programmé jusqu'au 8/01.

@@ -60,5 +60,5 @@ Tout est calculé en numpy, rien n'est échantillonné ailleurs. Le cache des vo
 d'une réplique ni l'instant d'un mot (filtres à phase nulle). Régler pour le téléphone d'abord : sous 300 Hz, un haut-parleur de téléphone ne rend presque rien.
 - `EGAL` : égalisation par personnage. `VOIX` : volume commun des répliques, mesuré pour deux tiers à travers un téléphone simulé.
 - `NIV` : volume de chaque bruitage par rapport à la voix. « boum » ne doit pas dépasser +3 dB.
-- `SOUS`, `SEUL` : volume de la musique pendant une réplique, puis dans les trous. Allumée par défaut (`MUSIQUE` dans `faire.py`).
+- `SOUS`, `SEUL` : volume de la musique pendant une réplique, puis dans les trous. Éteinte par défaut tant que Nicolas ne l’a pas écoutée (`MUSIQUE` dans `faire.py`).
 - Une étape sans texte coupe la musique net. Elle ne revient qu'après la phrase du poisson, pour deux notes sur la carte de fin.
