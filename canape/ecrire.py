@@ -11,7 +11,19 @@ R=lambda v:['Repos',v]
 def fin(a,b): return P(1.7,[[0,'deux',-.12]],R('E'),R('S'),h={'S':{'haut':.9},'E':{'haut':1.2}},hud=[[.2,1.7,'perdu',a,b]],fx=[[.2,'gong']])
 def poisson(x,avant=.75,**k): return [P(avant,[[0,'pov',.8]],R('F'),R('F'),f=1,h={'S':{'haut':.8},'E':{'haut':1}}),D('F',x,[[0,'poisson',.10,[.1]]],R('F'),R('F'),g=.25,**k)]
 H={}
-def ep(n,nom,titre,desc,tags,com,EP): json.dump(dict(titre=titre,description=desc,hashtags=tags,commentaire=com,EP=EP),open(f'episodes/{n:02d}-{nom}.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+# Ouverture, recette du #2 (69 % des gens restent, contre 48 % pour le #3) : voix tout de suite, titre en deux temps,
+# coupe vers 1 s, « boum » sur le mot fort. Deux premières images comparées : P = le poisson bondit devant la caméra,
+# F = très gros plan qui recule d'un coup. Répartition mélangée entre 12 h et 18 h pour ne pas confondre avec l'horaire.
+OUV={10:('P','w4','deux','w7'),11:('F','w4','deux','w7'),4:('P','w5','deux','w7'),12:('P','w4','mid','w5'),5:('F',.95,'deux','55%'),13:('F','w5','profil','w9'),
+ 6:('P','w5','large','w5'),14:('P','w4','pizza','w7'),7:('F','w5','large',None),15:('F','w4','deux','w5'),8:('P','w6','deux','w7'),9:('F','w5','mid','w8'),
+ 16:('F','w4','deux','w5'),17:('P','w5','deux','w7'),18:('F','w4','deux','w6'),19:('P','w4','mid','w5')}
+def ep(n,nom,titre,desc,tags,com,EP):
+  if n in OUV:
+    o,coupe,plan,fort=OUV[n]; l=EP[0]; l['ouv']='poisson' if o=='P' else 'face'
+    l['s']=[[0,'Eg',.08],[coupe,plan,.05]+([[fort]] if fort and fort!=coupe else [])]
+    l['fx']=[[0,'plouf' if o=='P' else 'whoosh'],[.36,'pop'],[coupe,'whoosh'],[fort,'boum'] if fort else [coupe,'bip']]
+    if o=='F': l['choc']=[.13]
+  json.dump(dict(titre=titre,description=desc,hashtags=tags,commentaire=com,EP=EP),open(f'episodes/{n:02d}-{nom}.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 T=['#shorts','#humour','#coloc','#etsi','#animation']
 cpt=lambda v,neuf=0,c=None:[0,99,'compteur','SOFIANE DOIT',v,c,neuf]
 
@@ -231,3 +243,70 @@ ep(15,'telephone','Et si ton téléphone perdu répondait ? 📱 | Le Canapé #1
  D('S','Laisse un *message.',[[0,'Sg',.10]],['Hausse','E'],R('S')),
  D('E','Je les écoute *jamais.',[[0,'deux',.08]],['Hausse','S'],R('E'),fx=[['w3','boum']]),
  *poisson('Il est dans mon *bocal.'), fin('TÉLÉPHONE RETROUVÉ','Batterie : mouillée')])
+
+# ---- troisième lot : du 5 au 8 janvier
+ep(16,'boulet','Et si c’était toi, le boulet du groupe ? 👀 | Le Canapé #16','Un boulet se cache dans ce salon. L’enquête dure vingt secondes.',T,'Tague le boulet de ton groupe. S’il demande pourquoi, c’est lui 👀',[
+ D('E','Et si c’était moi,|le *boulet du groupe ?',[],['Parle','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI C’ÉTAIT TOI,','LE BOULET DU GROUPE ?']]]),
+ D('S','On est *deux.',[[0,'Sg',.10]],['Hausse','E'],R('S'),h={'S':{'las':.2}}),
+ D('E','Donc une chance|sur *deux.',[[0,'Eg',.12]],['Compte','S'],R('E'),hud=[[0,99,'compteur','SUSPECTS','2',None,1]],fx=[[0,'pop']]),
+ D('S','Moi, j’ai aucun *doute.',[[0,'S',.08]],['Parle','E'],R('S'),h={'S':{'sourire':.5}},hud=[[0,99,'compteur','SUSPECTS','2',None,0]]),
+ D('E','Un boulet,|c’est *quoi ?',[[0,'Eg',.12]],['Penche','S'],R('E'),h={'E':{'bas':.7}}),
+ D('S','Quelqu’un qui sait *pas|que c’est *lui.',[[0,'Sg',.10]],['Explique','E'],R('S')),
+ D('E','Ah bah moi,|je *sais !',[[0,'E',.10,['w4']]],['Hausse','S'],R('E'),h={'E':{'haut':1.2,'sourire':.6}},fx=[['w4','gling']]),
+ D('S','Donc c’est pas *toi.',[[0,'S',.06]],['Un','E'],R('S'),hud=[[.1,99,'compteur','SUSPECTS','1','#ff5a45',1]],fx=[[.1,'pop']]),
+ D('E','Donc c’est *toi.',[[0,'Eg',.12,['w2']]],['Penche','S'],R('E'),h={'E':{'bas':.6}},hud=[[0,99,'compteur','SUSPECTS','1','#ff5a45',0]],fx=[['w2','boum']]),
+ P(1.2,[[0,'Sg',.10]],['Reflechit','T'],R('S'),h={'S':{'haut':.9}},fx=[[.3,'tic'],[.6,'tic'],[.9,'tic']]),
+ D('S','Je le *savais.',[[0,'Sg',.06]],['Parle','E'],R('S'),h={'S':{'las':.15}}),
+ D('E','Donc c’est pas toi|non *plus.',[[0,'E',.08]],['Explique','S'],R('E'),hud=[['50%',99,'compteur','SUSPECTS','0','#58c46a',1]],fx=[['50%','pop']]),
+ D('S','Alors c’est *qui ?',[[0,'deux',.08]],['Hausse','E'],R('S'),h={'E':{'haut':.8}}),
+ D('E','Quelqu’un qui le|sait *pas.',[[0,'Eg',.14]],['Reflechit','F'],R('F'),h={'E':{'bas':.8}},fx=[[0,'whoosh']],g=.7),
+ *poisson('De quoi vous *parlez ?'), fin('BOULET TROUVÉ','Il est au courant de rien')])
+
+ep(17,'reve','Et si ton réveil sonnait dans ton rêve ? ⏰ | Le Canapé #17','Enzo bosse même quand il dort. Et c’est pas payé.',T,'T’as déjà rêvé que t’étais au boulot ? 😭',[
+ D('E','Et si le réveil sonne|dans mon *rêve ?',[],['Parle','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI TON RÉVEIL SONNAIT','DANS TON RÊVE ?']]]),
+ D('S','Tu te lèves|dans ton *rêve.',[[0,'Sg',.10]],['Hausse','E'],R('S'),h={'S':{'las':.2}}),
+ D('E','Et je vais au *boulot ?',[[0,'Eg',.12]],['Parle','S'],R('E'),h={'E':{'haut':.8}}),
+ D('S','Dans ton *rêve.',[[0,'S',.06]],['Parle','E'],R('S')),
+ D('E','Et je suis *payé ?',[[0,'Eg',.14]],['Penche','S'],R('E'),h={'E':{'haut':1.1,'sourire':.6}}),
+ D('S','Dans *tes *rêves.',[[0,'Sg',.12,['w1']]],['Un','E'],R('S'),h={'S':{'sourire':.4}},hud=[['w1',99,'gros','0 €','salaire de nuit']],fx=[['w1','boum']],g=.55),
+ D('E','Donc j’ai bossé|toute la *nuit ?',[[0,'E',.08]],['Explique','S'],R('E'),h={'E':{'bas':.7}}),
+ D('S','Et t’arrives *crevé|au vrai *boulot.',[[0,'S',.08]],['Explique','E'],R('S')),
+ D('E','Deux boulots,|un seul *salaire ?',[[0,'Eg',.12]],['Compte','S'],R('E'),h={'E':{'haut':1}},fx=[['w4','pop']]),
+ D('S','*Zéro.|T’as pas de *boulot.',[[0,'Sg',.12,['w0']]],['Parle','E'],R('S'),h={'S':{'las':.2}},fx=[['w0','boum']],g=.35),
+ P(1.2,[[0,'Eg',.12]],R('E'),['Reflechit','T'],h={'E':{'haut':1.1}},fx=[[.3,'tic'],[.6,'tic'],[.9,'tic']]),
+ D('E','Donc je peux|me *rendormir ?',[[0,'E',.06]],['Parle','S'],R('E'),h={'E':{'sourire':.8}}),
+ D('S','Tu l’as bien *mérité.',[[0,'deux',.08]],['Hausse','E'],R('S'),h={'S':{'sourire':.5}},fx=[['w3','gling']]),
+ *poisson('Moi, dans mon rêve,|j’ai des *jambes.'), fin('JOURNÉE TERMINÉE','Salaire : 0 €')])
+
+ep(18,'chargeur','Et si ce chargeur, c’était le tien ? 🔌 | Le Canapé #18','Un chargeur, deux propriétaires, aucune preuve.',T,'Combien de chargeurs on t’a « empruntés » cette année ? 🔌',[
+ D('E','Et si ce chargeur,|c’était le *mien ?',[],['Parle','S'],R('T'),h={'E':{'bas':.6}},hud=[[0,99,'titre',['ET SI CE CHARGEUR','C’ÉTAIT LE TIEN ?']]]),
+ D('S','*Prouve-le.',[[0,'Sg',.10]],['Parle','E'],R('S'),h={'S':{'las':.2}}),
+ D('E','Y a une *étiquette.',[[0,'Eg',.12]],['Pointe','S'],R('E')),
+ D('S','C’est écrit *fragile.',[[0,'S',.08]],['Penche','E'],R('S'),h={'S':{'bas':.6}}),
+ D('E','Bah c’est *moi.',[[0,'Eg',.12,['w2']]],['Hausse','S'],R('E'),h={'E':{'haut':1}},fx=[['w2','boum']],g=.5),
+ D('S','Je l’ai depuis|*deux ans.',[[0,'Sg',.10]],['Compte','E'],R('S')),
+ D('E','Je le cherche depuis|*deux ans !',[[0,'Eg',.16,['w4']]],['Explique','S'],R('E'),h={'E':{'haut':1.2}},fx=[['w4','boum']]),
+ P(1.0,[[0,'large',.05]],R('T'),R('S'),h={'S':{'haut':.7},'E':{'bas':.8}},fx=[[.5,'tic']]),
+ D('S','Bon. On *partage.',[[0,'S',.06]],['Hausse','E'],R('S'),h={'S':{'sourire':.4}}),
+ D('E','Comment on partage|un *chargeur ?',[[0,'E',.08]],['Parle','S'],R('E')),
+ D('S','Toi le *câble,|moi la *prise.',[[0,'Sg',.10]],['Un','E'],R('S'),hud=[[.1,99,'duo','ACCORD DE PAIX',['Enzo','LE CÂBLE','#7cc8ff'],['Sofiane','LA PRISE','#ffc93c']]],fx=[[.1,'whoosh']],g=.55),
+ D('E','Ça charge *plus.',[[0,'Eg',.12]],['Soupir','S'],R('E'),hud=[[0,99,'compteur','BATTERIE','2 %','#ff5a45',1]],fx=[[0,'bip']]),
+ D('S','C’est ça, la *justice.',[[0,'deux',.08]],['Explique','E'],R('S'),h={'S':{'sourire':.6}},hud=[[0,99,'compteur','BATTERIE','1 %','#ff5a45',1]],fx=[[0,'bip'],['w3','gling']]),
+ *poisson('Il est à *moi,|le chargeur.'), fin('IL EST AU POISSON','Posez pas de questions')])
+
+ep(19,'voisin','Et si le voisin entendait tout ? 👂 | Le Canapé #19','Le voisin entend tout. Le problème, c’est qu’il y a rien à entendre.',T,'Et toi, t’entends quoi chez ton voisin ? 👂',[
+ D('E','Et si le voisin|entendait *tout ?',[],['Penche','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI LE VOISIN','ENTENDAIT TOUT ?']]]),
+ D('S','On fait *rien.',[[0,'Sg',.10]],['Hausse','E'],R('S'),h={'S':{'las':.2}}),
+ D('E','Et s’il entend|qu’on fait *rien ?',[[0,'Eg',.12,['w5']]],['Parle','S'],R('E'),h={'E':{'haut':1.1}},fx=[['w5','boum']]),
+ D('S','Il doit être *inquiet.',[[0,'S',.08]],['Reflechit','E'],R('S'),h={'S':{'haut':.7}}),
+ D('E','Faut faire du *bruit.',[[0,'E',.08]],['Explique','S'],R('E'),h={'E':{'bas':.6}}),
+ D('S','Quel genre de *bruit ?',[[0,'Sg',.10]],['Parle','E'],R('S')),
+ D('E','Des gens qui *travaillent.',[[0,'Eg',.14]],['Penche','S'],R('E'),h={'E':{'haut':.8}},g=.3),
+ D('S','Je connais *pas.',[[0,'S',.06]],['Hausse','E'],R('S'),h={'S':{'las':.15}},fx=[['w2','faux']],g=.35),
+ D('E','Moi non *plus.',[[0,'deux',.08]],['Hausse','S'],R('E')),
+ D('E','Fais le *clavier.',[[0,'Eg',.10]],['Un','S'],R('E')),
+ P(1.7,[[0,'large',.10]],['Compte','B'],['Compte','B'],h={'S':{'bas':.9},'E':{'bas':.9}},hud=[[0,99,'compteur','TRAVAIL','2 s','#58c46a',1]],fx=[[.1+.11*k,'tic'] for k in range(14)]),
+ D('S','Je suis *épuisé.',[[0,'Sg',.10]],['Soupir','T'],R('S'),h={'S':{'las':.3}}),
+ D('E','Il va croire|qu’on *bosse.',[[0,'E',.10]],['Reflechit','S'],R('E'),h={'E':{'haut':1}}),
+ D('S','Faut *déménager.',[[0,'Sg',.14,['w1']]],['Penche','E'],R('S'),h={'S':{'haut':.9}},fx=[['w1','boum']],g=.45),
+ *poisson('Y a pas de *voisin.'), fin('TEMPS DE TRAVAIL','2 secondes, record 2027')])

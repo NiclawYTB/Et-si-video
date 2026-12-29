@@ -6,6 +6,14 @@ Règles de décision :
 - Après 30 vidéos sans une seule à plus de 10 000 vues : proposer un autre format à Nicolas.
 - Changer une seule chose à la fois.
 
+## 29/12/2026, 5 h : test des ouvertures
+- #3 après 4 h (YouTube Studio) : 957 vues, 91,3 % regardé en moyenne (d'habitude 56 à 61 %), mais 47,7 % seulement restent au début (d'habitude 47 à 56 %).
+- #2 : 3 927 vues, 69,1 % restent. #1 : 1 511 vues, 75,9 % regardé.
+- Différence visible : le #2 montre 3 cartes qui tombent une par une, coupe sur les deux colocs à 1,0 s, « boum » à 1,7 s. Le #3 garde un plan fixe toute la première phrase. Le thème de Noël, en pleine période de Noël, a pu aider aussi : une seule vidéo ne prouve rien.
+- Changé sur #4 à #15 : seulement la première phrase (même voix, même durée). Titre en deux temps, coupe vers 1 s, « boum » sur le mot fort.
+- Deux premières images comparées, mélangées entre 12 h et 18 h : P = le poisson bondit devant la caméra (#4, 6, 7, 10, 11, 14), F = très gros plan qui recule d'un coup (#5, 8, 9, 12, 13, 15).
+- À lire : « ont continué de regarder » dans Studio, à J+2. But : dépasser 60 %. Garder P ou F s'il gagne d'au moins 5 points sur les 6 vidéos.
+
 ## 29/12/2026
 - 14 Shorts visibles sur et_si?, médiane 1 300 vues. Meilleurs : Le Canapé #2 (3 900), « Il accuse le serveur de vol » (3 300). Pires : Vésuve (34), Lune (249).
 - Décision : une semaine de « Et si… » sur Le Canapé, 7 épisodes (#3 à #9), 1 par jour. Moteur 2D gardé en réserve.

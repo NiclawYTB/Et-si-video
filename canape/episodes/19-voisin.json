@@ -1,0 +1,563 @@
+{
+ "titre": "Et si le voisin entendait tout ? 👂 | Le Canapé #19",
+ "description": "Le voisin entend tout. Le problème, c’est qu’il y a rien à entendre.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Et toi, t’entends quoi chez ton voisin ? 👂",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si le voisin|entendait *tout ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w4",
+     "mid",
+     0.05,
+     [
+      "w5"
+     ]
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI LE VOISIN",
+      "ENTENDAIT TOUT ?"
+     ]
+    ]
+   ],
+   "ouv": "poisson",
+   "fx": [
+    [
+     0,
+     "plouf"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ],
+    [
+     "w5",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "On fait *rien.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Et s’il entend|qu’on fait *rien ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12,
+     [
+      "w5"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   },
+   "fx": [
+    [
+     "w5",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Il doit être *inquiet.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Reflechit",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.7
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Faut faire du *bruit.",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Quel genre de *bruit ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Des gens qui *travaillent.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   },
+   "g": 0.3
+  },
+  {
+   "q": "S",
+   "x": "Je connais *pas.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.15
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "faux"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "E",
+   "x": "Moi non *plus.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Fais le *clavier.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.1
+    ]
+   ],
+   "E": [
+    "Un",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "large",
+     0.1
+    ]
+   ],
+   "S": [
+    "Compte",
+    "B"
+   ],
+   "E": [
+    "Compte",
+    "B"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.9
+    },
+    "E": {
+     "bas": 0.9
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "TRAVAIL",
+     "2 s",
+     "#58c46a",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "tic"
+    ],
+    [
+     0.21000000000000002,
+     "tic"
+    ],
+    [
+     0.32,
+     "tic"
+    ],
+    [
+     0.43000000000000005,
+     "tic"
+    ],
+    [
+     0.54,
+     "tic"
+    ],
+    [
+     0.65,
+     "tic"
+    ],
+    [
+     0.76,
+     "tic"
+    ],
+    [
+     0.87,
+     "tic"
+    ],
+    [
+     0.98,
+     "tic"
+    ],
+    [
+     1.09,
+     "tic"
+    ],
+    [
+     1.2000000000000002,
+     "tic"
+    ],
+    [
+     1.31,
+     "tic"
+    ],
+    [
+     1.4200000000000002,
+     "tic"
+    ],
+    [
+     1.53,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Je suis *épuisé.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Soupir",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.3
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Il va croire|qu’on *bosse.",
+   "s": [
+    [
+     0,
+     "E",
+     0.1
+    ]
+   ],
+   "E": [
+    "Reflechit",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Faut *déménager.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14,
+     [
+      "w1"
+     ]
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    }
+   },
+   "fx": [
+    [
+     "w1",
+     "boum"
+    ]
+   ],
+   "g": 0.45
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Y a pas de *voisin.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "TEMPS DE TRAVAIL",
+     "2 secondes, record 2027"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

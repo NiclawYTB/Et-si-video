@@ -19,6 +19,7 @@ python3 faire.py episodes/03-vingt-balles.json --son           # voix + relectur
 python3 faire.py episodes/03-vingt-balles.json --images        # planche /tmp/planche-….jpg, à regarder
 python3 faire.py episodes/03-vingt-balles.json -o ../videos/03-vingt-balles.mp4   # 4 à 6 min
 ```
+`--debut -o ../videos/X.mp4` refait seulement la première phrase (30 s) et recolle le reste, son compris. La durée de la phrase ne doit pas changer.
 Deux rendus en parallèle au maximum. Au-delà de 10 min, lancer en arrière-plan.
 
 ## Écrire un épisode (`ecrire.py`)
@@ -29,6 +30,11 @@ Deux rendus en parallèle au maximum. Au-delà de 10 min, lancer en arrière-pla
 - Regards : S, E, T (télé), F (poisson), H (haut), B (bas).
 - Instants : secondes, `w3` (4e mot), `50%`.
 - Cartes : titre, compteur, duo, gros, pense, tele, perdu. Bruitages : pop, whoosh, ding, boum, bip, gling, aie, tic, tampon, gong, faux.
+
+## L'ouverture (table `OUV` de `ecrire.py`)
+Recette du #2, appliquée d'office : gros plan, titre en deux temps (0 et 0,36 s), coupe vers 1 s, « boum » sur le mot fort.
+`OUV[n]=(P ou F, instant de la coupe, plan suivant, instant du mot fort)`. P = le poisson bondit devant la caméra, F = très gros plan qui recule d'un coup.
+Test en cours, voir `data/strategy.md`. Tout nouvel épisode doit avoir sa ligne dans `OUV`.
 
 ## Ce qui marche
 - La question est écrite dès la première image et dite par Enzo tout de suite. 20 à 26 s, un plan toutes les 1 à 1,5 s.

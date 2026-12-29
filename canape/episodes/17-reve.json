@@ -1,0 +1,501 @@
+{
+ "titre": "Et si ton réveil sonnait dans ton rêve ? ⏰ | Le Canapé #17",
+ "description": "Enzo bosse même quand il dort. Et c’est pas payé.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "T’as déjà rêvé que t’étais au boulot ? 😭",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si le réveil sonne|dans mon *rêve ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w5",
+     "deux",
+     0.05,
+     [
+      "w7"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI TON RÉVEIL SONNAIT",
+      "DANS TON RÊVE ?"
+     ]
+    ]
+   ],
+   "ouv": "poisson",
+   "fx": [
+    [
+     0,
+     "plouf"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w5",
+     "whoosh"
+    ],
+    [
+     "w7",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Tu te lèves|dans ton *rêve.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Et je vais au *boulot ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Dans ton *rêve.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et je suis *payé ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1,
+     "sourire": 0.6
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Dans *tes *rêves.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12,
+     [
+      "w1"
+     ]
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "hud": [
+    [
+     "w1",
+     99,
+     "gros",
+     "0 €",
+     "salaire de nuit"
+    ]
+   ],
+   "fx": [
+    [
+     "w1",
+     "boum"
+    ]
+   ],
+   "g": 0.55
+  },
+  {
+   "q": "E",
+   "x": "Donc j’ai bossé|toute la *nuit ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.7
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Et t’arrives *crevé|au vrai *boulot.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Deux boulots,|un seul *salaire ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Compte",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "*Zéro.|T’as pas de *boulot.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12,
+     [
+      "w0"
+     ]
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   },
+   "fx": [
+    [
+     "w0",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "p": 1.2,
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Reflechit",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   },
+   "fx": [
+    [
+     0.3,
+     "tic"
+    ],
+    [
+     0.6,
+     "tic"
+    ],
+    [
+     0.9,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Donc je peux|me *rendormir ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Tu l’as bien *mérité.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.5
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Moi, dans mon rêve,|j’ai des *jambes.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "JOURNÉE TERMINÉE",
+     "Salaire : 0 €"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

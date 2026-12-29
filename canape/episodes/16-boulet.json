@@ -1,0 +1,575 @@
+{
+ "titre": "Et si c’était toi, le boulet du groupe ? 👀 | Le Canapé #16",
+ "description": "Un boulet se cache dans ce salon. L’enquête dure vingt secondes.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Tague le boulet de ton groupe. S’il demande pourquoi, c’est lui 👀",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si c’était moi,|le *boulet du groupe ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w4",
+     "deux",
+     0.05,
+     [
+      "w5"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI C’ÉTAIT TOI,",
+      "LE BOULET DU GROUPE ?"
+     ]
+    ]
+   ],
+   "ouv": "face",
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ],
+    [
+     "w5",
+     "boum"
+    ]
+   ],
+   "choc": [
+    0.13
+   ]
+  },
+  {
+   "q": "S",
+   "x": "On est *deux.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Donc une chance|sur *deux.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Compte",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SUSPECTS",
+     "2",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Moi, j’ai aucun *doute.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.5
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SUSPECTS",
+     "2",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Un boulet,|c’est *quoi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.7
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Quelqu’un qui sait *pas|que c’est *lui.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Ah bah moi,|je *sais !",
+   "s": [
+    [
+     0,
+     "E",
+     0.1,
+     [
+      "w4"
+     ]
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2,
+     "sourire": 0.6
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Donc c’est pas *toi.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "hud": [
+    [
+     0.1,
+     99,
+     "compteur",
+     "SUSPECTS",
+     "1",
+     "#ff5a45",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Donc c’est *toi.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12,
+     [
+      "w2"
+     ]
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SUSPECTS",
+     "1",
+     "#ff5a45",
+     0
+    ]
+   ],
+   "fx": [
+    [
+     "w2",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "p": 1.2,
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Reflechit",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    }
+   },
+   "fx": [
+    [
+     0.3,
+     "tic"
+    ],
+    [
+     0.6,
+     "tic"
+    ],
+    [
+     0.9,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Je le *savais.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.06
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.15
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Donc c’est pas toi|non *plus.",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "hud": [
+    [
+     "50%",
+     99,
+     "compteur",
+     "SUSPECTS",
+     "0",
+     "#58c46a",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     "50%",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Alors c’est *qui ?",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Quelqu’un qui le|sait *pas.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Reflechit",
+    "F"
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.8
+    }
+   },
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ]
+   ],
+   "g": 0.7
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "De quoi vous *parlez ?",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "BOULET TROUVÉ",
+     "Il est au courant de rien"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

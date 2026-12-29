@@ -77,6 +77,7 @@ def extra(nom):
     if nom=='tampon': return S.bruit('boum')[:n(.3)]*.8+np.pad(al.normal(0,1,n(.05))*np.exp(-tt(.05)/.012)*.3,(0,n(.3)-n(.05)))
     if nom=='gong': t=tt(1.6); return sum(a*np.sin(2*np.pi*f*t) for f,a in((98,.5),(147,.3),(233,.18),(311,.1)))*np.exp(-t/.5)*.5
     if nom=='faux': t=tt(.5); return np.sign(np.sin(2*np.pi*np.where(t<.22,196,147)*t))*np.minimum(1,(.5-t)*12)*.07
+    if nom=='plouf': t=tt(.55); b=al.normal(0,1,len(t)); b=np.convolve(b,np.ones(7)/7,'same')*np.exp(-t/.07)*.55; ph=2*np.pi*np.cumsum(260+520*np.minimum(1,t/.16))/SR; return b+np.sin(ph)*np.exp(-t/.09)*.30
     return S.bruit(nom)
 def bande(ep,sortie):
     N=int(ep['duree']*SR)+1; s=np.zeros(N)
@@ -122,11 +123,13 @@ def main():
             while len(V)%8: V.append(np.zeros_like(V[0]))
             cv2.imwrite(f'/tmp/planche-{x.ep.stem}.jpg',np.vstack([np.hstack(V[i:i+8]) for i in range(0,len(V),8)]),[1,88]); print(f'/tmp/planche-{x.ep.stem}.jpg'); b.close(); return
         o=x.o
-        if x.debut: n=int(round(ep['EP'][1]['t0']*IPS))
+        if x.debut:
+            n=int(round(ep['EP'][1]['t0']*IPS)); du=float(subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=duration','-of','csv=p=0',str(o)],capture_output=True,text=True).stdout)
+            assert abs(du-int(ep['duree']*IPS)/IPS)<.05,('durée différente, refaire la vidéo entière',du,ep['duree'])
         o.parent.mkdir(parents=True,exist_ok=True); w=o.with_suffix('.wav'); bande(ep,w); tmp=o.with_name('tmp-'+o.name)
         f=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',str(IPS),'-i','-','-i',str(w),'-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','20','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',str(tmp)],stdin=subprocess.PIPE)
         if x.debut:
-            f.stdin.close(); f.wait(); cmd=['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',str(IPS),'-i','-','-i',str(o),'-filter_complex',f'[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,settb=1/{IPS},setpts=N[a];[1:v]trim=start_frame={n},setsar=1,settb=1/{IPS},setpts=N[b];[a][b]concat=n=2:v=1[v]','-map','[v]','-map','1:a','-c:v','libx264','-preset','veryfast','-crf','18','-r',str(IPS),'-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','copy','-movflags','+faststart',str(tmp)]; f=subprocess.Popen(cmd,stdin=subprocess.PIPE)
+            f.stdin.close(); f.wait(); cmd=['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',str(IPS),'-i','-','-i',str(o),'-filter_complex',f'[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,settb=1/{IPS},setpts=N[a];[1:v]trim=start_frame={n},setsar=1,settb=1/{IPS},setpts=N[b];[a][b]concat=n=2:v=1[v]','-i',str(w),'-map','[v]','-map','2:a','-c:v','libx264','-preset','veryfast','-crf','18','-r',str(IPS),'-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',str(tmp)]; f=subprocess.Popen(cmd,stdin=subprocess.PIPE)
         for k in range(0,n,10):
             for im in g.evaluate('n=>__lot(n)',min(10,n-k)): f.stdin.write(base64.b64decode(im))
         f.stdin.close(); assert f.wait()==0; tmp.rename(o); w.unlink(); b.close()
