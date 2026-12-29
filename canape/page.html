@@ -240,6 +240,8 @@ let choc=0,psu='';const hs=V(0,0,0),SU={Eg:['E',-.09],Sg:['S',-.09],E:['E',-.21]
 // bas de chaque carte (sur 1920) : la caméra garde les têtes en dessous
 const BAS={titre:432,compteur:322,duo:482,pense:408,gros:470,tele:415,perdu:450,fiche:440,geant:500,accroche:470},TV={S:['S'],Sg:['S'],E:['E'],Eg:['E'],Eb:['E'],poisson:[],sapin:[],pizza:[]};let gs=0,gn='';
 function garde(n,q0){let lim=0;for(const[a,d,c]of EP[i].hud||[])if(a<q0.T+q0.d&&a+d>q0.T)lim=Math.max(lim,BAS[c]||0);let b=0;if(lim){C.updateMatrixWorld();const k=Math.tan(C.fov*Math.PI/360);for(const p of TV[n]||['S','E']){va.copy(tete(p));va.y+=.155;const z=vb.copy(va).applyMatrix4(C.matrixWorldInverse).z;va.project(C);if(Math.abs(va.x)<1.1)b=Math.max(b,(lim-(1-va.y)*960)/960*k*-z)}}
+ // gros plans : le haut de la tête reste vers 400 (ou juste sous la carte), donc le menton ne descend plus dans les sous-titres
+ if(i>0&&(n==='Sg'||n==='Eg')){va.copy(tete(SU[n][0]));va.y+=.155;C.updateMatrixWorld();const z=vb.copy(va).applyMatrix4(C.matrixWorldInverse).z;va.project(C);b=T.MathUtils.clamp((Math.max(lim-30,290)-(1-va.y)*960)/960*Math.tan(C.fov*Math.PI/360)*-z,-.17,.2)}
  if(i===0&&EP[0].ouv==='face'&&n==='Eg')b*=T.MathUtils.clamp((lt-.2)/.3,0,1);const id=i+n+q0.T;gs=id===gn?damp(gs,b,14,1/30):b;gn=id;C.position.y+=gs}
 // un plan par morceau de phrase : [début, plan, avancée, [instants des coups de zoom]]
 function planA(){const l=EP[i];if(!l)return null;const L=l.s||[[0,l.c,l.z]];let k=0;while(k<L.length-1&&lt>=L[k+1][0])k++;const a=L[k],b=k<L.length-1?L[k+1][0]:l.d;return{n:a[1],z:a[2]??.05,p:a[3]||[],t:lt-a[0],d:b-a[0],T:a[0]}}
