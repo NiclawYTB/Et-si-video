@@ -1,0 +1,566 @@
+{
+ "titre": "Et si t’avais répondu, mais dans ta tête ? 💬 | Le Canapé #22",
+ "description": "Sofiane a répondu. Dans sa tête. Et ça s’est très mal passé.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Combien de gens attendent une réponse que t’as donnée dans ta tête ? 💬",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si tu m’avais|mis un *vu ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w4",
+     "deux",
+     0.05
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI TU M’AVAIS",
+      "MIS UN VU ?"
+     ]
+    ]
+   ],
+   "ouv": "poisson",
+   "fx": [
+    [
+     0,
+     "plouf"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ],
+    [
+     "w6",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Je t’ai *répondu.",
+   "s": [
+    [
+     0,
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.4
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Ah bon ?|*Où ça ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "g": 0.2
+  },
+  {
+   "q": "S",
+   "x": "Dans ma *tête.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06,
+     [
+      "w2"
+     ]
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.3
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "boum"
+    ]
+   ],
+   "g": 0.4
+  },
+  {
+   "q": "E",
+   "x": "Et t’as dit *quoi ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.4
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Un truc super *gentil.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.6
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Et moi,|j’ai dit *quoi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.9
+    }
+   },
+   "g": 0.25
+  },
+  {
+   "q": "S",
+   "x": "*Rien.|T’as mis un *vu.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14,
+     [
+      "w4"
+     ]
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.9
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "boum"
+    ]
+   ],
+   "g": 0.45
+  },
+  {
+   "q": "E",
+   "x": "*Moi ?|Dans *ta tête ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.16
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Pendant *trois jours.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Compte",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.6
+    }
+   },
+   "hud": [
+    [
+     0.1,
+     99,
+     "duo",
+     "DANS LA TÊTE DE SOFIANE",
+     [
+      "Sofiane",
+      "GENTIL",
+      "#58c46a"
+     ],
+     [
+      "Enzo",
+      "VU",
+      "#ff5a45"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "whoosh"
+    ]
+   ],
+   "g": 0.5
+  },
+  {
+   "p": 1.2,
+   "s": [
+    [
+     0,
+     "large",
+     0.05
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Reflechit",
+    "B"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.6
+    },
+    "E": {
+     "bas": 0.3
+    }
+   },
+   "fx": [
+    [
+     0.6,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "*Désolé, frérot.",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "las": 0.25
+    }
+   },
+   "g": 0.25
+  },
+  {
+   "q": "S",
+   "x": "Ça m’a fait *mal.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Soupir",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.5,
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Tu me *pardonnes ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "g": 0.2
+  },
+  {
+   "q": "S",
+   "x": "Je t’ai déjà *répondu.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ],
+   "g": 0.3
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Un *an|que je vous *parle.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "VU",
+     "il y a un an"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}
