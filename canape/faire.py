@@ -3,6 +3,7 @@
   python3 faire.py episodes/03-vingt-balles.json --son        voix seulement, relues par reconnaissance vocale
   python3 faire.py episodes/03-vingt-balles.json --images     planche de contrôle
   python3 faire.py episodes/03-vingt-balles.json -o ../videos/03.mp4
+  python3 faire.py episodes/03-vingt-balles.json --bande -o ../videos/03.mp4   remplace le son d'une vidéo déjà faite, image intacte
 """
 import argparse,base64,difflib,functools,hashlib,http.server,json,re,subprocess,sys,threading
 from pathlib import Path
@@ -73,6 +74,25 @@ def prepare(ep):
         t0+=l['_d']
     ep['VX']=VX; ep['duree']=t0; return rap
 def bande(ep,sortie,musique=None): S.ecrire(sortie,mixage.mixer(ep,ep.get('musique',MUSIQUE) if musique is None else musique))
+def sonde(f,flux,quoi): return subprocess.run(['ffprobe','-v','error','-select_streams',flux,'-show_entries','stream='+quoi,'-of','csv=p=0',str(f)],capture_output=True,text=True).stdout.strip()
+def empreinte(f): return subprocess.run(['ffmpeg','-v','error','-i',str(f),'-map','0:v:0','-c','copy','-f','md5','-'],capture_output=True,text=True,check=True).stdout.strip()
+def remplace(ep,o,musique=None):
+    """nouvelle bande son dans une vidéo existante : image copiée octet par octet, refus si la vidéo ne correspond pas à l'épisode"""
+    dv=float(sonde(o,'v:0','duration')); prevu=int(ep['duree']*IPS)/IPS
+    if abs(dv-prevu)>.05: sys.exit(f'{o} dure {dv:.3f} s, cet épisode en fait {prevu:.3f} : vidéo à refaire, rien n’a été changé')
+    if sonde(o,'a:0','codec_name'):     # les voix de la vidéo doivent tomber aux mêmes instants que celles de l'épisode
+        v=np.zeros(int(ep['duree']*SR)+SR)
+        for l in ep['EP']:
+            if 'son' in l: d=int((l['t0']+l['_a'])*SR); v[d:d+len(l['son'])]=l['son']
+        z=S.lire(o); n=min(len(z),len(v))//441; e=[(lambda q:q-q.mean())(np.sqrt((y[:n*441].reshape(n,441)**2).mean(1))) for y in (v,z)]
+        c=[float((e[0][max(0,-k):n-max(0,k)]*e[1][max(0,k):n-max(0,-k)]).sum()/np.sqrt((e[0]**2).sum()*(e[1]**2).sum())) for k in range(-50,51)]; k=int(np.argmax(c))-50
+        if abs(k)>2 or max(c)<.6: sys.exit(f'{o} : les voix ne correspondent pas à cet épisode (ressemblance {max(c):.2f}, décalage {k*10} ms), rien n’a été changé')
+    w=o.with_name('tmp-'+o.stem+'.wav'); tmp=o.with_name('tmp-'+o.name); av=empreinte(o)
+    try:
+        bande(ep,w,musique); subprocess.run(['ffmpeg','-v','error','-y','-i',str(o),'-i',str(w),'-map','0:v:0','-map','1:a:0','-c:v','copy','-af',f'atrim=end={dv}','-c:a','aac','-b:a','160k','-movflags','+faststart',str(tmp)],check=True)
+        assert empreinte(tmp)==av,'image modifiée'; d2,da=float(sonde(tmp,'v:0','duration')),float(sonde(tmp,'a:0','duration')); assert abs(d2-dv)<.001 and abs(da-dv)<.05,('durée',dv,d2,da); tmp.replace(o)
+    finally: w.unlink(missing_ok=True); tmp.unlink(missing_ok=True)
+    print(f'{o} : son remplacé, image identique, {dv:.3f} s (son {da:.3f} s)')
 def serveur():
     class H(http.server.SimpleHTTPRequestHandler):
         def log_message(self,*a): pass
@@ -116,11 +136,12 @@ def rendu(ep,h,n,ecrit):
     for t in T: t.join()
 def main():
     a=argparse.ArgumentParser(); a.add_argument('ep',type=Path); a.add_argument('-o',type=Path); a.add_argument('--son',action='store_true'); a.add_argument('--images',action='store_true'); a.add_argument('--debut',action='store_true',help='ne refait que la première réplique et la recolle devant la vidéo existante')
-    a.add_argument('--musique',action='store_true',default=None); a.add_argument('--sans-musique',dest='musique',action='store_false'); x=a.parse_args()
+    a.add_argument('--bande',action='store_true',help='remplace seulement le son de la vidéo -o, en quelques secondes'); a.add_argument('--musique',action='store_true',default=None); a.add_argument('--sans-musique',dest='musique',action='store_false'); x=a.parse_args()
     ep=json.loads(x.ep.read_text(encoding='utf-8')); rap=prepare(ep); print(f"{x.ep.stem} : {ep['duree']:.1f} s")
     for q,t,u,r in rap:
         if r<.93: print(f'  ⚠ {q} {r} « {t} » entendu « {u} »')
     if x.son: return
+    if x.bande: return remplace(ep,x.o,x.musique)
     from playwright.sync_api import sync_playwright
     h=serveur(); n=int(ep['duree']*IPS)
     with sync_playwright() as p:
