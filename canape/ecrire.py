@@ -1,30 +1,5 @@
-import json,re
-def D(q,x,s,me,autre,**k):
-    """réplique : qui, texte, plans, geste+regard de celui qui parle, geste+regard de l'autre"""
-    x=re.sub(r'(?<![^\s|])([^\s*|]+)\*',r'*\1',x)   # l’*année -> *l’année
-    l=dict(q=q,x=x,s=s); o={'E':'S','S':'E'}.get(q)
-    if o: l[q]=me; l[o]=autre
-    else: l['S']=me; l['E']=autre; l['f']=1
-    l.update(k); return l
-def P(d,s,S,E,**k): return dict(p=d,s=s,S=S,E=E,**k)
-R=lambda v:['Repos',v]
-def fin(a,b): return P(1.7,[[0,'deux',-.12]],R('E'),R('S'),h={'S':{'haut':.9},'E':{'haut':1.2}},hud=[[.2,1.7,'perdu',a,b]],fx=[[.2,'gong']])
-def poisson(x,avant=.75,**k): return [P(avant,[[0,'pov',.8]],R('F'),R('F'),f=1,h={'S':{'haut':.8},'E':{'haut':1}}),D('F',x,[[0,'poisson',.10,[.1]]],R('F'),R('F'),g=.25,**k)]
-H={}
-# Ouverture, recette du #2 (69 % des gens restent, contre 48 % pour le #3) : voix tout de suite, titre en deux temps,
-# coupe vers 1 s, « boum » sur le mot fort. Deux premières images comparées : P = le poisson bondit devant la caméra,
-# F = très gros plan qui recule d'un coup. Répartition mélangée entre 12 h et 18 h pour ne pas confondre avec l'horaire.
-OUV={10:('P','w4','deux','w7'),11:('F','w4','deux','w7'),4:('P','w5','deux','w7'),12:('P','w4','mid','w5'),5:('F',.95,'deux','55%'),13:('F','w5','profil','w9'),
- 6:('P','w5','large','w5'),14:('P','w4','pizza','w7'),7:('F','w5','large',None),15:('F','w4','deux','w5'),8:('P','w6','deux','w7'),9:('F','w5','mid','w8'),
- 16:('F','w4','deux','w5'),17:('P','w5','deux','w7'),18:('F','w4','deux','w6'),19:('P','w4','mid','w5')}
-def ep(n,nom,titre,desc,tags,com,EP):
-  if n in OUV:
-    o,coupe,plan,fort=OUV[n]; l=EP[0]; l['ouv']='poisson' if o=='P' else 'face'
-    l['s']=[[0,'Eg',.08],[coupe,plan,.05]+([[fort]] if fort and fort!=coupe else [])]
-    l['fx']=[[0,'plouf' if o=='P' else 'whoosh'],[.36,'pop'],[coupe,'whoosh'],[fort,'boum'] if fort else [coupe,'bip']]
-    if o=='F': l['choc']=[.13]
-  json.dump(dict(titre=titre,description=desc,hashtags=tags,commentaire=com,EP=EP),open(f'episodes/{n:02d}-{nom}.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
-T=['#shorts','#humour','#coloc','#etsi','#animation']
+"""Épisodes 3 à 19. Les lots suivants sont dans lots/."""
+from dsl import *
 cpt=lambda v,neuf=0,c=None:[0,99,'compteur','SOFIANE DOIT',v,c,neuf]
 
 ep(3,'vingt-balles','Et si je te remboursais avec ton argent ? 💸 | Le Canapé #3','Enzo prête vingt balles. Sofiane rembourse. Enfin… en théorie.',T,'On a tous un Sofiane dans sa vie. Tague-le 👀',[
