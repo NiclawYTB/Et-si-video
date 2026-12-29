@@ -1,0 +1,488 @@
+{
+ "titre": "Et si on gagnait au loto sans jouer ? 🎰 | Le Canapé #7",
+ "description": "Ils ne jouent pas. Donc ils ne perdent pas. Donc ils sont riches.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Toi aussi t’es riche sans le savoir ? 💰",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si on gagnait|au *loto ?",
+   "s": [
+    [
+     0,
+     "mid",
+     0.1
+    ],
+    [
+     "w4",
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI ON GAGNAIT AU LOTO",
+      "SANS JOUER ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "w5",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "On a pas *joué.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Donc on a pas *perdu.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Un",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.9
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "pop"
+    ]
+   ],
+   "g": 0.55
+  },
+  {
+   "q": "S",
+   "x": "*Continue.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.7
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Un ticket, mettons,|c’est *trois euros.",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "On joue pas,|on gagne *trois euros.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Compte",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "hud": [
+    [
+     "50%",
+     99,
+     "compteur",
+     "GAINS",
+     "3 €",
+     "#58c46a",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     "50%",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et si on joue pas|*mille fois ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "GAINS",
+     "3 €",
+     "#58c46a",
+     0
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "*Trois mille euros.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14,
+     [
+      "w0"
+     ]
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    }
+   },
+   "hud": [
+    [
+     0.05,
+     99,
+     "compteur",
+     "GAINS",
+     "3000 €",
+     "#58c46a",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0.05,
+     "gling"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "E",
+   "x": "Frérot…|on est *riches.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.1
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "GAINS",
+     "3000 €",
+     "#58c46a",
+     0
+    ]
+   ],
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "On s’achète *quoi ?",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.7
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "*Rien.|Ça rapporte.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "fx": [
+    [
+     "w0",
+     "pop"
+    ]
+   ],
+   "g": 0.4
+  },
+  {
+   "q": "S",
+   "x": "T’es un *génie.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.8,
+     "haut": 0.6
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Moi, j’avais les bons *numéros.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "SOLDE RÉEL",
+     "4,12 €"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

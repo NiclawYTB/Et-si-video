@@ -1,0 +1,398 @@
+{
+ "titre": "Et si les bonnes idées venaient que sous la douche ? 🚿 | Le Canapé #9",
+ "description": "Ça expliquerait beaucoup de choses sur Sofiane.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Ta meilleure idée sous la douche, c’était quoi ? 🚿",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si les bonnes idées|venaient que sous la *douche ?",
+   "s": [
+    [
+     0,
+     "profil",
+     0.1
+    ],
+    [
+     "w5",
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI LES IDÉES VENAIENT",
+      "QUE SOUS LA DOUCHE ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "w9",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "C’est *prouvé.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.3
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "T’en as eu une *quand,|toi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.9
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "boum"
+    ]
+   ],
+   "g": 0.9
+  },
+  {
+   "q": "S",
+   "x": "En *juin.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2,
+     "haut": 0.4
+    }
+   },
+   "fx": [
+    [
+     "w1",
+     "faux"
+    ]
+   ],
+   "g": 0.55
+  },
+  {
+   "q": "E",
+   "x": "Et c’était *quoi ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Prendre un *bain.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "On a pas de *baignoire.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Donc c’était|une *mauvaise idée.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Retourne *vérifier.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Pointe",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.7
+    }
+   },
+   "fx": [
+    [
+     "w1",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "J’attends|*l’inspiration.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Soupir",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Moi, j’essaie de pas|trop *inspirer.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.16,
+     [
+      "w5"
+     ]
+    ]
+   ],
+   "E": [
+    "Facepalm",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "fx": [
+    [
+     "w5",
+     "boum"
+    ]
+   ],
+   "g": 0.4
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Moi, je vis *dedans.|Et j’ai plein d’idées.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "DOUCHE : 0",
+     "Idées : 0"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

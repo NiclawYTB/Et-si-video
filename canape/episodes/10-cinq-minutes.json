@@ -1,0 +1,492 @@
+{
+ "titre": "Et si « cinq minutes », ça durait cinq minutes ? ⏱️ | Le Canapé #4",
+ "description": "Sofiane arrive dans cinq minutes. Depuis hier.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "C’est qui, le « j’arrive » de ton groupe ? 👀",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si *cinq *minutes,|ça durait cinq *minutes ?",
+   "s": [
+    [
+     0,
+     "Eb",
+     0.08
+    ],
+    [
+     "w4",
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI « CINQ MINUTES »",
+      "ÇA DURAIT CINQ MINUTES ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "w7",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "*Impossible.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.18
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Tu m’as dit j’arrive.|*Hier.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.1,
+     [
+      "w4"
+     ]
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.8
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "J’étais en *route.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "T’étais *assis.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Pointe",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "fx": [
+    [
+     "w1",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Dans ma tête,|j’étais *parti.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.3
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Et la *vaisselle ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Cinq *minutes.",
+   "s": [
+    [
+     0,
+     "S",
+     0.05
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.25
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Ça fait trois|*semaines !",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.16,
+     [
+      "w3"
+     ]
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Donc il reste|*deux minutes.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Compte",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "hud": [
+    [
+     0.1,
+     99,
+     "duo",
+     "CONVERSION OFFICIELLE",
+     [
+      "1 minute",
+      "1 SEMAINE",
+      "#ff5a45"
+     ],
+     [
+      "Il reste",
+      "2 MINUTES",
+      "#58c46a"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "whoosh"
+    ]
+   ],
+   "g": 0.6
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "large"
+    ],
+    [
+     0.7,
+     "Eg",
+     0.16
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Reflechit",
+    "H"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.8
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.5,
+     "pense",
+     "ENZO CALCULE",
+     2
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Donc|*deux *semaines ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Compte",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Large. J’ai le *temps.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "S": [
+    "Soupir",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.6
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "gling"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Et changer mon *eau ?",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "« J’ARRIVE »",
+     "Arrivée prévue : en mars"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

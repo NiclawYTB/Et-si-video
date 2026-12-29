@@ -1,0 +1,452 @@
+{
+ "titre": "Et si ton téléphone perdu répondait ? 📱 | Le Canapé #13",
+ "description": "Enzo a perdu son téléphone. Sofiane a une solution. Presque.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Tu l’as déjà cherché avec la lampe de ton téléphone ? 😅",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si j’avais perdu|mon *téléphone ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.1,
+     [
+      "w5"
+     ]
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI TON TÉLÉPHONE PERDU",
+      "TE RÉPONDAIT ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "w5",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Bah, *appelle-le.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Avec *quoi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Avec ton *téléphone.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "fx": [
+    [
+     "w2",
+     "boum"
+    ]
+   ],
+   "g": 0.6
+  },
+  {
+   "p": 1.3,
+   "s": [
+    [
+     0,
+     "large",
+     0.05
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Reflechit",
+    "S"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.7
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Et s’il répond *pas ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "C’est qu’il est *occupé.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Avec *qui ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Avec *toi.|Tu l’appelles.",
+   "s": [
+    [
+     0,
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "fx": [
+    [
+     "w1",
+     "pop"
+    ]
+   ],
+   "g": 0.5
+  },
+  {
+   "q": "E",
+   "x": "Je vais tomber sur *moi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.16
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Dis-toi *bonjour.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Je décroche *jamais.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Soupir",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "fx": [
+    [
+     "w2",
+     "faux"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Laisse un *message.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Je les écoute *jamais.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Il est dans mon *bocal.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "TÉLÉPHONE RETROUVÉ",
+     "Batterie : mouillée"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

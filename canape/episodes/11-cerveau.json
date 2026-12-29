@@ -1,0 +1,499 @@
+{
+ "titre": "Et si on avait un seul cerveau pour deux ? 🧠 | Le Canapé #5",
+ "description": "Un cerveau, deux colocs. Reste à savoir qui l’a en ce moment.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Entre toi et ton pote, c’est qui qui a le cerveau ? 🧠",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si on avait|un *cerveau pour deux ?",
+   "s": [
+    [
+     0,
+     "deux",
+     0.04
+    ]
+   ],
+   "E": [
+    "Un",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI ON AVAIT",
+      "UN CERVEAU POUR DEUX ?"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     "w4",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "C’est pas *possible.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "J’allais dire *pareil.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Pointe",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "pop"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "S",
+   "x": "*Arrête.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.8
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "J’allais dire *arrête.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.16
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "pop"
+    ]
+   ],
+   "g": 0.3
+  },
+  {
+   "q": "S",
+   "x": "Pense à un *chiffre.",
+   "s": [
+    [
+     0,
+     "S",
+     0.06
+    ]
+   ],
+   "S": [
+    "Un",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.4
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "*Sept.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ]
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.6
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Fallait pas le *dire !",
+   "s": [
+    [
+     0,
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 1
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "T’avais *quoi, toi ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.06
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "g": 0.6
+  },
+  {
+   "q": "S",
+   "x": "*Sept.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.16,
+     [
+      "w0"
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0.05,
+     99,
+     "gros",
+     "7 = 7",
+     "cerveau partagé"
+    ]
+   ],
+   "fx": [
+    [
+     0.05,
+     "boum"
+    ]
+   ],
+   "g": 0.8
+  },
+  {
+   "q": "E",
+   "x": "Et là,|c’est qui qui *l’a ?",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "*Quoi ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.3
+    }
+   },
+   "g": 0.55
+  },
+  {
+   "q": "E",
+   "x": "Le *cerveau.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "p": 2.1,
+   "s": [
+    [
+     0,
+     "large"
+    ],
+    [
+     1.0,
+     "mid",
+     0.1
+    ]
+   ],
+   "S": [
+    "Reflechit",
+    "H"
+   ],
+   "E": [
+    "Reflechit",
+    "H"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.6
+    },
+    "E": {
+     "bas": 0.6
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.9,
+     "pense",
+     "CERVEAU PERDU",
+     0
+    ]
+   ]
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Je vous le rends *demain.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "CERVEAU PRÊTÉ",
+     "Retour prévu : demain"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

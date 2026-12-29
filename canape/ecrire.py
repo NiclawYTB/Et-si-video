@@ -33,7 +33,7 @@ ep(3,'vingt-balles','Et si je te remboursais avec ton argent ? 💸 | Le Canapé
  D('E','Ah bah *vas-y !',[[0,'deux',.08]],['Hausse','S'],R('E'),h={'E':{'sourire':.9}},hud=[cpt('70 €',1,'#ff5a45')],fx=[[.05,'aie']]),
  *poisson('C’était *MON billet.'), fin('ARNAQUE RÉUSSIE','Sofiane doit 70 €')])
 
-ep(4,'demain','Et si tu dors pas, demain c’est quand ? 🛏️ | Le Canapé #4','Enzo n’a pas dormi depuis mardi. Donc on est encore mardi. Logique.',T,'Et toi, t’es quel jour là ? 👇',[
+ep(4,'demain','Et si tu dors pas, demain c’est quand ? 🛏️ | Le Canapé #6','Enzo n’a pas dormi depuis mardi. Donc on est encore mardi. Logique.',T,'Et toi, t’es quel jour là ? 👇',[
  D('E','Et si je dors *pas…|c’est quand, *demain ?',[[0,'E',.10,['w7']]],['Parle','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI TU DORS PAS','C’EST QUAND, DEMAIN ?']]],fx=[['w7','boum']]),
  D('S','Demain, ça commence|quand tu te *réveilles.',[[0,'Sg',.08]],['Explique','E'],R('S'),h={'S':{'las':.15}}),
  D('E','Donc si je dors pas…',[[0,'Eg',.12]],['Reflechit','S'],R('E'),h={'E':{'bas':.5}}),
@@ -50,7 +50,7 @@ ep(4,'demain','Et si tu dors pas, demain c’est quand ? 🛏️ | Le Canapé #4
  D('E','Je dors plus *jamais.',[[0,'deux',.08]],['Explique','T'],R('E'),h={'E':{'sourire':.9}},fx=[['w3','gling']]),
  *poisson('Moi, j’ai pas de *paupières.'), fin('LOYER : JAMAIS','Enzo 1 – 0 Propriétaire')])
 
-ep(5,'minuit','Et si tu t’endors à 23 h 59, tu rates l’année ? 🎆 | Le Canapé #5','31 décembre. Deux colocs, un canapé, et une question qui change tout.',['#shorts','#humour','#nouvelan','#etsi','#animation'],'T’as déjà raté une année, toi ? 😴',[
+ep(5,'minuit','Et si tu t’endors à 23 h 59, tu rates l’année ? 🎆 | Le Canapé #8','31 décembre. Deux colocs, un canapé, et une question qui change tout.',['#shorts','#humour','#nouvelan','#etsi','#animation'],'T’as déjà raté une année, toi ? 😴',[
  D('E','Et si je m’endors|à *23 h 59 ?',[[0,'deux',.06],['50%','Eg',.10]],['Parle','S'],R('T'),dit="Et si je m'endors à vingt-trois heures cinquante-neuf ?",h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI TU T’ENDORS','À 23 H 59 ?']]],fx=[['50%','boum']]),
  D('S','Tu rates l’*année.',[[0,'Sg',.12]],['Hausse','E'],R('S'),h={'S':{'las':.18}}),
  D('E','*TOUTE l’année ?',[[0,'Eg',.16]],['Penche','S'],R('E'),h={'E':{'haut':1.2}},fx=[[.05,'boum']]),
@@ -67,7 +67,7 @@ ep(5,'minuit','Et si tu t’endors à 23 h 59, tu rates l’année ? 🎆 | Le C
  D('E','Je me sens plus *jeune.',[[0,'deux',.08]],['Parle','T'],['Facepalm','T'],h={'E':{'sourire':.9}},fx=[['w4','gling']]),
  *poisson('Moi, je l’ai vue *passer.'), fin('ANNÉE RATÉE','Bonne année quand même')])
 
-ep(6,'un-an','Et si ça faisait un an qu’on est sur ce canapé ? 🛋️ | Le Canapé #6','1er janvier, premier débat de l’année. Et la pizza est toujours là.',['#shorts','#humour','#bonneannee','#etsi','#animation'],'T’as pas mangé depuis combien de temps ? Depuis l’année dernière ? 🍕',[
+ep(6,'un-an','Et si ça faisait un an qu’on est sur ce canapé ? 🛋️ | Le Canapé #10','1er janvier, premier débat de l’année. Et la pizza est toujours là.',['#shorts','#humour','#bonneannee','#etsi','#animation'],'T’as pas mangé depuis combien de temps ? Depuis l’année dernière ? 🍕',[
  D('E','Et si ça faisait|un *AN qu’on est là ?',[[0,'large',.08],['w5','Eg',.12]],['Parle','S'],R('T'),dit="Et si ça faisait un an qu'on est là ?",h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI ÇA FAISAIT UN AN','QU’ON EST SUR CE CANAPÉ ?']]],fx=[['w5','boum']]),
  D('S','On s’est assis *hier.',[[0,'Sg',.10]],['Hausse','E'],R('S'),h={'S':{'las':.18}}),
  D('E','Hier, c’était|l’année *dernière.',[[0,'Eg',.14,['w3']]],['Un','S'],R('E'),h={'E':{'haut':1}},fx=[['w3','boum']],g=.5),
@@ -84,7 +84,7 @@ ep(6,'un-an','Et si ça faisait un an qu’on est sur ce canapé ? 🛋️ | Le 
  D('E','T’es fou ?|Elle prend de la *valeur.',[[0,'Eg',.14,['w6']]],['Parle','S'],R('E'),h={'E':{'haut':1.1}},fx=[['w6','boum']]),
  *poisson('Moi, on m’a pas nourri|depuis l’année *dernière.'), fin('POISSON OUBLIÉ','365 jours, zéro granulé')])
 
-ep(7,'tele','Et si c’était la télé qui nous regarde ? 📺 | Le Canapé #7','La télé est éteinte. Enfin, c’est ce qu’ils croient.',T,'Vous nous regardez depuis où ? 👀',[
+ep(7,'tele','Et si c’était la télé qui nous regarde ? 📺 | Le Canapé #12','La télé est éteinte. Enfin, c’est ce qu’ils croient.',T,'Vous nous regardez depuis où ? 👀',[
  D('E','Et si c’était la *télé|qui nous *regarde ?',[[0,'Eb',.08],['w5','large',.06]],['Parle','T'],R('T'),h={'E':{'haut':1}},hud=[[0,'w5','titre',['ET SI C’ÉTAIT LA TÉLÉ','QUI NOUS REGARDE ?']],['w5',99,'tele','EN DIRECT','Le Canapé, saison 1']],fx=[['w5','bip']]),
  D('S','Elle est *éteinte.',[[0,'Sg',.10]],R('E'),R('S'),h={'S':{'las':.2}}),
  D('E','Nous *aussi.',[[0,'Eg',.14]],['Hausse','S'],R('E'),fx=[['w1','boum']],g=.5),
@@ -103,7 +103,7 @@ ep(7,'tele','Et si c’était la télé qui nous regarde ? 📺 | Le Canapé #7'
  D('E','Quel *épisode !',[[0,'deux',.08]],['Explique','T'],R('T'),h={'E':{'sourire':.9}},fx=[['w1','gling']]),
  *poisson('J’ai *zappé.'), fin('SÉRIE ANNULÉE','0 spectateur')])
 
-ep(8,'frigo','Et si la lumière du frigo s’éteignait jamais ? 💡 | Le Canapé #8','Enzo a un doute sur le frigo. Sofiane a une méthode scientifique.',T,'Vous avez déjà vérifié, vous ? 🧊',[
+ep(8,'frigo','Et si la lumière du frigo s’éteignait jamais ? 💡 | Le Canapé #14','Enzo a un doute sur le frigo. Sofiane a une méthode scientifique.',T,'Vous avez déjà vérifié, vous ? 🧊',[
  D('E','Et si la lumière du *frigo|s’éteignait *jamais ?',[[0,'profil',.08],['w7','Eg',.10]],['Parle','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI LA LUMIÈRE DU FRIGO','S’ÉTEIGNAIT JAMAIS ?']]],fx=[['w7','boum']]),
  D('S','Elle s’éteint|quand tu *fermes.',[[0,'Sg',.08]],['Explique','E'],R('S'),h={'S':{'las':.18}}),
  D('E','T’es allé *voir ?',[[0,'Eg',.14]],['Penche','S'],R('E'),h={'E':{'haut':1.1}},g=.7),
@@ -119,7 +119,7 @@ ep(8,'frigo','Et si la lumière du frigo s’éteignait jamais ? 💡 | Le Canap
  D('S','C’est ça,|la *science.',[[0,'Sg',.14]],['Un','E'],R('S'),h={'S':{'sourire':.4}},fx=[['w3','gling']]),
  *poisson('Éteignez déjà le *salon.'), fin('MYSTÈRE NON RÉSOLU','Frigo 1 – 0 Science')])
 
-ep(9,'lundi','Et si on travaille pas, c’est quand même lundi ? 😴 | Le Canapé #9','Lundi matin. Enfin, ça dépend pour qui.',['#shorts','#humour','#lundi','#etsi','#animation'],'T’es à combien de dimanches par semaine ? 😅',[
+ep(9,'lundi','Et si on travaille pas, c’est quand même lundi ? 😴 | Le Canapé #15','Lundi matin. Enfin, ça dépend pour qui.',['#shorts','#humour','#lundi','#etsi','#animation'],'T’es à combien de dimanches par semaine ? 😅',[
  D('E','Et si on travaille *pas,|c’est quand même *lundi ?',[[0,'mid',.10],['w5','Eg',.10]],['Parle','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI ON TRAVAILLE PAS','C’EST QUAND MÊME LUNDI ?']]],fx=[['w8','boum']]),
  D('S','*Non.',[[0,'Sg',.08]],R('E'),R('S'),h={'S':{'las':.2}},g=.2),
  D('E','C’est *quoi, alors ?',[[0,'Eg',.12]],['Hausse','S'],R('E'),h={'E':{'haut':1}}),
@@ -136,3 +136,98 @@ ep(9,'lundi','Et si on travaille pas, c’est quand même lundi ? 😴 | Le Cana
  D('E','Je suis *crevé.',[[0,'E',.08]],['Soupir','T'],R('E'),h={'E':{'las':.4}}),
  D('S','Prends ta *journée.',[[0,'deux',.08]],['Parle','E'],R('S'),h={'S':{'sourire':.4}},fx=[['w2','gling']]),
  *poisson('Et moi, je tourne|en *rond.'), fin('BURN-OUT','après 7 jours de repos')])
+
+# ---- deuxième lot : les midis
+ep(10,'cinq-minutes','Et si « cinq minutes », ça durait cinq minutes ? ⏱️ | Le Canapé #4','Sofiane arrive dans cinq minutes. Depuis hier.',T,'C’est qui, le « j’arrive » de ton groupe ? 👀',[
+ D('E','Et si *cinq *minutes,|ça durait cinq *minutes ?',[[0,'Eb',.08],['w4','Eg',.12]],['Parle','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI « CINQ MINUTES »','ÇA DURAIT CINQ MINUTES ?']]],fx=[['w7','boum']]),
+ D('S','*Impossible.',[[0,'Sg',.10]],['Hausse','E'],R('S'),h={'S':{'las':.18}}),
+ D('E','Tu m’as dit j’arrive.|*Hier.',[[0,'Eg',.10,['w4']]],['Parle','S'],R('E'),h={'E':{'bas':.8}},fx=[['w4','boum']]),
+ D('S','J’étais en *route.',[[0,'S',.06]],['Explique','E'],R('S')),
+ D('E','T’étais *assis.',[[0,'deux',.08]],['Pointe','S'],R('E'),fx=[['w1','pop']]),
+ D('S','Dans ma tête,|j’étais *parti.',[[0,'Sg',.10]],['Un','E'],R('S'),h={'S':{'sourire':.3}}),
+ D('E','Et la *vaisselle ?',[[0,'Eg',.12]],['Penche','S'],R('E'),h={'E':{'haut':.8}}),
+ D('S','Cinq *minutes.',[[0,'S',.05]],R('T'),R('S'),h={'S':{'las':.25}}),
+ D('E','Ça fait trois|*semaines !',[[0,'Eg',.16,['w3']]],['Hausse','S'],R('E'),h={'E':{'haut':1.2}},fx=[['w3','boum']]),
+ D('S','Donc il reste|*deux minutes.',[[0,'Sg',.12]],['Compte','E'],R('S'),hud=[[.1,99,'duo','CONVERSION OFFICIELLE',['1 minute','1 SEMAINE','#ff5a45'],['Il reste','2 MINUTES','#58c46a']]],fx=[[.1,'whoosh']],g=.6),
+ P(1.7,[[0,'large'],[.7,'Eg',.16]],R('T'),['Reflechit','H'],h={'E':{'bas':.8}},hud=[[.2,1.5,'pense','ENZO CALCULE',2]]),
+ D('E','Donc|*deux *semaines ?',[[0,'E',.06]],['Compte','S'],R('E'),h={'E':{'haut':.8}}),
+ D('S','Large. J’ai le *temps.',[[0,'deux',.08]],['Soupir','T'],R('S'),h={'S':{'sourire':.6}},fx=[['w3','gling']]),
+ *poisson('Et changer mon *eau ?'), fin('« J’ARRIVE »','Arrivée prévue : en mars')])
+
+ep(11,'cerveau','Et si on avait un seul cerveau pour deux ? 🧠 | Le Canapé #5','Un cerveau, deux colocs. Reste à savoir qui l’a en ce moment.',T,'Entre toi et ton pote, c’est qui qui a le cerveau ? 🧠',[
+ D('E','Et si on avait|un *cerveau pour deux ?',[[0,'deux',.04]],['Un','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI ON AVAIT','UN CERVEAU POUR DEUX ?']]],fx=[['w4','boum']]),
+ D('S','C’est pas *possible.',[[0,'Sg',.10]],['Parle','E'],R('S'),h={'S':{'las':.2}}),
+ D('E','J’allais dire *pareil.',[[0,'Eg',.14]],['Pointe','S'],R('E'),h={'E':{'haut':1.1}},fx=[['w2','pop']],g=.35),
+ D('S','*Arrête.',[[0,'Sg',.12]],R('E'),R('S'),h={'S':{'bas':.8}}),
+ D('E','J’allais dire *arrête.',[[0,'Eg',.16]],['Hausse','S'],R('E'),h={'E':{'haut':1.2}},fx=[['w2','pop']],g=.3),
+ D('S','Pense à un *chiffre.',[[0,'S',.06]],['Un','E'],R('S'),h={'S':{'bas':.4}}),
+ D('E','*Sept.',[[0,'Eg',.08]],R('S'),R('E'),h={'E':{'sourire':.6}}),
+ D('S','Fallait pas le *dire !',[[0,'profil',.10]],['Penche','E'],['Repos','S'],h={'S':{'bas':1}}),
+ D('E','T’avais *quoi, toi ?',[[0,'E',.06]],['Parle','S'],R('E'),g=.6),
+ D('S','*Sept.',[[0,'Sg',.16,['w0']]],R('T'),R('S'),h={'S':{'haut':1}},hud=[[.05,99,'gros','7 = 7','cerveau partagé']],fx=[[.05,'boum']],g=.8),
+ D('E','Et là,|c’est qui qui *l’a ?',[[0,'deux',.08]],['Explique','S'],R('E'),h={'E':{'haut':1}}),
+ D('S','*Quoi ?',[[0,'Sg',.10]],R('E'),R('S'),h={'S':{'las':.3}},g=.55),
+ D('E','Le *cerveau.',[[0,'Eg',.12]],['Penche','S'],R('E')),
+ P(2.1,[[0,'large'],[1.0,'mid',.10]],['Reflechit','H'],['Reflechit','H'],h={'S':{'bas':.6},'E':{'bas':.6}},hud=[[.2,1.9,'pense','CERVEAU PERDU',0]]),
+ *poisson('Je vous le rends *demain.'), fin('CERVEAU PRÊTÉ','Retour prévu : demain')])
+
+ep(12,'loto','Et si on gagnait au loto sans jouer ? 🎰 | Le Canapé #7','Ils ne jouent pas. Donc ils ne perdent pas. Donc ils sont riches.',T,'Toi aussi t’es riche sans le savoir ? 💰',[
+ D('E','Et si on gagnait|au *loto ?',[[0,'mid',.10],['w4','Eg',.12]],['Parle','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI ON GAGNAIT AU LOTO','SANS JOUER ?']]],fx=[['w5','boum']]),
+ D('S','On a pas *joué.',[[0,'Sg',.10]],['Hausse','E'],R('S'),h={'S':{'las':.2}}),
+ D('E','Donc on a pas *perdu.',[[0,'Eg',.14]],['Un','S'],R('E'),h={'E':{'haut':.9}},fx=[['w4','pop']],g=.55),
+ D('S','*Continue.',[[0,'Sg',.14]],['Penche','E'],R('S'),h={'S':{'haut':.7}}),
+ D('E','Un ticket, mettons,|c’est *trois euros.',[[0,'E',.06]],['Explique','S'],R('E')),
+ D('S','On joue pas,|on gagne *trois euros.',[[0,'S',.08]],['Compte','E'],R('S'),hud=[['50%',99,'compteur','GAINS','3 €','#58c46a',1]],fx=[['50%','gling']]),
+ D('E','Et si on joue pas|*mille fois ?',[[0,'Eg',.14]],['Penche','S'],R('E'),h={'E':{'haut':1.1}},hud=[[0,99,'compteur','GAINS','3 €','#58c46a',0]]),
+ D('S','*Trois mille euros.',[[0,'Sg',.14,['w0']]],['Parle','E'],R('S'),h={'S':{'haut':.9}},hud=[[.05,99,'compteur','GAINS','3000 €','#58c46a',1]],fx=[[.05,'gling']],g=.35),
+ D('E','Frérot…|on est *riches.',[[0,'deux',.10]],['Hausse','S'],R('E'),h={'E':{'sourire':1}},hud=[[0,99,'compteur','GAINS','3000 €','#58c46a',0]],fx=[['w3','boum']]),
+ D('S','On s’achète *quoi ?',[[0,'S',.06]],['Parle','E'],R('S'),h={'S':{'sourire':.7}}),
+ D('E','*Rien.|Ça rapporte.',[[0,'Eg',.14]],['Explique','S'],R('E'),fx=[['w0','pop']],g=.4),
+ D('S','T’es un *génie.',[[0,'Sg',.12]],['Parle','E'],R('S'),h={'S':{'sourire':.8,'haut':.6}},fx=[['w2','gling']]),
+ *poisson('Moi, j’avais les bons *numéros.'), fin('SOLDE RÉEL','4,12 €')])
+
+ep(13,'douche','Et si les bonnes idées venaient que sous la douche ? 🚿 | Le Canapé #9','Ça expliquerait beaucoup de choses sur Sofiane.',T,'Ta meilleure idée sous la douche, c’était quoi ? 🚿',[
+ D('E','Et si les bonnes idées|venaient que sous la *douche ?',[[0,'profil',.10],['w5','Eg',.12]],['Parle','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI LES IDÉES VENAIENT','QUE SOUS LA DOUCHE ?']]],fx=[['w9','boum']]),
+ D('S','C’est *prouvé.',[[0,'Sg',.10]],['Explique','E'],R('S'),h={'S':{'sourire':.3}}),
+ D('E','T’en as eu une *quand,|toi ?',[[0,'Eg',.14]],['Penche','S'],R('E'),h={'E':{'haut':.9}},fx=[['w4','boum']],g=.9),
+ D('S','En *juin.',[[0,'Sg',.14]],R('T'),R('S'),h={'S':{'las':.2,'haut':.4}},fx=[['w1','faux']],g=.55),
+ D('E','Et c’était *quoi ?',[[0,'E',.06]],['Parle','S'],R('E')),
+ D('S','Prendre un *bain.',[[0,'S',.06]],['Un','E'],R('S'),h={'S':{'sourire':.4}}),
+ D('E','On a pas de *baignoire.',[[0,'Eg',.12]],['Hausse','S'],R('E')),
+ D('S','Donc c’était|une *mauvaise idée.',[[0,'Sg',.12]],['Hausse','E'],R('S')),
+ D('E','Retourne *vérifier.',[[0,'deux',.08]],['Pointe','S'],R('E'),h={'E':{'bas':.7}},fx=[['w1','pop']]),
+ D('S','J’attends|*l’inspiration.',[[0,'S',.06]],['Soupir','T'],R('S')),
+ D('E','Moi, j’essaie de pas|trop *inspirer.',[[0,'Eg',.16,['w5']]],['Facepalm','T'],R('E'),fx=[['w5','boum']],g=.4),
+ *poisson('Moi, je vis *dedans.|Et j’ai plein d’idées.'), fin('DOUCHE : 0','Idées : 0')])
+
+ep(14,'salade','Et si une salade annulait une pizza ? 🥗 | Le Canapé #11','Lendemain de fêtes. Sofiane a trouvé une formule mathématique.',T,'T’es plutôt salade ou « y a de la tomate dessus » ? 🍕',[
+ D('E','Et si une *salade,|ça annulait une *pizza ?',[[0,'pizza',.10],['w4','Eg',.12]],['Parle','S'],R('B'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI UNE SALADE','ANNULAIT UNE PIZZA ?']]],fx=[['w7','boum']]),
+ D('S','Évidemment.|C’est des *maths.',[[0,'Sg',.10]],['Un','E'],R('S'),h={'S':{'sourire':.3}}),
+ D('E','Donc *deux pizzas…',[[0,'Eg',.12]],['Compte','S'],R('E')),
+ D('S','Alors *deux salades.',[[0,'S',.06]],['Compte','E'],R('S')),
+ D('E','Et *zéro pizza ?',[[0,'Eg',.12]],['Penche','S'],R('E'),h={'E':{'haut':1}}),
+ D('S','T’es *malade ?',[[0,'Sg',.12]],R('E'),R('S'),h={'S':{'bas':.9}},fx=[['w1','boum']]),
+ D('E','Et sur la pizza,|y a de la *tomate.',[[0,'E',.06]],['Explique','S'],R('E'),h={'E':{'haut':.8}},g=.5),
+ D('S','Donc c’est une *salade.',[[0,'Sg',.16]],['Penche','E'],R('S'),h={'S':{'haut':.9}},hud=[[.1,99,'duo','CALCUL OFFICIEL',['Pizza','+ 1'],['Tomate dessus','– 1','#58c46a']]],fx=[[.1,'whoosh'],['w3','boum']],g=.3),
+ D('E','Ça s’annule|*tout *seul !',[[0,'deux',.10]],['Hausse','S'],R('E'),h={'E':{'sourire':1}},fx=[['w2','gling']]),
+ D('S','Donc t’as *rien mangé.',[[0,'S',.06]],['Explique','E'],R('S')),
+ D('E','C’est pour ça|que j’ai encore *faim.',[[0,'Eg',.12]],['Parle','S'],R('E')),
+ D('S','*Reprends-en.',[[0,'pizza',.12]],['Parle','B'],R('B'),fx=[[0,'whoosh']]),
+ *poisson('Le *thon,|c’était mon cousin.'), fin('PIZZA AU THON','Le poisson ne vous parle plus')])
+
+ep(15,'telephone','Et si ton téléphone perdu répondait ? 📱 | Le Canapé #13','Enzo a perdu son téléphone. Sofiane a une solution. Presque.',T,'Tu l’as déjà cherché avec la lampe de ton téléphone ? 😅',[
+ D('E','Et si j’avais perdu|mon *téléphone ?',[[0,'E',.10,['w5']]],['Explique','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI TON TÉLÉPHONE PERDU','TE RÉPONDAIT ?']]],fx=[['w5','boum']]),
+ D('S','Bah, *appelle-le.',[[0,'Sg',.10]],['Hausse','E'],R('S'),h={'S':{'las':.2}}),
+ D('E','Avec *quoi ?',[[0,'Eg',.12]],['Parle','S'],R('E')),
+ D('S','Avec ton *téléphone.',[[0,'S',.06]],['Parle','E'],R('S'),fx=[['w2','boum']],g=.6),
+ P(1.3,[[0,'large',.05]],R('T'),['Reflechit','S'],h={'E':{'bas':.7}}),
+ D('E','Et s’il répond *pas ?',[[0,'Eg',.14]],['Penche','S'],R('E'),h={'E':{'haut':1}}),
+ D('S','C’est qu’il est *occupé.',[[0,'Sg',.10]],['Explique','E'],R('S')),
+ D('E','Avec *qui ?',[[0,'E',.06]],R('S'),R('E'),h={'E':{'bas':.8}}),
+ D('S','Avec *toi.|Tu l’appelles.',[[0,'profil',.10]],['Penche','E'],R('S'),fx=[['w1','pop']],g=.5),
+ D('E','Je vais tomber sur *moi ?',[[0,'Eg',.16]],['Parle','S'],R('E'),h={'E':{'haut':1.2}}),
+ D('S','Dis-toi *bonjour.',[[0,'S',.06]],['Un','E'],R('S'),h={'S':{'sourire':.4}}),
+ D('E','Je décroche *jamais.',[[0,'Eg',.12]],['Soupir','T'],R('E'),fx=[['w2','faux']]),
+ D('S','Laisse un *message.',[[0,'Sg',.10]],['Hausse','E'],R('S')),
+ D('E','Je les écoute *jamais.',[[0,'deux',.08]],['Hausse','S'],R('E'),fx=[['w3','boum']]),
+ *poisson('Il est dans mon *bocal.'), fin('TÉLÉPHONE RETROUVÉ','Batterie : mouillée')])
