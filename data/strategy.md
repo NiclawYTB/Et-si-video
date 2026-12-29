@@ -6,6 +6,13 @@ Règles de décision :
 - Après 30 vidéos sans une seule à plus de 10 000 vues : proposer un autre format à Nicolas.
 - Changer une seule chose à la fois.
 
+## 29/12/2026, 22 h
+- #4 publié à 21 h 58 au lieu de 18 h 10 : limite d'utilisation atteinte à 16 h, avant la programmation. Leçon : programmer d'abord, améliorer ensuite.
+- Nicolas a laissé le choix pour les 10 épisodes en attente (« Fais ce que tu veux ») : tout est programmé jusqu'au 8/01.
+- Contrôle à l'œil neuf (`controle-2026-12-29.md`) : le coup de zoom de l'ouverture cachait les yeux de Sofiane derrière le titre. Retiré partout, « boum » baissé de 4 dB. #11 et #13 échangés (téléphone avant salade).
+- Radar (`radar-2026-12-29.md`) : les petites chaînes 3D françaises qui percent titrent sur une situation vécue (« Quand… »), pas sur « Et si… ». À tester sur les prochains épisodes, avec l'accord de Nicolas.
+- Heures changées : #4 à 22 h, à garder en tête pour comparer P et F.
+
 ## 29/12/2026, 5 h : test des ouvertures
 - #3 après 4 h (YouTube Studio) : 957 vues, 91,3 % regardé en moyenne (d'habitude 56 à 61 %), mais 47,7 % seulement restent au début (d'habitude 47 à 56 %).
 - #2 : 3 927 vues, 69,1 % restent. #1 : 1 511 vues, 75,9 % regardé.

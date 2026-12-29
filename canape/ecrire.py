@@ -187,7 +187,7 @@ ep(13,'douche','Et si les bonnes idées venaient que sous la douche ? 🚿 | Le 
  D('E','Moi, j’essaie de pas|trop *inspirer.',[[0,'Eg',.16,['w5']]],['Facepalm','T'],R('E'),fx=[['w5','boum']],g=.4),
  *poisson('Moi, je vis *dedans.|Et j’ai plein d’idées.'), fin('DOUCHE : 0','Idées : 0')])
 
-ep(14,'salade','Et si une salade annulait une pizza ? 🥗 | Le Canapé #11','Lendemain de fêtes. Sofiane a trouvé une formule mathématique.',T,'T’es plutôt salade ou « y a de la tomate dessus » ? 🍕',[
+ep(14,'salade','Et si une salade annulait une pizza ? 🥗 | Le Canapé #13','Lendemain de fêtes. Sofiane a trouvé une formule mathématique.',T,'T’es plutôt salade ou « y a de la tomate dessus » ? 🍕',[
  D('E','Et si une *salade,|ça annulait une *pizza ?',[[0,'pizza',.10],['w4','Eg',.12]],['Parle','S'],R('B'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI UNE SALADE','ANNULAIT UNE PIZZA ?']]],fx=[['w7','boum']]),
  D('S','Évidemment.|C’est des *maths.',[[0,'Sg',.10]],['Un','E'],R('S'),h={'S':{'sourire':.3}}),
  D('E','Donc *deux pizzas…',[[0,'Eg',.12]],['Compte','S'],R('E')),
@@ -202,7 +202,7 @@ ep(14,'salade','Et si une salade annulait une pizza ? 🥗 | Le Canapé #11','Le
  D('S','*Reprends-en.',[[0,'pizza',.12]],['Parle','B'],R('B'),fx=[[0,'whoosh']]),
  *poisson('Le *thon,|c’était mon cousin.'), fin('PIZZA AU THON','Le poisson ne vous parle plus')])
 
-ep(15,'telephone','Et si ton téléphone perdu répondait ? 📱 | Le Canapé #13','Enzo a perdu son téléphone. Sofiane a une solution. Presque.',T,'Tu l’as déjà cherché avec la lampe de ton téléphone ? 😅',[
+ep(15,'telephone','Et si ton téléphone perdu répondait ? 📱 | Le Canapé #11','Enzo a perdu son téléphone. Sofiane a une solution. Presque.',T,'Tu l’as déjà cherché avec la lampe de ton téléphone ? 😅',[
  D('E','Et si j’avais perdu|mon *téléphone ?',[[0,'E',.10,['w5']]],['Explique','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI TON TÉLÉPHONE PERDU','TE RÉPONDAIT ?']]],fx=[['w5','boum']]),
  D('S','Bah, *appelle-le.',[[0,'Sg',.10]],['Hausse','E'],R('S'),h={'S':{'las':.2}}),
  D('E','Avec *quoi ?',[[0,'Eg',.12]],['Parle','S'],R('E')),

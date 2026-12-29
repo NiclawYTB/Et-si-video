@@ -87,7 +87,7 @@ def bande(ep,sortie):
     for k in range(int(ep['duree'])+1): pose(extra('tic'),k,.55 if k%2 else .75)
     for l in ep['EP']:
         if 'son' in l: pose(l['son'],l['t0']+l['_a'])
-        for t,n in l.get('fx',[]): pose(extra(n),l['t0']+t,.5)
+        for t,n in l.get('fx',[]): pose(extra(n),l['t0']+t,.32 if n=='boum' else .5)
     S.finaliser(s,sortie)
 def serveur():
     class H(http.server.SimpleHTTPRequestHandler):
