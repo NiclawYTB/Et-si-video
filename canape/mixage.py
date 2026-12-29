@@ -63,9 +63,9 @@ def salon(x,retour=-13.):
     r=filtre(r,passe(260,4500,2)); r/=np.sqrt((r*r).sum()); m=2**int(np.ceil(np.log2(len(x)+n))); return x+np.fft.irfft(np.fft.rfft(x,m)*np.fft.rfft(r,m),m)[:len(x)]*10**(retour/20)
 
 # ---------------------------------------------------------------- bruitages
-# volume du moment le plus fort, en dB par rapport aux voix (mesuré surtout au téléphone : avant, « boum » et « gong » y étaient
+# volume du moment le plus fort, en dB par rapport aux voix (« boum » reste sous +3 dB même au casque ; avant, « boum » et « gong » y étaient
 # 14 à 16 dB sous la voix, donc inaudibles, alors qu'au casque « boum » la dépassait de 7 dB)
-NIV=dict(boum=0,gong=-1,plouf=-2,tampon=-2,aie=-4,gling=-4,ding=-4,pop=-5,faux=-5,whoosh=-6,bip=-6,tic=-9)
+NIV=dict(boum=-1.5,gong=-1,plouf=-2,tampon=-2,aie=-4,gling=-4,ding=-4,pop=-5,faux=-5,whoosh=-6,bip=-6,tic=-9)
 def bruitage(nom,k=0):
     """k = combientième fois dans l'épisode : hauteur et grain changent un peu, on n'entend pas deux fois le même son"""
     al=np.random.default_rng(1000+k); v=2**((0,2,-1,3,1,-2)[k%6]/12); T=lambda s:np.arange(int(s*SR))/SR; bl=lambda s:al.normal(0,1,int(s*SR)); ph=lambda f:2*np.pi*np.cumsum(f)/SR
