@@ -78,12 +78,12 @@
    "s": [
     [
      0,
-     "Sg",
+     "profil",
      0.1
     ]
    ],
    "S": [
-    "Hausse",
+    "Penche",
     "E"
    ],
    "E": [
@@ -186,7 +186,7 @@
   },
   {
    "q": "E",
-   "x": "Y en a *beaucoup.",
+   "x": "Ils sont *nombreux.",
    "s": [
     [
      0,
@@ -262,7 +262,7 @@
   },
   {
    "q": "E",
-   "x": "Frérot,|y en a qui *rentre !",
+   "x": "Mais y en a un|qui *rentre !",
    "s": [
     [
      0,
@@ -307,8 +307,8 @@
    "s": [
     [
      0,
-     "profil",
-     0.1
+     "Sg",
+     0.12
     ]
    ],
    "S": [
@@ -339,7 +339,7 @@
    "g": 0.5
   },
   {
-   "p": 1.0,
+   "p": 1.3,
    "s": [
     [
      0,
@@ -526,7 +526,7 @@
      99,
      "compteur",
      "SALON",
-     "– 3 °C",
+     "–3 °C",
      "#7cc8ff",
      1
     ]
