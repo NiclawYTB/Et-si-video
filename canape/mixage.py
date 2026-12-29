@@ -99,8 +99,49 @@ def bruitage(nom,k=0):
     else: raise SystemExit(f'Bruitage inconnu : {nom}')
     x=filtre(x,passe(45,12000,2)); x[-150:]*=np.linspace(1,0,150); return x*10**((VOIX+NIV[nom]-niveau(x,True))/20)
 
+# ---------------------------------------------------------------- musique
+def pince(m,tau,duree,grave=False):
+    """corde pincée : harmoniques d'une corde attaquée près du bord, les aigus s'éteignent d'abord"""
+    t=np.arange(int(duree*SR))/SR; f=440*2**((m-69)/12); pos=.17 if grave else .12; x=0
+    for h in range(1,16 if grave else 11):
+        if f*h>5000: break
+        x=x+np.sin(np.pi*h*pos)/h**(.75 if grave else .9)*np.sin(2*np.pi*f*h*(1+.0002*h*h)*t+.3*h)*np.exp(-t*(1+.35*(h-1))/tau)
+    return x*np.minimum(1,t/.002)*np.minimum(1,(t[-1]-t)/.02)
+SUITES=(((0,3,7),(0,3,7),(5,8,12),(7,11,14)),((0,3,7),(7,11,14),(0,3,7),(7,11,14)),((0,3,7),(8,12,15),(5,8,12),(7,11,14)),((0,3,7),(5,8,12),(0,3,7),(7,11,14)))
+def musique(ep,N,graine):
+    """pas de loup : contrebasse sur les temps 1 et 3, violons pincés entre les deux, 120 à la minute pour tomber avec l'horloge.
+    Tirée au sort par épisode (tonalité, accords, ornements). Elle commence après la question, se coupe net sur les étapes sans texte
+    et ne revient pas avant la phrase du poisson ; deux notes ferment la carte de fin."""
+    al=np.random.default_rng(graine); s=np.zeros(N); rac=int(al.choice([38,40,41,43,45])); suite=SUITES[al.integers(len(SUITES))]; ouvert=np.zeros(N); EP=ep['EP']
+    muet=[('x' not in l) or l['q']=='F' or k==0 for k,l in enumerate(EP)]
+    for l,m in zip(EP,muet):
+        if not m: ouvert[int(l['t0']*SR):int((l['t0']+l['_d'])*SR)]=1
+    def note(t,m,g,tau,d,grave=False):
+        i=int(t*SR)
+        if i<N and ouvert[i]: x=pince(m,tau,d,grave)[:N-i]; s[i:i+len(x)]+=x*g
+    for mes in range(int(N/SR/2)+1):
+        a=suite[mes%4]; b=suite[(mes+1)%4]; t=mes*2.; bas=rac+a[0]-(12 if a[0]>5 else 0); note(t,bas,1,.22,.6,True); note(t+1,bas+(7 if a[0]<=5 else 5),.8,.20,.5,True)
+        if al.random()<.6: note(t+1+5/6,rac+b[0]-(12 if b[0]>5 else 0)+int(al.choice([-1,1,2])),.55,.12,.3,True)
+        haut=rac+24
+        for k in (.5,1.5):
+            for j in (1,2): note(t+k+.006*j,haut+a[j],.42,.075,.25)
+        p=al.random()     # petit motif sur la pointe des pieds, une mesure sur deux environ
+        if p<.55:
+            n=[haut+12+a[int(z)] for z in al.integers(0,3,3)]
+            for q,z in zip(((0,1/3,.5),(1,4/3,1.5),(.5,5/6,1))[al.integers(3)],n): note(t+q,z,.34,.06,.2)
+    c=int(.012*SR); o=np.convolve(np.pad(ouvert,(0,c),mode='edge'),np.ones(c)/c,'full')[c-1:c-1+N]; s*=np.minimum(o,1)
+    return s,rac
+def accent(rac,N,t):
+    """« poum… poum » qui ferme l'épisode sous le gong"""
+    s=np.zeros(N)
+    for d,m,h,g in ((.42,7,(7,11,14),.8),(.70,0,(0,3,7,12),1)):
+        i=int((t+d)*SR)
+        for x,v in [(pince(rac+m,.25,.6,True),1)]+[(pince(rac+24+z,.10,.4),.4) for z in h]: x=x[:max(0,N-i)]; s[i:i+len(x)]+=x*v*g
+    return s
+
 # ---------------------------------------------------------------- mélange
-def mixer(ep):
+SOUS=-23.; SEUL=-17.       # musique, par rapport aux voix : pendant une réplique, puis dans les trous
+def mixer(ep,avec_musique=False):
     N=int(ep['duree']*SR)+1; vx=np.zeros(N); fx=np.zeros(N); par=np.zeros(N); vu={}
     def pose(s,x,t): d=max(0,int(t*SR)); x=x[:max(0,N-d)]; s[d:d+len(x)]+=x
     for l in ep['EP']:
@@ -117,4 +158,9 @@ def mixer(ep):
     # fond de pièce : souffle rose très bas, sans quoi les silences sont vides
     b=np.random.default_rng(1).normal(0,1,N); b=filtre(b,lambda f:passe(90,3000,1)(f)/np.sqrt(np.maximum(f,60))); b*=10**((VOIX-35-lufs(b))/20)
     s=salon(vx+fx)+b
+    if avec_musique:
+        import zlib
+        z,rac=musique(ep,N,zlib.crc32(ep['titre'].encode())); z=filtre(z,courbe({60:-3,300:0,1000:0,2000:-3,4000:-8,8000:-12})); z*=10**((VOIX-lufs(z))/20); s+=z*10**((SEUL+(SOUS-SEUL)*par)/20)
+        f=ep['EP'][-1]; g=[t for t,n in f.get('fx',[]) if n=='gong']
+        if 'x' not in f and g: a=accent(rac,N,f['t0']+g[0]); s+=a*10**((VOIX-7-niveau(a,True))/20)
     return final(s,int(int(ep['duree']*30)/30*SR))     # finit en douceur avec la dernière image

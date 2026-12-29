@@ -16,6 +16,7 @@ SR=44100; IPS=30
 QUI={'E':(5,1.02,0,None),'S':(9,1.0,0,None),'F':(8,.95,5,'eau')}
 CACHE=Path.home()/'.cache/et-si/canape'
 CREDIT='Voix : synthèse vocale Supertonic 3'
+MUSIQUE=False     # petite musique synthétisée ; "musique": true ou false dans le JSON, ou --musique / --sans-musique
 def nettoie(x): return re.sub(r' +',' ',x.replace('|',' ').replace('*',''))
 def mots(x):
     m=[]
@@ -71,7 +72,7 @@ def prepare(ep):
         for z in H: z[0]=T(z[0]); z[1]=T(z[1])
         t0+=l['_d']
     ep['VX']=VX; ep['duree']=t0; return rap
-def bande(ep,sortie): S.ecrire(sortie,mixage.mixer(ep))
+def bande(ep,sortie,musique=None): S.ecrire(sortie,mixage.mixer(ep,ep.get('musique',MUSIQUE) if musique is None else musique))
 def serveur():
     class H(http.server.SimpleHTTPRequestHandler):
         def log_message(self,*a): pass
@@ -114,7 +115,8 @@ def rendu(ep,h,n,ecrit):
         for im in pret.pop(d): ecrit(base64.b64decode(im))
     for t in T: t.join()
 def main():
-    a=argparse.ArgumentParser(); a.add_argument('ep',type=Path); a.add_argument('-o',type=Path); a.add_argument('--son',action='store_true'); a.add_argument('--images',action='store_true'); a.add_argument('--debut',action='store_true',help='ne refait que la première réplique et la recolle devant la vidéo existante'); x=a.parse_args()
+    a=argparse.ArgumentParser(); a.add_argument('ep',type=Path); a.add_argument('-o',type=Path); a.add_argument('--son',action='store_true'); a.add_argument('--images',action='store_true'); a.add_argument('--debut',action='store_true',help='ne refait que la première réplique et la recolle devant la vidéo existante')
+    a.add_argument('--musique',action='store_true',default=None); a.add_argument('--sans-musique',dest='musique',action='store_false'); x=a.parse_args()
     ep=json.loads(x.ep.read_text(encoding='utf-8')); rap=prepare(ep); print(f"{x.ep.stem} : {ep['duree']:.1f} s")
     for q,t,u,r in rap:
         if r<.93: print(f'  ⚠ {q} {r} « {t} » entendu « {u} »')
@@ -138,7 +140,7 @@ def main():
         if x.debut:
             n=int(round(ep['EP'][1]['t0']*IPS)); du=float(subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=duration','-of','csv=p=0',str(o)],capture_output=True,text=True).stdout)
             assert abs(du-int(ep['duree']*IPS)/IPS)<.05,('durée différente, refaire la vidéo entière',du,ep['duree'])
-        o.parent.mkdir(parents=True,exist_ok=True); w=o.with_suffix('.wav'); bande(ep,w); tmp=o.with_name('tmp-'+o.name)
+        o.parent.mkdir(parents=True,exist_ok=True); w=o.with_suffix('.wav'); bande(ep,w,x.musique); tmp=o.with_name('tmp-'+o.name)
         f=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',str(IPS),'-i','-','-i',str(w),'-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','20','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',str(tmp)],stdin=subprocess.PIPE)
         if x.debut:
             f.stdin.close(); f.wait(); cmd=['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',str(IPS),'-i','-','-i',str(o),'-filter_complex',f'[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,settb=1/{IPS},setpts=N[a];[1:v]trim=start_frame={n},setsar=1,settb=1/{IPS},setpts=N[b];[a][b]concat=n=2:v=1[v]','-i',str(w),'-map','[v]','-map','2:a','-c:v','libx264','-preset','veryfast','-crf','18','-r',str(IPS),'-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',str(tmp)]; f=subprocess.Popen(cmd,stdin=subprocess.PIPE)
