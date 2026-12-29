@@ -203,7 +203,7 @@ ep(14,'salade','Et si une salade annulait une pizza ? 🥗 | Le Canapé #13','Le
  *poisson('Le *thon,|c’était mon cousin.'), fin('PIZZA AU THON','Le poisson ne vous parle plus')])
 
 ep(15,'telephone','Et si ton téléphone perdu répondait ? 📱 | Le Canapé #11','Enzo a perdu son téléphone. Sofiane a une solution. Presque.',T,'Tu l’as déjà cherché avec la lampe de ton téléphone ? 😅',[
- D('E','Et si j’avais perdu|mon *téléphone ?',[[0,'E',.10,['w5']]],['Explique','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI TON TÉLÉPHONE PERDU','TE RÉPONDAIT ?']]],fx=[['w5','boum']]),
+ D('E','Et si j’avais perdu|mon *téléphone ?',[[0,'E',.10,['w5']]],['Explique','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI TON TÉLÉPHONE PERDU','TE RÉPONDAIT ?']]],fx=[['w5','boum']],objets=['telephone']),
  D('S','Bah, *appelle-le.',[[0,'Sg',.10]],['Hausse','E'],R('S'),h={'S':{'las':.2}}),
  D('E','Avec *quoi ?',[[0,'Eg',.12]],['Parle','S'],R('E')),
  D('S','Avec ton *téléphone.',[[0,'S',.06]],['Parle','E'],R('S'),fx=[['w2','boum']],g=.6),
@@ -254,7 +254,7 @@ ep(17,'reve','Et si ton réveil sonnait dans ton rêve ? ⏰ | Le Canapé #17','
  *poisson('Moi, dans mon rêve,|j’ai des *jambes.'), fin('JOURNÉE TERMINÉE','Salaire : 0 €')])
 
 ep(18,'chargeur','Et si ce chargeur, c’était le tien ? 🔌 | Le Canapé #18','Un chargeur, deux propriétaires, aucune preuve.',T,'Combien de chargeurs on t’a « empruntés » cette année ? 🔌',[
- D('E','Et si ce chargeur,|c’était le *mien ?',[],['Parle','S'],R('T'),h={'E':{'bas':.6}},hud=[[0,99,'titre',['ET SI CE CHARGEUR','C’ÉTAIT LE TIEN ?']]]),
+ D('E','Et si ce chargeur,|c’était le *mien ?',[],['Parle','S'],R('T'),h={'E':{'bas':.6}},hud=[[0,99,'titre',['ET SI CE CHARGEUR','C’ÉTAIT LE TIEN ?']]],objets=['chargeur']),
  D('S','*Prouve-le.',[[0,'Sg',.10]],['Parle','E'],R('S'),h={'S':{'las':.2}}),
  D('E','Y a une *étiquette.',[[0,'Eg',.12]],['Pointe','S'],R('E')),
  D('S','C’est écrit *fragile.',[[0,'S',.08]],['Penche','E'],R('S'),h={'S':{'bas':.6}}),
