@@ -1,0 +1,639 @@
+{
+ "titre": "Et si on faisait sortir le froid ? 🥶 | Le Canapé #31",
+ "description": "Il fait froid dedans. Sofiane a ouvert, pour qu’il sorte.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#hiver",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Chez toi, c’est qui qui ouvre la fenêtre en plein hiver ? 🥶",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Et si on faisait *sortir|le froid ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w4",
+     "large",
+     0.05
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "ET SI ON FAISAIT",
+      "SORTIR LE FROID ?"
+     ]
+    ]
+   ],
+   "ouv": "face",
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ],
+    [
+     "w4",
+     "boum"
+    ]
+   ],
+   "choc": [
+    0.13
+   ]
+  },
+  {
+   "q": "S",
+   "x": "C’est fait.|J’ai *ouvert.",
+   "s": [
+    [
+     0,
+     "profil",
+     0.1
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "14 °C",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et il *sort ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "14 °C",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Tu le sens *passer, non ?",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "9 °C",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "bip"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Ils sont *nombreux.",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Soupir",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "las": 0.2
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "9 °C",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "C’est une grande *famille.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "5 °C",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "bip"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Mais y en a un|qui *rentre !",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "5 °C",
+     null,
+     0
+    ]
+   ],
+   "fx": [
+    [
+     "w5",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Il a oublié|son *manteau.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "2 °C",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "bip"
+    ]
+   ],
+   "g": 0.5
+  },
+  {
+   "p": 1.3,
+   "s": [
+    [
+     0,
+     "large",
+     0.04
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Reflechit",
+    "H"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "2 °C",
+     null,
+     0
+    ]
+   ],
+   "fx": [
+    [
+     0.3,
+     "tic"
+    ],
+    [
+     0.6,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Le froid a *froid ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.8
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "2 °C",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "T’as vu le temps *dehors ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.7
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "0 °C",
+     "#7cc8ff",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "bip"
+    ],
+    [
+     "w4",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Le pauvre.|Qu’il *reste.",
+   "s": [
+    [
+     0,
+     "E",
+     0.1
+    ]
+   ],
+   "E": [
+    "Soupir",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.6
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "0 °C",
+     "#7cc8ff",
+     0
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "T’as trop bon *cœur.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.6
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "SALON",
+     "–3 °C",
+     "#7cc8ff",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "bip"
+    ],
+    [
+     "w3",
+     "gling"
+    ]
+   ],
+   "g": 0.3
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Quelqu’un a|des *patins ?",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "BOCAL GELÉ",
+     "La patinoire est ouverte"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

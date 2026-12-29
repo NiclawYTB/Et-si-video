@@ -1,0 +1,525 @@
+{
+ "titre": "Une chaussette perdue, elle va où ? 🧦 | Le Canapé #33",
+ "description": "Elle est pas perdue. Elle est partie.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "T’as combien de chaussettes célibataires, toi ? 🧦",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Une chaussette perdue,|elle va *où ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w3",
+     "deux",
+     0.05
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "UNE CHAUSSETTE PERDUE",
+      "ELLE VA OÙ ?"
+     ]
+    ]
+   ],
+   "ouv": "face",
+   "fx": [
+    [
+     0,
+     "whoosh"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w3",
+     "whoosh"
+    ],
+    [
+     "w5",
+     "boum"
+    ]
+   ],
+   "choc": [
+    0.13
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Loin.|Elle t’a *quitté.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Mais *pourquoi ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.2
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Tu vivrais avec|ton *pied, toi ?",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.5
+    }
+   },
+   "g": 0.35
+  },
+  {
+   "q": "E",
+   "x": "*Non.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.1
+    ]
+   ],
+   "E": [
+    "Repos",
+    "B"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   },
+   "g": 0.3
+  },
+  {
+   "q": "E",
+   "x": "Et celle qui *reste ?",
+   "s": [
+    [
+     0,
+     "deux",
+     0.08
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Elle a refait sa *vie.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "sourire": 0.4
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Avec *qui ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Une verte, à *pois.",
+   "s": [
+    [
+     0,
+     "mid",
+     0.1
+    ]
+   ],
+   "S": [
+    "Un",
+    "B"
+   ],
+   "E": [
+    "Repos",
+    "B"
+   ],
+   "fx": [
+    [
+     "w3",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Elles vont pas|*ensemble.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Explique",
+    "B"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "C’est une famille|*recomposée.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.14
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.4
+    }
+   },
+   "hud": [
+    [
+     0.1,
+     99,
+     "duo",
+     "LES PIEDS DE SOFIANE",
+     [
+      "Gauche",
+      "BLEUE",
+      "#7cc8ff"
+     ],
+     [
+      "Droite",
+      "VERTE À POIS",
+      "#58c46a"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "whoosh"
+    ],
+    [
+     "w3",
+     "boum"
+    ]
+   ],
+   "g": 0.5
+  },
+  {
+   "p": 0.9,
+   "s": [
+    [
+     0,
+     "large",
+     0.04
+    ]
+   ],
+   "S": [
+    "Repos",
+    "B"
+   ],
+   "E": [
+    "Repos",
+    "B"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.5
+    }
+   },
+   "fx": [
+    [
+     0.4,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et si la première *revient ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.1
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "J’ai que *deux pieds.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Compte",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "Elle m’a dit|de rien *dire.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "CHAUSSETTE EN FUITE",
+     "Elle va très bien"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

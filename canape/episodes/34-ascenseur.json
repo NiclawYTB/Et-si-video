@@ -1,0 +1,561 @@
+{
+ "titre": "Un ascenseur, il dort à quel étage ? 😴 | Le Canapé #34",
+ "description": "Un ascenseur, ça se respecte. Surtout la nuit.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "T’appuies une fois ou dix fois sur le bouton, toi ? 👇",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Un ascenseur, il *dort|à quel étage ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w4",
+     "large",
+     0.05
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "UN ASCENSEUR, IL DORT",
+      "À QUEL ÉTAGE ?"
+     ]
+    ]
+   ],
+   "ouv": "poisson",
+   "fx": [
+    [
+     0,
+     "plouf"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ],
+    [
+     "w6",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Au *sous-sol.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Un",
+    "B"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et quand ça fait *ding ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Un",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.9
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "ding"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "S",
+   "x": "C’est son *réveil.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.08
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Et si j’appuie|la *nuit ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Il vient en *pyjama.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 0.4
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Oh, le *pauvre.",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Soupir",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Prends *l’escalier.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Lui, il *dort pas ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Il est de *nuit.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   },
+   "fx": [
+    [
+     "w3",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "Hier, l’ascenseur|a pas *bougé.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.1
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.6
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Il *dormait.",
+   "s": [
+    [
+     0,
+     "profil",
+     0.08
+    ]
+   ],
+   "S": [
+    "Hausse",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "On est restés dedans|*deux heures !",
+   "s": [
+    [
+     0,
+     "E",
+     0.12
+    ]
+   ],
+   "E": [
+    "Penche",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 1.1
+    }
+   },
+   "hud": [
+    [
+     "w4",
+     99,
+     "gros",
+     "2 H",
+     "DANS L’ASCENSEUR"
+    ]
+   ],
+   "fx": [
+    [
+     "w4",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "On allait pas|le *secouer.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.1
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.15
+    }
+   }
+  },
+  {
+   "p": 1.0,
+   "s": [
+    [
+     0,
+     "large",
+     0.04
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.4
+    },
+    "S": {
+     "sourire": 0.4
+    }
+   },
+   "fx": [
+    [
+     0.3,
+     "tic"
+    ],
+    [
+     0.7,
+     "tic"
+    ]
+   ]
+  },
+  {
+   "q": "E",
+   "x": "On est des gens *bien.",
+   "s": [
+    [
+     0,
+     "deux",
+     0.1
+    ]
+   ],
+   "E": [
+    "Parle",
+    "T"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "sourire": 0.9
+    },
+    "S": {
+     "sourire": 0.7
+    }
+   },
+   "fx": [
+    [
+     "w4",
+     "gling"
+    ]
+   ],
+   "g": 0.3
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "C’était le *placard.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "DEUX HEURES",
+     "dans le placard à balais"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}

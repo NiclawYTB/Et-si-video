@@ -1,0 +1,542 @@
+{
+ "titre": "Un poisson, ça oublie tout en 3 secondes ? 🐟 | Le Canapé #32",
+ "description": "Enzo confie un secret au poisson. Sofiane est assis juste à côté.",
+ "hashtags": [
+  "#shorts",
+  "#humour",
+  "#coloc",
+  "#etsi",
+  "#animation"
+ ],
+ "commentaire": "Raconte ton secret au poisson. Il répétera rien. Promis 🐟",
+ "EP": [
+  {
+   "q": "E",
+   "x": "Un poisson, ça oublie tout|en trois *secondes ?",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.08
+    ],
+    [
+     "w3",
+     "large",
+     0.05
+    ]
+   ],
+   "E": [
+    "Parle",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "h": {
+    "E": {
+     "haut": 1
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "titre",
+     [
+      "UN POISSON OUBLIE TOUT",
+      "EN 3 SECONDES ?"
+     ]
+    ]
+   ],
+   "ouv": "poisson",
+   "fx": [
+    [
+     0,
+     "plouf"
+    ],
+    [
+     0.36,
+     "pop"
+    ],
+    [
+     "w3",
+     "whoosh"
+    ],
+    [
+     "w7",
+     "boum"
+    ]
+   ]
+  },
+  {
+   "p": 0.7,
+   "s": [
+    [
+     0,
+     "poisson",
+     0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "fx": [
+    [
+     0.1,
+     "pop"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Trois, les bons *jours.",
+   "s": [
+    [
+     0,
+     "S",
+     0.08
+    ]
+   ],
+   "S": [
+    "Explique",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "las": 0.2
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Donc on peut|tout lui *dire ?",
+   "s": [
+    [
+     0,
+     "E",
+     0.08
+    ]
+   ],
+   "E": [
+    "Pointe",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.9
+    }
+   }
+  },
+  {
+   "q": "S",
+   "x": "Vas-y, *teste.",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.08
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ]
+  },
+  {
+   "q": "E",
+   "x": "J’ai cassé la manette|de *Sofiane.",
+   "s": [
+    [
+     0,
+     "mid",
+     0.1
+    ],
+    [
+     "w5",
+     "Sg",
+     0.14
+    ]
+   ],
+   "E": [
+    "Penche",
+    "F"
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "h": {
+    "S": {
+     "haut": 1.1
+    }
+   },
+   "fx": [
+    [
+     "w5",
+     "boum"
+    ]
+   ],
+   "g": 0.35
+  },
+  {
+   "q": "S",
+   "x": "T’as cassé *MA manette ?",
+   "s": [
+    [
+     0,
+     "S",
+     0.1
+    ]
+   ],
+   "S": [
+    "Penche",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 1.1
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Attends…|tu vas *oublier.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Un",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.6
+    }
+   },
+   "g": 0.1
+  },
+  {
+   "p": 1.4,
+   "s": [
+    [
+     0,
+     "deux",
+     0.1
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "bas": 1.1
+    }
+   },
+   "hud": [
+    [
+     0,
+     0.7,
+     "compteur",
+     "IL OUBLIE DANS",
+     "3",
+     null,
+     1
+    ],
+    [
+     0.7,
+     0.7,
+     "compteur",
+     "IL OUBLIE DANS",
+     "2",
+     null,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "bip"
+    ],
+    [
+     0.7,
+     "bip"
+    ]
+   ]
+  },
+  {
+   "p": 0.9,
+   "s": [
+    [
+     0,
+     "Sg",
+     0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "T"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.6
+    }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "IL OUBLIE DANS",
+     "1",
+     "#58c46a",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "bip"
+    ],
+    [
+     0.6,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "On parlait de *quoi ?",
+   "s": [
+    [
+     0,
+     "Sg",
+     0.08
+    ]
+   ],
+   "S": [
+    "Parle",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.5
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Je sais *plus.",
+   "s": [
+    [
+     0,
+     "Eg",
+     0.12
+    ]
+   ],
+   "E": [
+    "Hausse",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "haut": 0.8
+    }
+   },
+   "fx": [
+    [
+     "w2",
+     "faux"
+    ]
+   ]
+  },
+  {
+   "q": "S",
+   "x": "Qui a cassé|ma *manette ?",
+   "s": [
+    [
+     0,
+     "large",
+     0.1
+    ]
+   ],
+   "S": [
+    "Penche",
+    "B"
+   ],
+   "E": [
+    "Repos",
+    "B"
+   ],
+   "h": {
+    "S": {
+     "bas": 1
+    }
+   }
+  },
+  {
+   "q": "E",
+   "x": "Sûrement un *lâche.",
+   "s": [
+    [
+     0,
+     "E",
+     0.12
+    ]
+   ],
+   "E": [
+    "Explique",
+    "S"
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "h": {
+    "E": {
+     "bas": 0.9
+    }
+   },
+   "g": 0.3
+  },
+  {
+   "p": 0.75,
+   "s": [
+    [
+     0,
+     "pov",
+     0.8
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "h": {
+    "S": {
+     "haut": 0.8
+    },
+    "E": {
+     "haut": 1
+    }
+   }
+  },
+  {
+   "q": "F",
+   "x": "C’est Enzo.|Comme *hier.",
+   "s": [
+    [
+     0,
+     "poisson",
+     0.1,
+     [
+      0.1
+     ]
+    ]
+   ],
+   "S": [
+    "Repos",
+    "F"
+   ],
+   "E": [
+    "Repos",
+    "F"
+   ],
+   "f": 1,
+   "g": 0.25
+  },
+  {
+   "p": 1.7,
+   "s": [
+    [
+     0,
+     "deux",
+     -0.12
+    ]
+   ],
+   "S": [
+    "Repos",
+    "E"
+   ],
+   "E": [
+    "Repos",
+    "S"
+   ],
+   "h": {
+    "S": {
+     "haut": 0.9
+    },
+    "E": {
+     "haut": 1.2
+    }
+   },
+   "hud": [
+    [
+     0.2,
+     1.7,
+     "perdu",
+     "TROIS SECONDES",
+     "C’était la mémoire de Sofiane"
+    ]
+   ],
+   "fx": [
+    [
+     0.2,
+     "gong"
+    ]
+   ]
+  }
+ ]
+}
