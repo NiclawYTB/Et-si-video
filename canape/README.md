@@ -31,6 +31,13 @@ Deux rendus en parallèle au maximum. Au-delà de 10 min, lancer en arrière-pla
 - Instants : secondes, `w3` (4e mot), `50%`.
 - Cartes : titre, compteur, duo, gros, pense, tele, perdu. Bruitages : pop, whoosh, ding, boum, bip, gling, aie, tic, tampon, gong, faux.
 
+## L'image (`page.html`, automatique)
+- Objets de la blague : `objets=['telephone']` ou `['chargeur']` sur la première réplique. Le téléphone est dans le bocal et sonne quand le poisson parle ; le chargeur est sur la table. En ajouter un = un groupe de plus dans `OBJ`.
+- La caméra descend seule pour garder les têtes sous les cartes (`BAS` = bas de chaque carte). Nouvelle carte : ajouter sa ligne dans `BAS`.
+- Sous-titres : 760 de large et 2 lignes au plus, la police rétrécit si besoin. Un `*mot` fort fait bouger sourcils et buste, et réagir l'autre.
+- Le poisson n'a pas de paupières, c'est sa chute dans le 04.
+- `--debut` recolle l'ancienne image : après un changement de `page.html`, refaire la vidéo entière.
+
 ## L'ouverture (table `OUV` de `ecrire.py`)
 Recette du #2, appliquée d'office : gros plan, titre en deux temps (0 et 0,36 s), coupe vers 1 s, « boum » sur le mot fort.
 `OUV[n]=(P ou F, instant de la coupe, plan suivant, instant du mot fort)`. P = le poisson bondit devant la caméra, F = très gros plan qui recule d'un coup.
