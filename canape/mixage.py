@@ -29,7 +29,7 @@ def lisse(e,s):
 
 # ---------------------------------------------------------------- voix
 # Mesuré sur les 17 épisodes : la moitié de l'énergie de Sofiane est sous 120 Hz, perdue au téléphone ; le poisson est sourd.
-EGAL={'E':{40:-24,80:-8,130:-1,250:-1,450:-1,1000:0,2500:1.5,4500:0,8000:-1,14000:-1},
+EGAL={'E':{40:-24,80:-8,130:-1,250:-1,450:-1,1000:0,1500:1.5,2500:3.5,4500:3.5,7000:2,14000:0},
       'S':{40:-24,75:-10,110:-6,170:-2.5,300:0,600:2,1200:3.5,2500:4.5,4500:2.5,7000:.5,14000:0},
       'F':{60:-24,150:-6,250:-3,500:-1,1000:1,1800:5,3000:10,4000:13,5500:15,8000:10,14000:0}}
 VOIX=-18.          # volume commun des répliques avant le volume final
@@ -40,7 +40,7 @@ def voix(x,q):
     # compression 2:1 douce, qui remonte les fins de mots
     e=np.sqrt(lisse(y*y,.045))+1e-9; s=.35*act(y); y=y*np.minimum(1,(s/e)**.5)
     # sifflantes : seule la bande 4,5 à 12 kHz baisse, et seulement quand elle dépasse
-    h=filtre(y,passe(4500,12000,3)); e=np.sqrt(lisse(h*h,.012))+1e-9; s=.17*act(y); y=y-h*(1-np.minimum(1,(s/e)**.75))
+    h=filtre(y,passe(4500,12000,3)); e=np.sqrt(lisse(h*h,.012))+1e-9; s=.28*act(y); y=y-h*(1-np.minimum(1,(s/e)**.5))
     y*=10**((VOIX+PLUS.get(q,0)-niveau(y))/20); r=min(n//4,int(.004*SR)); f=np.ones(n); f[:r]=np.linspace(0,1,r); f[n-r:]=np.linspace(1,0,r); return y*f
 
 # ---------------------------------------------------------------- volume final
@@ -56,7 +56,7 @@ def final(s,fin=None,cible=-14.,plafond=-1.8):
     f=int(.03*SR); fin=fin or len(y); y[fin-f:fin]*=np.linspace(1,0,f); y[fin:]=0; return np.clip(y,-c*1.02,c*1.02)
 
 # ---------------------------------------------------------------- pièce
-def salon(x,retour=-13.):
+def salon(x,retour=-18.):     # à -13 dB, Enzo perdait un mot sur cent dans le bruit de la rue
     """la même petite pièce pour tout le monde : 7 premiers échos sur les murs puis une traîne de 0,3 s, sans grave ni aigu"""
     al=np.random.default_rng(11); n=int(.38*SR); t=np.arange(n)/SR; r=al.normal(0,1,n)*10**(-3*t/.30)*np.minimum(1,np.maximum(0,t-.012)/.02)*.10
     for ms,g in ((7.1,.62),(10.9,-.5),(14.3,.44),(19.7,.36),(24.1,-.3),(31.3,.24),(38.9,.18)): r[int(ms*SR/1000)]+=g
