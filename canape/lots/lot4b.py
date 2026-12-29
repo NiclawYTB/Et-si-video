@@ -40,7 +40,7 @@ ep(29,'resolutions','Et si j’abandonnais mes résolutions ? 🏃 | Le Canapé 
  D('S','Et en *mars ?',[[0,'S',.08]],['Parle','E'],R('S'),h={'S':{'haut':.7}}),
  D('E','En mars, je *dors.',[[0,'Eg',.12]],['Hausse','S'],R('E'),h={'E':{'las':.2,'sourire':.4}},fx=[['w3','boum']]),
  D('S','Quelle *discipline.',[[0,'Sg',.14]],['Parle','E'],R('S'),h={'S':{'sourire':.6,'haut':.6}},g=.35),
- *poisson('J’avais promis|de plus leur *parler.'), fin('RÉSOLUTION RATÉE','Le poisson a craqué')],ouv=('F','w3','large','w4'))
+ *poisson('J’avais promis|de plus leur *parler.')[1:], fin('RÉSOLUTION RATÉE','Le poisson a craqué')],ouv=('F','w3','large','w4'))
 
 ep(30,'soldes','Deux vestes à moitié prix, c’est gratuit ? 🛍️ | Le Canapé #30','Les soldes, c’est des maths. Enfin, celles de Sofiane.',J('#soldes'),'Ton pire achat « parce que c’était en solde », c’est quoi ? 🛍️',[
  D('E','Deux vestes à moitié prix,|c’est *gratuit ?',[],['Explique','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['DEUX VESTES À MOITIÉ PRIX','C’EST GRATUIT ?']]]),
@@ -55,7 +55,7 @@ ep(30,'soldes','Deux vestes à moitié prix, c’est gratuit ? 🛍️ | Le Cana
  D('E','Bon.|Voilà les *clés.',[[0,'deux',.08]],['Penche','S'],['Repos','E'],h={'E':{'las':.3},'S':{'sourire':.7}},fx=[['w3','boum']]),
  D('S','*Merci.',[[0,'S',.06]],['Hausse','E'],R('S'),h={'S':{'sourire':.8}}),
  D('E','C’est dur,|le *commerce.',[[0,'E',.10]],['Soupir','T'],R('E'),h={'E':{'las':.4}},g=.3),
- *poisson('Et vous *deux,|c’est gratuit ?'), fin('COLOCS SOLDÉS','Ni repris, ni échangés')],ouv=('P','w3','deux','w6'))
+ *poisson('Et vous *deux,|c’est gratuit ?'), fin('COLOCS SOLDÉS','Ni repris, ni échangés')],ouv=('P','w3','large','w6'))
 
 ep(31,'froid','Et si on faisait sortir le froid ? 🥶 | Le Canapé #31','Il fait froid dedans. Sofiane a ouvert, pour qu’il sorte.',J('#hiver'),'Chez toi, c’est qui qui ouvre la fenêtre en plein hiver ? 🥶',[
  D('E','Et si on faisait *sortir|le froid ?',[],['Parle','S'],R('T'),h={'E':{'haut':1}},hud=[[0,99,'titre',['ET SI ON FAISAIT','SORTIR LE FROID ?']]]),
@@ -142,4 +142,4 @@ ep(35,'invite','Un invité, c’est un coloc à partir de quand ? ☕ | Le Canap
  P(1.1,[[0,'large',.04]],R('B'),R('B'),h={'E':{'bas':.6}},fx=[[.3,'tic'],[.7,'tic']]),
  D('E','Donc t’es mon *invité.',[[0,'E',.10]],['Explique','S'],R('E'),h={'E':{'haut':.8}}),
  D('S','Et j’attends toujours|le *sucre.',[[0,'Sg',.14]],['Penche','E'],R('S'),h={'S':{'bas':.7}},fx=[['w4','boum']],g=.35),
- *poisson('J’attends toujours|le *loyer.'), fin('LE PROPRIÉTAIRE','Il attend depuis 2021')],ouv=('F','w4','deux','w8'))
+ *poisson('J’attends toujours|le *loyer.')[1:], fin('LE PROPRIÉTAIRE','Il attend depuis 2021')],ouv=('F','w4','large','w8'))
