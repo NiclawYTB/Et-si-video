@@ -94,7 +94,7 @@ def serveur():
         def log_message(self,*a): pass
     h=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(H,directory=str(ICI))); threading.Thread(target=h.serve_forever,daemon=True).start(); return h
 JS="""async()=>{const t=window.__t;t.R.setPixelRatio(1);t.R.setSize(720,1280,false);t.C.aspect=9/16;t.hc.width=1080;t.hc.height=1920;await document.fonts.ready;
-for(let k=0;k<45;k++)t.pas(1/30);t.choisir(0);t.ligne(0);const o=document.createElement('canvas');o.width=1080;o.height=1920;const x=o.getContext('2d');x.imageSmoothingQuality='high';const rd=t.R.render.bind(t.R);let vu=true;t.R.render=(a,b)=>{if(vu)rd(a,b)};
+const rd=t.R.render.bind(t.R);let vu=false;t.R.render=(a,b)=>{if(vu)rd(a,b)};for(let k=0;k<45;k++)t.pas(1/30);vu=true;t.choisir(0);t.ligne(0);const o=document.createElement('canvas');o.width=1080;o.height=1920;const x=o.getContext('2d');x.imageSmoothingQuality='high';
 window.__pas=n=>{vu=false;for(let k=0;k<n;k++)t.pas(1/30);vu=true};window.__im=(d,q)=>{t.pas(d);x.drawImage(t.R.domElement,0,0,1080,1920);x.drawImage(t.hc,0,0);return o.toDataURL('image/jpeg',q).split(',')[1]};window.__lot=n=>{const r=[];for(let k=0;k<n;k++)r.push(__im(1/30,.93));return r}}"""
 def page(p,ep,h):
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
