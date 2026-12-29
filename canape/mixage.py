@@ -31,7 +31,7 @@ def lisse(e,s):
 # Mesuré sur les 17 épisodes : la moitié de l'énergie de Sofiane est sous 120 Hz, perdue au téléphone ; le poisson est sourd.
 EGAL={'E':{40:-24,80:-8,130:-1,250:-1,450:-1,1000:0,2500:1.5,4500:0,8000:-1,14000:-1},
       'S':{40:-24,75:-10,110:-6,170:-2.5,300:0,600:2,1200:3.5,2500:4.5,4500:2.5,7000:.5,14000:0},
-      'F':{60:-24,150:-6,250:-3,500:-1,1000:1,1800:4,3000:7,4000:7,6000:0,14000:-6}}
+      'F':{60:-24,150:-6,250:-3,500:-1,1000:1,1800:5,3000:10,4000:13,5500:15,8000:10,14000:0}}
 VOIX=-18.          # volume commun des répliques avant le volume final
 PLUS={'F':1.}      # le poisson a le dernier mot, un rien au-dessus
 def voix(x,q):
