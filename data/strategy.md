@@ -6,6 +6,11 @@ Règles de décision :
 - Après 30 vidéos sans une seule à plus de 10 000 vues : proposer un autre format à Nicolas.
 - Changer une seule chose à la fois.
 
+## 30/12/2026, 1 h
+- 16 nouveaux épisodes fabriqués et contrôlés (20 à 35), rien de programmé : attendre l'OK de Nicolas.
+- Metricool gratuit : 20 publications par mois. Janvier en a déjà 11, il en reste 9. Les 7 autres épisodes attendent février, une mise en ligne à la main ou un abonnement.
+- Question ouverte : titres « Quand ton pote… » sans numéro à partir de ces épisodes (l'ordre de sortie ne suit plus les numéros).
+
 ## 29/12/2026, minuit : nouvelle version du moteur
 - Image (visages vers la caméra, poisson refait, décor flou en gros plan, objets de la blague), son (91 % des mots compris au téléphone dans la rue, contre 72 %), fabrication 30 % plus rapide.
 - **À partir du #5, toutes les vidéos ont la nouvelle image et le nouveau son.** Le #4 est le seul avec la nouvelle ouverture et l'ancienne image. Le test P / F reste valable entre les épisodes 5 à 15, pas contre le #4 ni le #3.

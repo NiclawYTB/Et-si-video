@@ -47,8 +47,8 @@ def voix(x,q):
 def sur4(x):
     X=np.fft.rfft(x); n=len(x); Y=np.zeros(2*n+1,complex); Y[:len(X)]=X; return (np.fft.irfft(Y,4*n)*4).reshape(n,4)
 def crete(x): return 20*np.log10(np.abs(sur4(x)).max()+1e-12)
-def final(s,fin=None,cible=-14.,plafond=-1.8):
-    """volume à -14 LUFS par un gain fixe, puis limiteur qui anticipe de 3 ms : plus de volume qui « pompe » comme avec loudnorm"""
+def final(s,fin=None,cible=-14.,plafond=-3.0):
+    """volume à -14 LUFS par un gain fixe, puis limiteur qui anticipe de 3 ms : plus de volume qui « pompe » comme avec loudnorm. Plafond à -3 : la compression AAC ajoute jusqu’à 2 dB (épisodes 23 et 27)"""
     c=10**(plafond/20); g=10**((cible-lufs(s))/20); w=int(.003*SR)
     for _ in range(4):
         y=s*g; p=np.abs(sur4(y)).max(1); m=np.lib.stride_tricks.sliding_window_view(np.pad(p,w),2*w+1).max(1); r=np.minimum(1,c/np.maximum(m,1e-9)); y=y*np.minimum(lisse(np.pad(r,w,mode='edge'),2*w/SR)[w:-w],1); e=cible-lufs(y); g*=10**(e/20)
