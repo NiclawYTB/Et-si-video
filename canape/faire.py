@@ -101,6 +101,33 @@ def page(p,ep,h):
     g=b.new_page(viewport={'width':1080,'height':1920}); g.on('pageerror',lambda e:print('ERREUR',e,file=sys.stderr))
     E=[{k:v for k,v in l.items() if k not in('son','_w','_a','_d','t0','dit','vit','essai','g')} for l in ep['EP']]
     g.add_init_script('window.__EPS='+json.dumps([dict(son='',noel=False,EP=E,VX=ep['VX'])],ensure_ascii=False)); g.goto(f'http://127.0.0.1:{h.server_port}/page.html'); g.wait_for_function('window.__pret==1',timeout=180000); g.evaluate(JS); return b,g
+CHROMES=2     # un par processeur
+def rendu(ep,h,n,ecrit):
+    """Dessine les images 0 à n. Un Chrome ne calcule la 3D que sur un processeur, donc plusieurs se partagent les lots de 10 images :
+    chacun avance sans dessiner (très rapide) sur les lots des autres, l'animation reste la même. ecrit() reçoit les images
+    dans l'ordre : un seul ffmpeg, aucun raccord."""
+    from playwright.sync_api import sync_playwright
+    lots=iter(range(0,n,10)); v=threading.Condition(); pret={}; err=[]
+    def travail():
+        try:
+            with sync_playwright() as p:
+                b,g=page(p,ep,h); k=0
+                while not err:
+                    with v: d=next(lots,None)
+                    if d is None: break
+                    if d>k: g.evaluate('n=>__pas(n)',d-k)
+                    k=min(d+10,n); r=g.evaluate('n=>__lot(n)',k-d)
+                    with v: pret[d]=r; v.notify_all()
+                b.close()
+        except BaseException as e:
+            with v: err.append(e); v.notify_all()
+    T=[threading.Thread(target=travail,daemon=True) for _ in range(CHROMES)]
+    for t in T: t.start()
+    for d in range(0,n,10):
+        with v: v.wait_for(lambda: d in pret or err)
+        if err: raise err[0]
+        for im in pret.pop(d): ecrit(base64.b64decode(im))
+    for t in T: t.join()
 def main():
     a=argparse.ArgumentParser(); a.add_argument('ep',type=Path); a.add_argument('-o',type=Path); a.add_argument('--son',action='store_true'); a.add_argument('--images',action='store_true'); a.add_argument('--debut',action='store_true',help='ne refait que la première réplique et la recolle devant la vidéo existante'); x=a.parse_args()
     ep=json.loads(x.ep.read_text(encoding='utf-8')); rap=prepare(ep); print(f"{x.ep.stem} : {ep['duree']:.1f} s")
@@ -110,8 +137,8 @@ def main():
     from playwright.sync_api import sync_playwright
     h=serveur(); n=int(ep['duree']*IPS)
     with sync_playwright() as p:
-        b,g=page(p,ep,h)
         if x.images:
+            b,g=page(p,ep,h)
             import cv2
             V=[];k=0
             for l in ep['EP']:
@@ -130,8 +157,6 @@ def main():
         f=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',str(IPS),'-i','-','-i',str(w),'-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','20','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',str(tmp)],stdin=subprocess.PIPE)
         if x.debut:
             f.stdin.close(); f.wait(); cmd=['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',str(IPS),'-i','-','-i',str(o),'-filter_complex',f'[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,settb=1/{IPS},setpts=N[a];[1:v]trim=start_frame={n},setsar=1,settb=1/{IPS},setpts=N[b];[a][b]concat=n=2:v=1[v]','-i',str(w),'-map','[v]','-map','2:a','-c:v','libx264','-preset','veryfast','-crf','18','-r',str(IPS),'-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',str(tmp)]; f=subprocess.Popen(cmd,stdin=subprocess.PIPE)
-        for k in range(0,n,10):
-            for im in g.evaluate('n=>__lot(n)',min(10,n-k)): f.stdin.write(base64.b64decode(im))
-        f.stdin.close(); assert f.wait()==0; tmp.rename(o); w.unlink(); b.close()
+        rendu(ep,h,n,f.stdin.write); f.stdin.close(); assert f.wait()==0; tmp.rename(o); w.unlink()
     o.with_suffix('.json').write_text(json.dumps(dict(titre=ep['titre'],description=ep['description']+'\n\n'+CREDIT,hashtags=ep['hashtags'],commentaire=ep.get('commentaire',''),duree=round(ep['duree'],1),zone_sous_titres=[1240,1500,90,990],voix={'supertonic-3':'OpenRAIL-M'},episode=x.ep.name),ensure_ascii=False,indent=1),encoding='utf-8'); print(o,round(o.stat().st_size/1e6,1),'Mo')
 if __name__=='__main__': main()
