@@ -59,7 +59,7 @@ def prepare(ep):
             w[0]=0. if w[0] is None else min(w[0],.1); L=np.cumsum([0]+lg); con=[i for i in range(len(A)) if w[i] is not None]
             w=np.interp(L[:-1],[L[i] for i in con]+[L[-1]],[w[i] for i in con]+[len(x)/SR]); w=np.maximum.accumulate(w).round(3).tolist()
             VX.append(dict(d=d,a=a,n=round(len(x)/SR,3),e=e,w=w)); l['_w']=w; l['_a']=a; l['_d']=d
-            rap.append((l['q'],t,txt,round(difflib.SequenceMatcher(None,''.join(oreille.net(t)),''.join(oreille.net(txt))).ratio(),2)))
+            rap.append((l['q'],t,txt,round(difflib.SequenceMatcher(None,''.join(oreille.lettres(t)),''.join(oreille.lettres(txt))).ratio(),2)))
         else: l['_d']=l['p']
         def T(v):
             if isinstance(v,str):
