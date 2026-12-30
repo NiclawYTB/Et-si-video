@@ -42,11 +42,10 @@
     [
      0,
      99,
-     "titre",
-     [
-      "ET SI LA LUMIÈRE DU FRIGO",
-      "S’ÉTEIGNAIT JAMAIS ?"
-     ]
+     "accroche",
+     "2 colocs.",
+     "1 frigo.",
+     "0 scientifique."
     ]
    ],
    "fx": [
@@ -55,7 +54,11 @@
      "plouf"
     ],
     [
-     0.36,
+     0.42,
+     "pop"
+    ],
+    [
+     0.84,
      "pop"
     ],
     [

@@ -42,11 +42,10 @@
     [
      0,
      99,
-     "titre",
-     [
-      "ET SI ON TRAVAILLE PAS",
-      "C’EST QUAND MÊME LUNDI ?"
-     ]
+     "accroche",
+     "2 colocs.",
+     "7 dimanches.",
+     "0 boulot."
     ]
    ],
    "fx": [
@@ -55,7 +54,11 @@
      "whoosh"
     ],
     [
-     0.36,
+     0.42,
+     "pop"
+    ],
+    [
+     0.84,
      "pop"
     ],
     [

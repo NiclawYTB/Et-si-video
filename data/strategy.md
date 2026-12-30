@@ -6,6 +6,23 @@ Règles de décision :
 - Après 30 vidéos sans une seule à plus de 10 000 vues : proposer un autre format à Nicolas.
 - Changer une seule chose à la fois.
 
+## 30/12/2026, 22 h : bilan des 6 premiers Canapé
+| # | En ligne depuis | Vues | Likes | Likes / vues | Image |
+|---|---|---|---|---|---|
+| 1 | 7 j | 1 500 | 17 | 1,1 % | ancienne |
+| 2 | 7 j | 3 900 | 23 | 0,6 % | ancienne, cartes d'accroche |
+| 3 | 45 h | 1 600 | 14 | 0,9 % | ancienne |
+| 4 | 24 h | 1 100 | 11 | 1,0 % | ancienne, ouverture P |
+| 5 | 9 h 30 | 1 500 | 25 | 1,7 % | nouvelle, ouverture F |
+| 6 | 3 h 30 | 880 | 18 | 2,0 % | nouvelle, ouverture P |
+
+- Abonnés : 37 → 41 en deux jours.
+- Likes par vue : 0,8 % avant la nouvelle image (65 sur 8 100), 1,8 % depuis (43 sur 2 380). À garder.
+- Les vues plafonnent entre 1 000 et 1 600 : le frein est l'entrée, pas la suite. Aucun commentaire de spectateur sur les 6 (seulement le nôtre).
+- Cause probable trouvée en comparant avec le #2 : ses cartes (« 2 colocs. 1 question. 0 boulot. ») ajoutaient une blague ; depuis le #4, le titre répétait la question déjà dite et sous-titrée.
+- **Changé à partir du #7 : cartes d'accroche à la place du titre** (table `ACC` de `canape/dsl.py`), agrandies de 74 à 100 px. Rien d'autre. À comparer avec #4 à #6 sur « ont continué de regarder ». But : 60 %.
+- Suite, une chose à la fois : 1) cartes (#7 à #19) ; 2) titres « Quand ton pote… » sans numéro ; 3) un gag visible avant 3 s ; 4) un commentaire qui oblige à choisir un camp.
+
 ## 30/12/2026, 1 h
 - 16 nouveaux épisodes fabriqués et contrôlés (20 à 35), rien de programmé : attendre l'OK de Nicolas.
 - Metricool gratuit : 20 publications par mois. Janvier en a déjà 11, il en reste 9. Les 7 autres épisodes attendent février, une mise en ligne à la main ou un abonnement.

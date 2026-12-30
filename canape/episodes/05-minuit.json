@@ -43,11 +43,10 @@
     [
      0,
      99,
-     "titre",
-     [
-      "ET SI TU T’ENDORS",
-      "À 23 H 59 ?"
-     ]
+     "accroche",
+     "2 colocs.",
+     "1 sieste.",
+     "1 année ratée."
     ]
    ],
    "fx": [
@@ -56,7 +55,11 @@
      "whoosh"
     ],
     [
-     0.36,
+     0.42,
+     "pop"
+    ],
+    [
+     0.84,
      "pop"
     ],
     [

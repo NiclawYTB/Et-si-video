@@ -43,6 +43,7 @@ Une vidéo occupe les 2 processeurs (deux Chrome se partagent les images, `CHROM
 ## L'ouverture (table `OUV` de `ecrire.py`)
 Recette du #2, appliquée d'office : gros plan, titre en deux temps (0 et 0,36 s), coupe vers 1 s, « boum » sur le mot fort.
 `OUV[n]=(P ou F, instant de la coupe, plan suivant, instant du mot fort)`. P = le poisson bondit devant la caméra, F = très gros plan qui recule d'un coup.
+Les cartes `ACC[n]` (« 2 colocs. 0 ticket. 3 000 € gagnés. ») ajoutent une blague : ne jamais y répéter la question, elle est déjà dite et sous-titrée.
 Test en cours, voir `data/strategy.md`. Tout nouvel épisode doit avoir sa ligne dans `OUV`.
 
 ## Ce qui marche

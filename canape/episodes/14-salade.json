@@ -42,11 +42,10 @@
     [
      0,
      99,
-     "titre",
-     [
-      "ET SI UNE SALADE",
-      "ANNULAIT UNE PIZZA ?"
-     ]
+     "accroche",
+     "2 colocs.",
+     "1 pizza.",
+     "0 en maths."
     ]
    ],
    "fx": [
@@ -55,7 +54,11 @@
      "plouf"
     ],
     [
-     0.36,
+     0.42,
+     "pop"
+    ],
+    [
+     0.84,
      "pop"
     ],
     [

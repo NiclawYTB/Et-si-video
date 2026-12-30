@@ -42,11 +42,11 @@
     [
      0,
      99,
-     "titre",
-     [
-      "ET SI ON GAGNAIT AU LOTO",
-      "SANS JOUER ?"
-     ]
+     "accroche",
+     0.39,
+     "2 colocs.",
+     "0 ticket.",
+     "3 000 € gagnés."
     ]
    ],
    "fx": [
@@ -55,7 +55,11 @@
      "plouf"
     ],
     [
-     0.36,
+     0.39,
+     "pop"
+    ],
+    [
+     0.78,
      "pop"
     ],
     [

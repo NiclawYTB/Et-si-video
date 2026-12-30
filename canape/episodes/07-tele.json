@@ -42,11 +42,9 @@
     [
      0,
      "w5",
-     "titre",
-     [
-      "ET SI C’ÉTAIT LA TÉLÉ",
-      "QUI NOUS REGARDE ?"
-     ]
+     "accroche",
+     "1 télé éteinte.",
+     "1 spectateur."
     ],
     [
      "w5",
@@ -62,7 +60,7 @@
      "whoosh"
     ],
     [
-     0.36,
+     0.42,
      "pop"
     ],
     [

@@ -42,11 +42,10 @@
     [
      0,
      99,
-     "titre",
-     [
-      "ET SI TON TÉLÉPHONE PERDU",
-      "TE RÉPONDAIT ?"
-     ]
+     "accroche",
+     "2 colocs.",
+     "1 téléphone perdu.",
+     "0 logique."
     ]
    ],
    "fx": [
@@ -55,7 +54,11 @@
      "whoosh"
     ],
     [
-     0.36,
+     0.42,
+     "pop"
+    ],
+    [
+     0.84,
      "pop"
     ],
     [
