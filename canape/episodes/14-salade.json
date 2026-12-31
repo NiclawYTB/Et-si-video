@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "T’es plutôt salade ou « y a de la tomate dessus » ? 🍕",
+ "commentaire": "Une 🥗 annule une 🍕 : 🟡 vrai ou 🔵 faux ?",
  "EP": [
   {
    "q": "E",
@@ -132,6 +132,30 @@
    "E": [
     "Repos",
     "S"
+   ],
+   "hud": [
+    [
+     0.1,
+     99,
+     "duo",
+     "LES MATHS DE SOFIANE",
+     [
+      "2 pizzas",
+      "+ 2",
+      "#ff5a45"
+     ],
+     [
+      "2 salades",
+      "– 2",
+      "#58c46a"
+     ]
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "whoosh"
+    ]
    ]
   },
   {
@@ -441,12 +465,24 @@
      "perdu",
      "PIZZA AU THON",
      "Le poisson ne vous parle plus"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "ÇA S’ANNULE ?",
+     "VRAI",
+     "FAUX"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

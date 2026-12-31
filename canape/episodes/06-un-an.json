@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "T’as pas mangé depuis combien de temps ? Depuis l’année dernière ? 🍕",
+ "commentaire": "Sur un canapé, t’es plutôt 🟡 Sofiane ou 🔵 Enzo ? 🛋️",
  "EP": [
   {
    "q": "E",
@@ -505,12 +505,22 @@
      "perdu",
      "POISSON OUBLIÉ",
      "365 jours, zéro granulé"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "T’ES PLUTÔT QUI ?"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

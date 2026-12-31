@@ -51,6 +51,9 @@ Test en cours, voir `data/strategy.md`. Tout nouvel épisode doit avoir sa ligne
 - Sofiane a toujours tort avec assurance, Enzo prend tout au pied de la lettre, **le poisson a le dernier mot**.
 - Repère du 28/12/2026 : Le Canapé #2 = 3 900 vues, médiane de la chaîne = 1 300.
 
+- Une nouveauté visible entre 4,5 et 7 s (carte, compteur, objet, pause drôle) : le #4 n'en avait pas et a perdu 30 points entre 5 et 8 s.
+- La carte de fin pose un choix en deux boutons (`VOTE[n]` dans `dsl.py`, ou `vote=[question, a, b]`), repris dans le premier commentaire. Il doit parler de la blague.
+
 ## Voix
 Supertonic 3 : Enzo 5, Sofiane 9, poisson 8 (plus aigu, effet « sous l'eau »). Licence OpenRAIL-M : usage commercial possible,
 à condition de dire que la voix est synthétique. Le crédit « Voix : » est mis dans la description, le garder.

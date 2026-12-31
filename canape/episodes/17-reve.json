@@ -488,12 +488,24 @@
      "perdu",
      "JOURNÉE TERMINÉE",
      "Salaire : 0 €"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "T’AS DÉJÀ RÊVÉ DU TAF ?",
+     "OUI",
+     "NON"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

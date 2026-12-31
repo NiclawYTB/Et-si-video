@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "Ta meilleure idée sous la douche, c’était quoi ? 🚿",
+ "commentaire": "Tes meilleures idées, c’est où : 🚿 sous la douche ou 🛏️ dans ton lit ?",
  "EP": [
   {
    "q": "E",
@@ -154,7 +154,20 @@
      "haut": 0.4
     }
    },
+   "hud": [
+    [
+     0.1,
+     99,
+     "gros",
+     "JUIN",
+     "il y a six mois"
+    ]
+   ],
    "fx": [
+    [
+     0.1,
+     "pop"
+    ],
     [
      "w1",
      "faux"
@@ -404,12 +417,24 @@
      "perdu",
      "DOUCHE : 0",
      "Idées : 0"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "TES IDÉES, C’EST OÙ ?",
+     "DOUCHE",
+     "LIT"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

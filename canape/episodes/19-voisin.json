@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "Et toi, t’entends quoi chez ton voisin ? 👂",
+ "commentaire": "Ton voisin, il entend 🟡 tout ou 🔵 rien ? 👂",
  "EP": [
   {
    "q": "E",
@@ -175,7 +175,24 @@
     "E": {
      "bas": 0.6
     }
-   }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "BRUIT",
+     "0 dB",
+     "#ff5a45",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "pop"
+    ]
+   ]
   },
   {
    "q": "S",
@@ -194,6 +211,17 @@
    "E": [
     "Repos",
     "S"
+   ],
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "BRUIT",
+     "0 dB",
+     "#ff5a45",
+     0
+    ]
    ]
   },
   {
@@ -550,12 +578,24 @@
      "perdu",
      "TEMPS DE TRAVAIL",
      "2 secondes, record 2027"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "TON VOISIN ENTEND…",
+     "TOUT",
+     "RIEN"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

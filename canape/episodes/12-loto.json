@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "Toi aussi t’es riche sans le savoir ? 💰",
+ "commentaire": "Pas jouer au loto = gagner 3 €. C’est logique ? 🟡 Oui 🔵 Non",
  "EP": [
   {
    "q": "E",
@@ -492,12 +492,24 @@
      "perdu",
      "SOLDE RÉEL",
      "4,12 €"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "C’EST LOGIQUE ?",
+     "OUI",
+     "NON"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

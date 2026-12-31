@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "T’as déjà raté une année, toi ? 😴",
+ "commentaire": "Si tu dors à minuit, t’as raté l’année ? 🟡 Oui 🔵 Non",
  "EP": [
   {
    "q": "E",
@@ -152,6 +152,36 @@
    "E": [
     "Repos",
     "S"
+   ],
+   "hud": [
+    [
+     0.1,
+     "w4",
+     "compteur",
+     "L’ANNÉE",
+     "00:00",
+     null,
+     1
+    ],
+    [
+     "w4",
+     99,
+     "compteur",
+     "L’ANNÉE",
+     "REPARTIE",
+     "#ff5a45",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "pop"
+    ],
+    [
+     "w4",
+     "whoosh"
+    ]
    ]
   },
   {
@@ -485,12 +515,24 @@
      "perdu",
      "ANNÉE RATÉE",
      "Bonne année quand même"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "IL A RATÉ L’ANNÉE ?",
+     "OUI",
+     "NON"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

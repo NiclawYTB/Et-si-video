@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "Vous avez déjà vérifié, vous ? 🧊",
+ "commentaire": "T’as déjà essayé de voir la lumière du frigo s’éteindre ? 🧊 Oui ou non, avoue 👇",
  "EP": [
   {
    "q": "E",
@@ -144,6 +144,17 @@
      "haut": 0.8
     }
    },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "PREUVES",
+     "0",
+     "#ff5a45",
+     1
+    ]
+   ],
    "fx": [
     [
      0,
@@ -173,7 +184,18 @@
     "E": {
      "bas": 0.5
     }
-   }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "PREUVES",
+     "0",
+     "#ff5a45",
+     0
+    ]
+   ]
   },
   {
    "q": "S",
@@ -478,12 +500,24 @@
      "perdu",
      "MYSTÈRE NON RÉSOLU",
      "Frigo 1 – 0 Science"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "T’AS DÉJÀ ESSAYÉ ?",
+     "OUI",
+     "NON"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

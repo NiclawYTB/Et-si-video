@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "Combien de chargeurs on t’a « empruntés » cette année ? 🔌",
+ "commentaire": "Le chargeur, il est à qui : 🟡 Sofiane ou 🔵 Enzo ? 🔌",
  "EP": [
   {
    "q": "E",
@@ -171,6 +171,15 @@
      "haut": 1
     }
    },
+   "hud": [
+    [
+     "w2",
+     99,
+     "gros",
+     "FRAGILE",
+     "c’est écrit dessus"
+    ]
+   ],
    "fx": [
     [
      "w2",
@@ -514,12 +523,22 @@
      "perdu",
      "IL EST AU POISSON",
      "Posez pas de questions"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "IL EST À QUI ?"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

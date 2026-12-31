@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "Tu l’as déjà cherché avec la lampe de ton téléphone ? 😅",
+ "commentaire": "Tu perds quoi le plus souvent : 📱 ton téléphone ou 🔑 tes clés ?",
  "EP": [
   {
    "q": "E",
@@ -168,7 +168,22 @@
     "E": {
      "bas": 0.7
     }
-   }
+   },
+   "hud": [
+    [
+     0.1,
+     1.2,
+     "pense",
+     "ILS RÉFLÉCHISSENT",
+     2
+    ]
+   ],
+   "fx": [
+    [
+     0.1,
+     "pop"
+    ]
+   ]
   },
   {
    "q": "E",
@@ -463,12 +478,24 @@
      "perdu",
      "TÉLÉPHONE RETROUVÉ",
      "Batterie : mouillée"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "TU PERDS QUOI ?",
+     "TÉLÉPHONE",
+     "CLÉS"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

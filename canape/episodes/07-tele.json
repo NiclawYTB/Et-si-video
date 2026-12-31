@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "Vous nous regardez depuis où ? 👀",
+ "commentaire": "Ton perso préféré : 🟡 Sofiane, 🔵 Enzo ou 🐟 le poisson ?",
  "EP": [
   {
    "q": "E",
@@ -168,6 +168,23 @@
    "S": [
     "Repos",
     "E"
+   ],
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "ACTION",
+     "0",
+     "#ff5a45",
+     1
+    ]
+   ],
+   "fx": [
+    [
+     0,
+     "pop"
+    ]
    ]
   },
   {
@@ -192,7 +209,18 @@
     "S": {
      "bas": 0.7
     }
-   }
+   },
+   "hud": [
+    [
+     0,
+     99,
+     "compteur",
+     "ACTION",
+     "0",
+     "#ff5a45",
+     0
+    ]
+   ]
   },
   {
    "q": "E",
@@ -231,6 +259,17 @@
    "E": [
     "Repos",
     "E"
+   ],
+   "hud": [
+    [
+     "w3",
+     99,
+     "compteur",
+     "NOTE",
+     "0/10",
+     "#ff5a45",
+     1
+    ]
    ],
    "fx": [
     [
@@ -528,12 +567,22 @@
      "perdu",
      "SÉRIE ANNULÉE",
      "0 spectateur"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "TON PRÉFÉRÉ ?"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

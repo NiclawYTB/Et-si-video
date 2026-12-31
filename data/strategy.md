@@ -6,6 +6,25 @@ Règles de décision :
 - Après 30 vidéos sans une seule à plus de 10 000 vues : proposer un autre format à Nicolas.
 - Changer une seule chose à la fois.
 
+## 31/12/2026, 2 h : premiers chiffres de Studio sur #4, #5, #6
+Sur les 7 premières heures (relevé par Nicolas) :
+
+| # | ouverture | vues | ont continué de regarder | regardé en moyenne | abonnés |
+|---|---|---|---|---|---|
+| 3 | ancienne | 957 à 4 h | 47,7 % | 91,3 % | |
+| 4 | P, ancienne image | 1 068 | 55,5 % | 66,0 % | |
+| 5 | F, nouvelle image | 1 525 | 60,5 % | 89,3 % | |
+| 6 | P, nouvelle image | 1 397 | 59,2 % | 84,5 % | +4 |
+
+- Le début monte à chaque version. P et F sont à égalité pour l'instant (1 point d'écart, 1 vidéo chacun).
+- #4 : 96,9 % à 5 s, 67,3 % à 8 s. À cet endroit la conversation change de sujet et rien de neuf ne s'affiche entre 2 s et 10,5 s. Le #6 a une carte à 5,9 s, le #5 un jeu de répétition. Hypothèse, pas une preuve.
+- 3 commentaires en tout, un par vidéo : le nôtre. Aucun spectateur n'a répondu.
+- **Règle à partir du #7 : une nouveauté visible entre 4,5 et 7 s** (carte, compteur, pause drôle). Ajoutée aux 8 épisodes qui n'en avaient pas (#8, 9, 11 à 14, 18, 19).
+- **Règle à partir du #7 : la carte de fin pose un choix en deux boutons**, repris dans le premier commentaire (`VOTE` dans `canape/dsl.py`). Le choix doit parler de la blague : « Qui a raison ? » ne marche pas quand les deux sont d'accord.
+- Studio conseille 24 h entre deux Shorts. Nos chiffres ne le montrent pas : #5 et #6 sont sortis à 6 h d'écart et ont les deux meilleurs débuts depuis le #2. À comparer : 2 par jour du 31/12 au 3/01, 1 par jour du 4 au 8/01.
+- À lire à J+2 sur #7 et #8 : la courbe entre 5 et 8 s, et le nombre de commentaires hors le nôtre.
+- Encore à faire sur les épisodes 20 à 35 : cartes d'accroche, relance à 5-7 s, vote de fin.
+
 ## 30/12/2026, 22 h : bilan des 6 premiers Canapé
 | # | En ligne depuis | Vues | Likes | Likes / vues | Image |
 |---|---|---|---|---|---|

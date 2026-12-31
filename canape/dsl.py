@@ -25,7 +25,12 @@ OUV={10:('P','w4','deux','w7'),11:('F','w4','deux','w7'),4:('P','w5','deux','w7'
 ACC={12:[.39,'2 colocs.','0 ticket.','3 000 € gagnés.'],5:['2 colocs.','1 sieste.','1 année ratée.'],13:['2 colocs.','1 douche.','1 idée par an.'],6:['2 colocs.','1 canapé.','365 jours.'],
  15:['2 colocs.','1 téléphone perdu.','0 logique.'],7:['1 télé éteinte.','1 spectateur.'],14:['2 colocs.','1 pizza.','0 en maths.'],8:['2 colocs.','1 frigo.','0 scientifique.'],
  9:['2 colocs.','7 dimanches.','0 boulot.'],16:['2 colocs.','1 boulet.','0 suspect.'],17:['2 colocs.','1 réveil.','0 repos.'],18:['2 colocs.','1 chargeur.','0 preuve.'],19:['2 colocs.','1 voisin.','0 bruit.']}
-def ep(n,nom,titre,desc,tags,com,EP,ouv=None,acc=None):
+# Vote à la fin, sous la carte de fin : la question, puis deux réponses (Sofiane / Enzo par défaut), la même que dans le premier commentaire (aucun commentaire de spectateur relevé sur #4, #5 et #6).
+VOTE={12:['C’EST LOGIQUE ?','OUI','NON'],5:['IL A RATÉ L’ANNÉE ?','OUI','NON'],13:['TES IDÉES, C’EST OÙ ?','DOUCHE','LIT'],6:['T’ES PLUTÔT QUI ?'],15:['TU PERDS QUOI ?','TÉLÉPHONE','CLÉS'],7:['TON PRÉFÉRÉ ?'],
+ 14:['ÇA S’ANNULE ?','VRAI','FAUX'],8:['T’AS DÉJÀ ESSAYÉ ?','OUI','NON'],9:['C’EST QUEL JOUR ?','DIMANCHE','LUNDI'],16:['C’EST QUI LE BOULET ?'],17:['T’AS DÉJÀ RÊVÉ DU TAF ?','OUI','NON'],18:['IL EST À QUI ?'],19:['TON VOISIN ENTEND…','TOUT','RIEN']}
+def ep(n,nom,titre,desc,tags,com,EP,ouv=None,acc=None,vote=None):
+  vote=vote or VOTE.get(n)
+  if vote: EP[-1]['hud'].append([.45,1.7,'vote',*vote]); EP[-1]['fx'].append([.45,'pop'])
   ouv=ouv or OUV.get(n)
   if ouv:
     o,coupe,plan,fort=ouv; l=EP[0]; l['ouv']='poisson' if o=='P' else 'face'

@@ -562,12 +562,22 @@
      "perdu",
      "BOULET TROUVÉ",
      "Il est au courant de rien"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "C’EST QUI LE BOULET ?"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }

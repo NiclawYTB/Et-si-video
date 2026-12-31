@@ -8,7 +8,7 @@
   "#etsi",
   "#animation"
  ],
- "commentaire": "T’es à combien de dimanches par semaine ? 😅",
+ "commentaire": "Quand tu bosses pas, lundi c’est 🟡 un dimanche ou 🔵 un vrai lundi ?",
  "EP": [
   {
    "q": "E",
@@ -520,12 +520,24 @@
      "perdu",
      "BURN-OUT",
      "après 7 jours de repos"
+    ],
+    [
+     0.45,
+     1.7,
+     "vote",
+     "C’EST QUEL JOUR ?",
+     "DIMANCHE",
+     "LUNDI"
     ]
    ],
    "fx": [
     [
      0.2,
      "gong"
+    ],
+    [
+     0.45,
+     "pop"
     ]
    ]
   }
