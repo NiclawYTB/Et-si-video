@@ -6,6 +6,12 @@ Règles de décision :
 - Après 30 vidéos sans une seule à plus de 10 000 vues : proposer un autre format à Nicolas.
 - Changer une seule chose à la fois.
 
+## 01/01/2027, 1 h : Metricool bloque après 4 vidéos YouTube par mois
+- #7 (31/12, 12 h 10) et #8 (31/12, 18 h 10) refusés : « Metricool Free accounts can temporarily publish 4 YouTube videos a month ». Les 20 publications par mois ne valent plus pour YouTube. Personne ne sait si le compteur repart le 1er du mois : réponse avec le #8, remis au 01/01 à 12 h 10 (#9 déplacé au 09/01).
+- **Toujours relire l'état dans Metricool 10 minutes après chaque heure de sortie** : « PENDING » la veille ne garantit rien.
+- Buffer gratuit ne publie plus les Shorts tout seul non plus (quota Google partagé). Buffer payant : 5 $ par mois et par chaîne, essai de 14 jours. Metricool Starter : 20 € HT par mois.
+- Sans solution payante : Nicolas programme lui-même dans l'appli YouTube, avec les fichiers et les textes préparés.
+
 ## 31/12/2026, 2 h : premiers chiffres de Studio sur #4, #5, #6
 Sur les 7 premières heures (relevé par Nicolas) :
 
