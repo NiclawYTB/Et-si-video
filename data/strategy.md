@@ -6,6 +6,10 @@ Règles de décision :
 - Après 30 vidéos sans une seule à plus de 10 000 vues : proposer un autre format à Nicolas.
 - Changer une seule chose à la fois.
 
+## 01/01/2027, 12 h 20 : le #8 est sorti
+- Publié à 12 h 10 par Metricool : le blocage de décembre ne s'applique plus. Sans doute un compteur remis à zéro le 1er du mois, mais la limite a aussi pu être levée : pas vérifié.
+- Si elle est toujours de 4 par mois : #8, #10, #11 et #12 passent, tout est bloqué à partir du #13 (03/01, 12 h 10). Nicolas doit choisir avant : Buffer payant, Metricool payant, ou programmer lui-même dans YouTube.
+
 ## 01/01/2027, 1 h : Metricool bloque après 4 vidéos YouTube par mois
 - #7 (31/12, 12 h 10) et #8 (31/12, 18 h 10) refusés : « Metricool Free accounts can temporarily publish 4 YouTube videos a month ». Les 20 publications par mois ne valent plus pour YouTube. Personne ne sait si le compteur repart le 1er du mois : réponse avec le #8, remis au 01/01 à 12 h 10 (#9 déplacé au 09/01).
 - **Toujours relire l'état dans Metricool 10 minutes après chaque heure de sortie** : « PENDING » la veille ne garantit rien.
